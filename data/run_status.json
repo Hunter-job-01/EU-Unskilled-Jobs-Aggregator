@@ -676,8 +676,8 @@
       }
     }
   },
-  "duration_sec": 747.6,
-  "last_run_utc": "2026-11-28T06:29:09+00:00",
+  "duration_sec": 715.2,
+  "last_run_utc": "2026-11-28T18:12:54+00:00",
   "latest_by_country": {
     "AT": {
       "checked_at_utc": "2026-11-27T03:50:11+00:00",
@@ -1033,7 +1033,7 @@
       }
     },
     "CZ": {
-      "checked_at_utc": "2026-11-28T06:29:09+00:00",
+      "checked_at_utc": "2026-11-28T18:12:54+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1119,7 +1119,7 @@
       }
     },
     "DE": {
-      "checked_at_utc": "2026-11-28T06:29:09+00:00",
+      "checked_at_utc": "2026-11-28T18:12:54+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1831,7 +1831,7 @@
       }
     },
     "HU": {
-      "checked_at_utc": "2026-11-28T06:29:09+00:00",
+      "checked_at_utc": "2026-11-28T18:12:54+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2095,7 +2095,7 @@
       }
     },
     "LT": {
-      "checked_at_utc": "2026-11-28T06:29:09+00:00",
+      "checked_at_utc": "2026-11-28T18:12:54+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2459,7 +2459,7 @@
       }
     },
     "NL": {
-      "checked_at_utc": "2026-11-28T06:29:09+00:00",
+      "checked_at_utc": "2026-11-28T18:12:54+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2541,7 +2541,7 @@
       }
     },
     "PL": {
-      "checked_at_utc": "2026-11-28T06:29:09+00:00",
+      "checked_at_utc": "2026-11-28T18:12:54+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2712,7 +2712,7 @@
       }
     },
     "RO": {
-      "checked_at_utc": "2026-11-28T06:29:09+00:00",
+      "checked_at_utc": "2026-11-28T18:12:54+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2980,7 +2980,7 @@
       }
     },
     "SK": {
-      "checked_at_utc": "2026-11-28T06:29:09+00:00",
+      "checked_at_utc": "2026-11-28T18:12:54+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -3101,47 +3101,47 @@
     "tier": "1"
   },
   "review_queue": {
-    "candidates_held_total": 198,
-    "candidates_stored": 198,
+    "candidates_held_total": 186,
+    "candidates_stored": 186,
     "sealed": true,
-    "sha256": "e9cdf82402985a043c6a73c8e983b4fd58df8de131a7f0bf59b5614740ec4f5b"
+    "sha256": "67974c75d441894bf5c172b6aacc7b6823c735728b2fb9350a10ffb8c4e37c7d"
   },
   "source_retention": {
     "kept_pre_prune": {
       "covebo": 2,
-      "eures": 203,
+      "eures": 212,
       "goodmorning": 5,
       "hobij": 5,
-      "jobspy_indeed": 201,
+      "jobspy_indeed": 203,
       "nl_jobs": 1,
       "pl_cbop": 49
     },
     "retained_post_prune": {
-      "eures": 151,
-      "jobspy_indeed": 199,
+      "eures": 163,
+      "jobspy_indeed": 200,
       "pl_cbop": 49
     }
   },
   "totals": {
-    "active": 4716,
-    "below_min_score": 13,
-    "contacts_extracted": 118,
-    "excluded": 218,
+    "active": 4738,
+    "below_min_score": 12,
+    "contacts_extracted": 115,
+    "excluded": 222,
     "fetched": 734,
     "l1_dropped": 4,
     "l2_language_excluded": 1,
-    "lifecycle_deactivated": 0,
+    "lifecycle_deactivated": 2,
     "lifecycle_deactivated_total": 123,
     "lifecycle_dead_confirmed": 1,
     "lifecycle_live_confirmed": 39,
-    "lifecycle_reactivated": 1,
-    "new": 51,
+    "lifecycle_reactivated": 2,
+    "new": 22,
     "notified_telegram": 0,
-    "pruned": 7,
-    "reviewed_fills": 13,
+    "pruned": 0,
+    "reviewed_fills": 26,
     "translated_ar": 0,
     "translated_titles": 0,
     "uid_migration": 0,
-    "updated": 363
+    "updated": 398
   }
 }
