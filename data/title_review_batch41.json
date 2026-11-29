@@ -1,0 +1,96 @@
+{
+ "checked_on": "2026-11-29",
+ "method": "manual source review via the live EURES public JSON API (https://europa.eu/eures/api/jv-searchengine/public/jv/id/{source_id}): each posting fetched live from a europa.eu origin page, stored title compared against the live title, and the live body read for role confirmation before translation. Not model output. 12 of 18 candidates in this window returned HTTP 200 with exact title matches and were filled. Six postings returned HTTP 404 (dead postings) and were skipped without a fill: 3bf48d9958d9892b (Magazijnmedewerker Dalfsen); 3bf8a9c89579aa45 (Trukkikuski / varastotyöntekijä päivävuoroon!); 3c5c4e2c062a14c2 (Magasinier / Magasinière (H/F)); 3c755301d7f1fdf8 (MANIPULANT, Skladníci, obsluha manipulačních vozíků); 3d81c3417d310f8e (MAGASINIER VENDEUR H/F); 3e07294d0428848a (Intern Logistiek Medewerker).",
+ "reviews": [
+  {
+   "uid": "3bac3c9259eef033",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MGVmYjU0NDAtNWMxNy00ZTQ5LTg3MTEtMzBkN2ExMmIyYzY4IDgx?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Production worker\" / AR \"عامل إنتاج\"."
+  },
+  {
+   "uid": "3bf48d9958d9892b",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/NjAwZDVmOWQtYzA3NS0yODg3LWUwNjMtNjg5M2IyMGE3NDAyIDQy?lang=en",
+   "note": "Live EURES detail API returned HTTP 404: posting is dead. Skipped without a fill."
+  },
+  {
+   "uid": "3bf8a9c89579aa45",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/ZTU2NmQ1OTMtNjdiOC00YjU1LWJkNjctYmMxMDJjZWY4YTc5IDgx?lang=en",
+   "note": "Live EURES detail API returned HTTP 404: posting is dead. Skipped without a fill."
+  },
+  {
+   "uid": "3c3ac57dbf9dc78a",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTY3MDYxNCA4?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Assembler-packer\" / AR \"عامل تجميع وتغليف\"."
+  },
+  {
+   "uid": "3c407c463d85efdd",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/OGI4ZGQ5MDQtMjFlOC00NWQ2LWJjZmQtMmZlNTcwNTVmMTM0IDM?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Logistics worker | Wondelgem\" / AR \"عامل لوجستيات | فوندلخم\"."
+  },
+  {
+   "uid": "3c5c4e2c062a14c2",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/ODgyNDk5NSA5?lang=en",
+   "note": "Live EURES detail API returned HTTP 404: posting is dead. Skipped without a fill."
+  },
+  {
+   "uid": "3c755301d7f1fdf8",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MzUxOTE2MDA3NzcgNg?lang=en",
+   "note": "Live EURES detail API returned HTTP 404: posting is dead. Skipped without a fill."
+  },
+  {
+   "uid": "3cafe6b77955c3ee",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTQzODUtNDc1LTI2NjE1MjAtMjYtUyAx?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Warehouse helper, automotive industry (m/f/d), full-time\" / AR \"مساعد مستودع في صناعة السيارات (ذكور/إناث)، دوام كامل\"."
+  },
+  {
+   "uid": "3cb064c6c3d45a9c",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/NWRjMDU2NDUtODJkNi00ZDgxLWExMjItYTdmMzcxZWMxZWMyIDgx?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Warehouse worker (Rauma)\" / AR \"عامل مستودع (راوما)\"."
+  },
+  {
+   "uid": "3cbf17c5545af1ca",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MjkzMDY2MiAxOQ?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Technologist in vegetable production\" / AR \"تقني/تقنية في إنتاج الخضروات\"."
+  },
+  {
+   "uid": "3ce3d06cb928ec74",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTQ5MzM5OTggMTI?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Warehouse worker - packaging department (M/F/X)\" / AR \"عامل مستودع - قسم التغليف (ذكور/إناث)\"."
+  },
+  {
+   "uid": "3d3a74c2eb5244e2",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/ZDI3N2MwYTQtMWY1Yi00ZDJmLWE1YjctMmNkMWM5YWU4ZWM3IDM?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Cold-storage warehouse worker\" / AR \"عامل مستودع تبريد\"."
+  },
+  {
+   "uid": "3d3b0ce1042920d9",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/NjM5OTcwMiAxMjE?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Warehouse worker wanted in Norrköping!\" / AR \"مطلوب عمال مستودع في نورشوبينغ!\"."
+  },
+  {
+   "uid": "3d7804d46cfe5733",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTQwNDAtR1lOTDZJVlBLTDVPUk1VRi1TIDE?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Order picker (m/f/d) in Lorsch\" / AR \"عامل تجميع طلبات (ذكور/إناث) في لورش\"."
+  },
+  {
+   "uid": "3d7a5907aa8c4e26",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/NTg5NDIzODY2IDE0MQ?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Cleaning worker in private homes\" / AR \"عامل تنظيف في منازل خاصة\"."
+  },
+  {
+   "uid": "3d81c3417d310f8e",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MjE2Q1dDUCA5?lang=en",
+   "note": "Live EURES detail API returned HTTP 404: posting is dead. Skipped without a fill."
+  },
+  {
+   "uid": "3db12ad7d73ad3bf",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MjkzMzIxNyAxOQ?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Warehouse worker in production\" / AR \"عامل/عاملة مستودع في الإنتاج\"."
+  },
+  {
+   "uid": "3e07294d0428848a",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/OTE1NDNhNWItMjFhZS00NDA0LTkzYTctMjBjZmIwMDk5MWMxIDM?lang=en",
+   "note": "Live EURES detail API returned HTTP 404: posting is dead. Skipped without a fill."
+  }
+ ]
+}
