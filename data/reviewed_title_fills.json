@@ -1,6 +1,6 @@
 {
- "updated_on": "2026-11-30",
- "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json.",
+ "updated_on": "2026-12-01",
+ "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json.",
  "fills": [
   {
    "uid": "2765ea841f84dd71",
@@ -3015,6 +3015,123 @@
    "title_ar": "عامل مستودع (ذكور/إناث)",
    "translated": true,
    "review": "data/title_review_batch42.json"
+  },
+  {
+   "uid": "41228c5a7d2e4427",
+   "expected_title": "Magasinier Cariste (h/f) (H/F)",
+   "expected_source_id": "MjE2UlpLRCA5",
+   "title_en": "Warehouse worker / forklift operator (m/f)",
+   "title_ar": "عامل مستودع وسائق رافعة شوكية (ذكور/إناث)",
+   "translated": true,
+   "review": "data/title_review_batch43.json"
+  },
+  {
+   "uid": "412a8f0984c9406e",
+   "expected_title": "Produktionsmitarbeiter (m/w/d) (Helfer/in - Kunststoff, Kautschuk)",
+   "expected_source_id": "MTIzODItMjAyNi0xMDAxMTAwMDItUyAx",
+   "title_en": "Production worker (m/f/d) - plastics and rubber",
+   "title_ar": "عامل إنتاج (ذكور/إناث) - البلاستيك والمطاط",
+   "translated": true,
+   "review": "data/title_review_batch43.json"
+  },
+  {
+   "uid": "4175fc09f83a9b9f",
+   "expected_title": "Maschinenschlosser (m/w/d) bis 22,65 Euro / Std. (Feinwerkmechaniker/in - Maschinenbau)",
+   "expected_source_id": "MTAwMDEtMTAwMzk3ODkxMC1TIDE",
+   "title_en": "Machine fitter (m/f/d), up to EUR 22.65/hour - mechanical engineering",
+   "title_ar": "عامل تركيب آلات (ذكور/إناث)، حتى 22.65 يورو/ساعة - هندسة ميكانيكية",
+   "translated": true,
+   "review": "data/title_review_batch43.json"
+  },
+  {
+   "uid": "418f737849392e76",
+   "expected_title": "Extrajobb på lager  Helsingborg",
+   "expected_source_id": "NjM5ODE5NCAxMjE",
+   "title_en": "Extra warehouse work in Helsingborg",
+   "title_ar": "عمل إضافي في مستودع في هلسينغبورغ",
+   "translated": true,
+   "review": "data/title_review_batch43.json"
+  },
+  {
+   "uid": "41b436d237686bf5",
+   "expected_title": "Lagerhelfer (gn) Reinraum (Helfer/in - Lagerwirtschaft, Transport)",
+   "expected_source_id": "MTEwODEtSEIxM0c1WThBWERZTTFOMy1TIDE",
+   "title_en": "Warehouse helper (any gender), cleanroom",
+   "title_ar": "مساعد مستودع (لجميع الجنسين)، غرفة نظيفة",
+   "translated": true,
+   "review": "data/title_review_batch43.json"
+  },
+  {
+   "uid": "41f14ef2f84dd9c8",
+   "expected_title": "TK Gemüse Lagerhelfer (m/w/d) (Helfer/in - Lagerwirtschaft, Transport)",
+   "expected_source_id": "MTIwMTYtMTAwMDU5MzQzODItUyAx",
+   "title_en": "Warehouse helper, fruit and vegetables (m/f/d)",
+   "title_ar": "مساعد مستودع، خضروات (ذكور/إناث)",
+   "translated": true,
+   "review": "data/title_review_batch43.json"
+  },
+  {
+   "uid": "41ff031caf854d08",
+   "expected_title": "SKLADIŠTAR/KUĆNI MAJSTOR/KOTLOVNIČAR/RADNIK III. VRSTE/STRUČNI RADNIK NA TEHNIČKOM ODRŽAVANJU",
+   "expected_source_id": "MjkzOTgzMCAxOQ",
+   "title_en": "Warehouse worker / handyman / boiler operator / technical maintenance worker",
+   "title_ar": "عامل مستودع / صيانة منزلية / مشغل غلايات / عامل صيانة فنية",
+   "translated": true,
+   "review": "data/title_review_batch43.json"
+  },
+  {
+   "uid": "42054b08f31920f5",
+   "expected_title": "Reklaamipaigaldaja",
+   "expected_source_id": "MTY3MDA4NSA4",
+   "title_en": "Advertising materials installer",
+   "title_ar": "عامل تركيب مواد إعلانية",
+   "translated": true,
+   "review": "data/title_review_batch43.json"
+  },
+  {
+   "uid": "420b88648d5f10f2",
+   "expected_title": "Magazynier / Magazynierka",
+   "expected_source_id": "MTQ5NDYyODggMTI",
+   "title_en": "Warehouse worker (m/f)",
+   "title_ar": "عامل/عاملة مستودع",
+   "translated": true,
+   "review": "data/title_review_batch43.json"
+  },
+  {
+   "uid": "420de5a61d69bc00",
+   "expected_title": "Lagerhelfer m/w/d (Helfer/in - Papier, Verpackung)",
+   "expected_source_id": "MTQ2NDctMTM5MzA2NjgtUyAx",
+   "title_en": "Warehouse helper (m/f/d) - paper and packaging",
+   "title_ar": "مساعد مستودع (ذكور/إناث) - الورق والتغليف",
+   "translated": true,
+   "review": "data/title_review_batch43.json"
+  },
+  {
+   "uid": "424bf73b29d83ed0",
+   "expected_title": "Rengøringsinspektør hos Dansk Multi Group ApS",
+   "expected_source_id": "ZjYyMTcyNzUtYjIwNS00ZDg3LWE2ZWUtODI1NDI0NDVjY2MwIDc",
+   "title_en": "Cleaning inspector at Dansk Multi Group ApS",
+   "title_ar": "مفتش نظافة في Dansk Multi Group ApS",
+   "translated": true,
+   "review": "data/title_review_batch43.json"
+  },
+  {
+   "uid": "425db155f72019c4",
+   "expected_title": "Magazijnmedewerker Arvato Venlo (237881)",
+   "expected_source_id": "NjEzYjFmM2ItZjgxYS00MmQ5LWUwNjMtNjg5M2IyMGE3ZWY5IDQy",
+   "title_en": "Warehouse worker at Arvato Venlo (237881)",
+   "title_ar": "عامل مستودع في Arvato فينلو (237881)",
+   "translated": true,
+   "review": "data/title_review_batch43.json"
+  },
+  {
+   "uid": "4262c5082b0f663d",
+   "expected_title": "Machiniste (m/f)",
+   "expected_source_id": "MTA2NzU0IDEx",
+   "title_en": "Machine operator (m/f) - earthmoving",
+   "title_ar": "مشغل آلات (ذكور/إناث) - أعمال حفر",
+   "translated": true,
+   "review": "data/title_review_batch43.json"
   }
  ]
 }
