@@ -1,0 +1,96 @@
+{
+ "checked_on": "2026-12-02",
+ "method": "manual source review via the live EURES public JSON API (https://europa.eu/eures/api/jv-searchengine/public/jv/id/{source_id}): each posting fetched live from a europa.eu origin page, stored title compared against the live title, and the live body read for role confirmation before translation. Not model output. 12 of 18 candidates in this window returned HTTP 200 with exact title matches and were filled. Six postings returned HTTP 404 (dead postings) and were skipped without a fill: 42b70e5dc98535dc (Maler und Lackierer / Malergeselle (m/w/d) in Ennepetal (Mal); 42fdef5d9e5a869b (Laotöötaja-tõstukijuht); 43fb3d876638e050 (SKLADIŠTAR/ SKLADIŠTARKA); 4406a31f80a2b758 (Lagerarbeiter (m/w/d) (Kommissionierer/in)); 4409f10dbea2972e (Skladník/skladnice, obsluha manipulačních vozíků, Skladníci,); 444d2af8d5e23075 (Varastotyöntekijä).",
+ "reviews": [
+  {
+   "uid": "42b70e5dc98535dc",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIwNTctWDZFR0ZCUFpUM1lSQU5DMy1TIDE?lang=en",
+   "note": "Live EURES detail API returned HTTP 404: posting is dead. Skipped without a fill."
+  },
+  {
+   "uid": "42c5b5fe2ddafba6",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MjkzMjEwOSAxOQ?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Warehouse worker (m/f)\" / AR \"عامل/عاملة مستودع\"."
+  },
+  {
+   "uid": "42fdef5d9e5a869b",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTY3MDI2OSA4?lang=en",
+   "note": "Live EURES detail API returned HTTP 404: posting is dead. Skipped without a fill."
+  },
+  {
+   "uid": "42fe64d72157b3d4",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTQwNDAtVEZVMUdQTlVHWk9EQ1AxTS1TIDE?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Production helper (m/f/d), from EUR 15.33/hour - quality control\" / AR \"مساعد إنتاج (ذكور/إناث)، من 15.33 يورو/ساعة - مراقبة الجودة\"."
+  },
+  {
+   "uid": "430d5f20a1941636",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MzUxMzI2Njc3NDggNg?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Sales assistant / warehouse worker (m/f) - plumbing and heating supplies\" / AR \"مساعد مبيعات / عامل مستودع (ذكور/إناث) - مستلزمات السباكة والتدفئة\"."
+  },
+  {
+   "uid": "431c2876d4f43787",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MzUxODk3NjA3ODQgNg?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Warehouse worker, handling-equipment operator (m/f)\" / AR \"عامل مستودع، مشغل معدات مناولة (ذكور/إناث)\"."
+  },
+  {
+   "uid": "431caaf8ebfbd021",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/OTE5MzA3MCA5?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Maintenance electrician (m/f)\" / AR \"فني كهرباء صيانة (ذكور/إناث)\"."
+  },
+  {
+   "uid": "43571b986a891f6e",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/ZDdmYWI0MzgtNzVjMy00MTYyLTgxNWYtNmU2Yjk3NDBlYTk5IDM?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Order picker, night shift\" / AR \"عامل تجميع طلبات، وردية ليلية\"."
+  },
+  {
+   "uid": "43848374460cb402",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTM0NDgtME1aR09HTUFNMkxDVjhWNi1TIDE?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Warehouse helper / packing (m/f/d)\" / AR \"مساعد مستودع / تغليف (ذكور/إناث)\"."
+  },
+  {
+   "uid": "43a71ed5a7ef4118",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MzUxNzI1ODA3MjYgNg?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Food production worker, machine operator (m/f)\" / AR \"عامل/عاملة إنتاج غذائي، مشغل آلات\"."
+  },
+  {
+   "uid": "43e62cc6a1899698",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTAwMDEtMTAwMzk3ODg4Ni1TIDE?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Commercial administrator (m/f/d) - wholesale and foreign trade\" / AR \"موظف إداري تجاري (ذكور/إناث) - تجارة الجملة والتجارة الخارجية\"."
+  },
+  {
+   "uid": "43fb3d876638e050",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MjkzNTIyNiAxOQ?lang=en",
+   "note": "Live EURES detail API returned HTTP 404: posting is dead. Skipped without a fill."
+  },
+  {
+   "uid": "4406a31f80a2b758",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTI3MDQtN0VDOTlYTzgwT1hJQ1lFSy1TIDE?lang=en",
+   "note": "Live EURES detail API returned HTTP 404: posting is dead. Skipped without a fill."
+  },
+  {
+   "uid": "4409f10dbea2972e",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MzUxMjQwODc3MTAgNg?lang=en",
+   "note": "Live EURES detail API returned HTTP 404: posting is dead. Skipped without a fill."
+  },
+  {
+   "uid": "44265836232bd18b",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/NWY1ODUzMGItZDQwYi02NzcyLWUwNjMtNjg5M2IyMGE0MjNhIDQy?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Sealer / order picker\" / AR \"عامل تغليف / تجميع طلبات\"."
+  },
+  {
+   "uid": "4431d0aaeb7d6aaa",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIwMTYtMTAwMDU5MDk1ODgtUyAx?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Warehouse helper (m/f/d), 2-shift system\" / AR \"مساعد مستودع (ذكور/إناث)، نظام ورديتين\"."
+  },
+  {
+   "uid": "4438285a2a2703a2",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/ZWQ4YTlkOTYtYmM1Ni00YmU4LWE5OGItMjhkOGYyYmYzN2YyIDM?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body. Translated: EN \"Warehouse workers (m/f)\" / AR \"عاملو مستودع (ذكور/إناث)\"."
+  },
+  {
+   "uid": "444d2af8d5e23075",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/ODlhNzViZDYtZTQzYi00OGVlLWE5YmYtZjI2YzE4YTI1ZjczIDgx?lang=en",
+   "note": "Live EURES detail API returned HTTP 404: posting is dead. Skipped without a fill."
+  }
+ ]
+}
