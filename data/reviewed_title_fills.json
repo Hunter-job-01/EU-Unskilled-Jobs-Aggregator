@@ -1,6 +1,6 @@
 {
- "updated_on": "2026-12-01",
- "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json.",
+ "updated_on": "2026-12-02",
+ "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json.",
  "fills": [
   {
    "uid": "2765ea841f84dd71",
@@ -3132,6 +3132,114 @@
    "title_ar": "مشغل آلات (ذكور/إناث) - أعمال حفر",
    "translated": true,
    "review": "data/title_review_batch43.json"
+  },
+  {
+   "uid": "42c5b5fe2ddafba6",
+   "expected_title": "SKLADIŠTAR/SKLADIŠTARKA",
+   "expected_source_id": "MjkzMjEwOSAxOQ",
+   "title_en": "Warehouse worker (m/f)",
+   "title_ar": "عامل/عاملة مستودع",
+   "translated": true,
+   "review": "data/title_review_batch44.json"
+  },
+  {
+   "uid": "42fe64d72157b3d4",
+   "expected_title": "Produktionshelfer (m/w/d) ab 15,33€/Std.  (Qualitätskontrolleur/in)",
+   "expected_source_id": "MTQwNDAtVEZVMUdQTlVHWk9EQ1AxTS1TIDE",
+   "title_en": "Production helper (m/f/d), from EUR 15.33/hour - quality control",
+   "title_ar": "مساعد إنتاج (ذكور/إناث)، من 15.33 يورو/ساعة - مراقبة الجودة",
+   "translated": true,
+   "review": "data/title_review_batch44.json"
+  },
+  {
+   "uid": "430d5f20a1941636",
+   "expected_title": "Prodejce, skladník (m/ž), Ostatní pracovníci v oblasti prodeje",
+   "expected_source_id": "MzUxMzI2Njc3NDggNg",
+   "title_en": "Sales assistant / warehouse worker (m/f) - plumbing and heating supplies",
+   "title_ar": "مساعد مبيعات / عامل مستودع (ذكور/إناث) - مستلزمات السباكة والتدفئة",
+   "translated": true,
+   "review": "data/title_review_batch44.json"
+  },
+  {
+   "uid": "431c2876d4f43787",
+   "expected_title": "Skladník (m+ž), Skladníci, obsluha manipulačních vozíků",
+   "expected_source_id": "MzUxODk3NjA3ODQgNg",
+   "title_en": "Warehouse worker, handling-equipment operator (m/f)",
+   "title_ar": "عامل مستودع، مشغل معدات مناولة (ذكور/إناث)",
+   "translated": true,
+   "review": "data/title_review_batch44.json"
+  },
+  {
+   "uid": "431caaf8ebfbd021",
+   "expected_title": "Électricien / Électricienne de maintenance (H/F)",
+   "expected_source_id": "OTE5MzA3MCA5",
+   "title_en": "Maintenance electrician (m/f)",
+   "title_ar": "فني كهرباء صيانة (ذكور/إناث)",
+   "translated": true,
+   "review": "data/title_review_batch44.json"
+  },
+  {
+   "uid": "43571b986a891f6e",
+   "expected_title": "Orderpicker Nacht",
+   "expected_source_id": "ZDdmYWI0MzgtNzVjMy00MTYyLTgxNWYtNmU2Yjk3NDBlYTk5IDM",
+   "title_en": "Order picker, night shift",
+   "title_ar": "عامل تجميع طلبات، وردية ليلية",
+   "translated": true,
+   "review": "data/title_review_batch44.json"
+  },
+  {
+   "uid": "43848374460cb402",
+   "expected_title": "Lagerhelfer / Verpackung (m/w/d) (Fachkraft - Lagerlogistik)",
+   "expected_source_id": "MTM0NDgtME1aR09HTUFNMkxDVjhWNi1TIDE",
+   "title_en": "Warehouse helper / packing (m/f/d)",
+   "title_ar": "مساعد مستودع / تغليف (ذكور/إناث)",
+   "translated": true,
+   "review": "data/title_review_batch44.json"
+  },
+  {
+   "uid": "43a71ed5a7ef4118",
+   "expected_title": "dělník/dělnice potravinářského provozu, Obsluha ostatních strojů a zařízení na výrobu, zpracování, uchování potravin a příbuzných výrobků",
+   "expected_source_id": "MzUxNzI1ODA3MjYgNg",
+   "title_en": "Food production worker, machine operator (m/f)",
+   "title_ar": "عامل/عاملة إنتاج غذائي، مشغل آلات",
+   "translated": true,
+   "review": "data/title_review_batch44.json"
+  },
+  {
+   "uid": "43e62cc6a1899698",
+   "expected_title": "kaufmännische Sachbearbeitung (m/w/d) (Kaufmann/-frau - Groß- und Außenhandel (Großhandel))",
+   "expected_source_id": "MTAwMDEtMTAwMzk3ODg4Ni1TIDE",
+   "title_en": "Commercial administrator (m/f/d) - wholesale and foreign trade",
+   "title_ar": "موظف إداري تجاري (ذكور/إناث) - تجارة الجملة والتجارة الخارجية",
+   "translated": true,
+   "review": "data/title_review_batch44.json"
+  },
+  {
+   "uid": "44265836232bd18b",
+   "expected_title": "Sealer / Orderpicker",
+   "expected_source_id": "NWY1ODUzMGItZDQwYi02NzcyLWUwNjMtNjg5M2IyMGE0MjNhIDQy",
+   "title_en": "Sealer / order picker",
+   "title_ar": "عامل تغليف / تجميع طلبات",
+   "translated": true,
+   "review": "data/title_review_batch44.json"
+  },
+  {
+   "uid": "4431d0aaeb7d6aaa",
+   "expected_title": "Lagerhelfer m/w/d 2 Schichtsystem (Lager- und Transportarbeiter/in)",
+   "expected_source_id": "MTIwMTYtMTAwMDU5MDk1ODgtUyAx",
+   "title_en": "Warehouse helper (m/f/d), 2-shift system",
+   "title_ar": "مساعد مستودع (ذكور/إناث)، نظام ورديتين",
+   "translated": true,
+   "review": "data/title_review_batch44.json"
+  },
+  {
+   "uid": "4438285a2a2703a2",
+   "expected_title": "Magazijniers",
+   "expected_source_id": "ZWQ4YTlkOTYtYmM1Ni00YmU4LWE5OGItMjhkOGYyYmYzN2YyIDM",
+   "title_en": "Warehouse workers (m/f)",
+   "title_ar": "عاملو مستودع (ذكور/إناث)",
+   "translated": true,
+   "review": "data/title_review_batch44.json"
   }
  ]
 }
