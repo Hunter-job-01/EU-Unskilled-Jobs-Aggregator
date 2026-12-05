@@ -217,7 +217,7 @@
       },
       "jobspy": {
         "errors": [],
-        "fetched": 27,
+        "fetched": 28,
         "notes": [],
         "status": "ok"
       },
@@ -496,7 +496,7 @@
       },
       "telegram_channels": {
         "errors": [],
-        "fetched": 30,
+        "fetched": 23,
         "notes": [],
         "status": "ok"
       }
@@ -676,8 +676,8 @@
       }
     }
   },
-  "duration_sec": 649.1,
-  "last_run_utc": "2026-12-05T14:39:06+00:00",
+  "duration_sec": 628.6,
+  "last_run_utc": "2026-12-05T23:29:03+00:00",
   "latest_by_country": {
     "AT": {
       "checked_at_utc": "2026-12-05T11:21:54+00:00",
@@ -1033,7 +1033,7 @@
       }
     },
     "CZ": {
-      "checked_at_utc": "2026-12-05T14:39:06+00:00",
+      "checked_at_utc": "2026-12-05T23:29:03+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1119,7 +1119,7 @@
       }
     },
     "DE": {
-      "checked_at_utc": "2026-12-05T14:39:06+00:00",
+      "checked_at_utc": "2026-12-05T23:29:03+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1831,7 +1831,7 @@
       }
     },
     "HU": {
-      "checked_at_utc": "2026-12-05T14:39:06+00:00",
+      "checked_at_utc": "2026-12-05T23:29:03+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1881,7 +1881,7 @@
         },
         "jobspy": {
           "errors": [],
-          "fetched": 27,
+          "fetched": 28,
           "notes": [],
           "status": "ok"
         },
@@ -2095,7 +2095,7 @@
       }
     },
     "LT": {
-      "checked_at_utc": "2026-12-05T14:39:06+00:00",
+      "checked_at_utc": "2026-12-05T23:29:03+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2459,7 +2459,7 @@
       }
     },
     "NL": {
-      "checked_at_utc": "2026-12-05T14:39:06+00:00",
+      "checked_at_utc": "2026-12-05T23:29:03+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2541,7 +2541,7 @@
       }
     },
     "PL": {
-      "checked_at_utc": "2026-12-05T14:39:06+00:00",
+      "checked_at_utc": "2026-12-05T23:29:03+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2617,7 +2617,7 @@
         },
         "telegram_channels": {
           "errors": [],
-          "fetched": 30,
+          "fetched": 23,
           "notes": [],
           "status": "ok"
         }
@@ -2712,7 +2712,7 @@
       }
     },
     "RO": {
-      "checked_at_utc": "2026-12-05T14:39:06+00:00",
+      "checked_at_utc": "2026-12-05T23:29:03+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2980,7 +2980,7 @@
       }
     },
     "SK": {
-      "checked_at_utc": "2026-12-05T14:39:06+00:00",
+      "checked_at_utc": "2026-12-05T23:29:03+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -3101,54 +3101,54 @@
     "tier": "1"
   },
   "review_queue": {
-    "candidates_held_total": 198,
-    "candidates_stored": 198,
+    "candidates_held_total": 196,
+    "candidates_stored": 196,
     "sealed": true,
-    "sha256": "a0605d430fe1f6307e5fd5da0c86deb34e8eb25dd5e22e34a4c59b78374e7b09"
+    "sha256": "43227f59d0704dfc6208fcc83ac2d8769a77a073dc83f050ad934943ada6ee8c"
   },
   "source_retention": {
     "kept_pre_prune": {
       "covebo": 2,
       "czech_mpsv": 3,
-      "eures": 212,
-      "goodmorning": 6,
-      "hobij": 5,
-      "jobspy_indeed": 197,
+      "eures": 211,
+      "goodmorning": 3,
+      "hobij": 6,
+      "jobspy_indeed": 195,
       "nl_jobs": 1,
       "ottoworkforce": 2,
       "pl_cbop": 49,
-      "telegram_polandworkportal": 7,
+      "telegram_polandworkportal": 1,
       "telegram_teealpl": 11
     },
     "retained_post_prune": {
       "czech_mpsv": 1,
       "eures": 115,
-      "jobspy_indeed": 193,
+      "jobspy_indeed": 191,
       "pl_cbop": 27,
-      "telegram_polandworkportal": 7,
+      "telegram_polandworkportal": 1,
       "telegram_teealpl": 11
     }
   },
   "totals": {
-    "active": 4262,
+    "active": 4265,
     "below_min_score": 15,
-    "contacts_extracted": 141,
-    "excluded": 273,
-    "fetched": 810,
-    "l1_dropped": 4,
+    "contacts_extracted": 134,
+    "excluded": 278,
+    "fetched": 804,
+    "l1_dropped": 3,
     "l2_language_excluded": 1,
-    "lifecycle_deactivated": 0,
-    "lifecycle_deactivated_total": 82,
+    "lifecycle_deactivated": 1,
+    "lifecycle_deactivated_total": 83,
     "lifecycle_dead_confirmed": 1,
     "lifecycle_live_confirmed": 39,
     "lifecycle_reactivated": 0,
-    "new": 40,
+    "new": 6,
     "notified_telegram": 0,
-    "pruned": 1,
-    "reviewed_fills": 20,
+    "pruned": 3,
+    "reviewed_fills": 9,
     "translated_ar": 0,
     "translated_titles": 0,
     "uid_migration": 0,
-    "updated": 324
+    "updated": 353
   }
 }
