@@ -217,7 +217,7 @@
       },
       "jobspy": {
         "errors": [],
-        "fetched": 28,
+        "fetched": 26,
         "notes": [],
         "status": "ok"
       },
@@ -676,8 +676,8 @@
       }
     }
   },
-  "duration_sec": 651.6,
-  "last_run_utc": "2026-12-06T14:41:27+00:00",
+  "duration_sec": 728.9,
+  "last_run_utc": "2026-12-06T23:39:25+00:00",
   "latest_by_country": {
     "AT": {
       "checked_at_utc": "2026-12-06T04:35:21+00:00",
@@ -1066,7 +1066,7 @@
       }
     },
     "CZ": {
-      "checked_at_utc": "2026-12-06T14:41:27+00:00",
+      "checked_at_utc": "2026-12-06T23:39:25+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1152,7 +1152,7 @@
       }
     },
     "DE": {
-      "checked_at_utc": "2026-12-06T14:41:27+00:00",
+      "checked_at_utc": "2026-12-06T23:39:25+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1931,7 +1931,7 @@
       }
     },
     "HU": {
-      "checked_at_utc": "2026-12-06T14:41:27+00:00",
+      "checked_at_utc": "2026-12-06T23:39:25+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1981,7 +1981,7 @@
         },
         "jobspy": {
           "errors": [],
-          "fetched": 28,
+          "fetched": 26,
           "notes": [],
           "status": "ok"
         },
@@ -2195,7 +2195,7 @@
       }
     },
     "LT": {
-      "checked_at_utc": "2026-12-06T14:41:27+00:00",
+      "checked_at_utc": "2026-12-06T23:39:25+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2591,7 +2591,7 @@
       }
     },
     "NL": {
-      "checked_at_utc": "2026-12-06T14:41:27+00:00",
+      "checked_at_utc": "2026-12-06T23:39:25+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2673,7 +2673,7 @@
       }
     },
     "PL": {
-      "checked_at_utc": "2026-12-06T14:41:27+00:00",
+      "checked_at_utc": "2026-12-06T23:39:25+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2844,7 +2844,7 @@
       }
     },
     "RO": {
-      "checked_at_utc": "2026-12-06T14:41:27+00:00",
+      "checked_at_utc": "2026-12-06T23:39:25+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -3144,7 +3144,7 @@
       }
     },
     "SK": {
-      "checked_at_utc": "2026-12-06T14:41:27+00:00",
+      "checked_at_utc": "2026-12-06T23:39:25+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -3268,7 +3268,7 @@
     "candidates_held_total": 189,
     "candidates_stored": 189,
     "sealed": true,
-    "sha256": "8dea27ff1fd7c7978878f486b74d836a4f6f5746cc44ff2fbe0992591038748f"
+    "sha256": "0153331fbf4197e46ee2d75c7bd1ac49fdb1e564e1d96384fee218076c93620e"
   },
   "source_retention": {
     "kept_pre_prune": {
@@ -3277,7 +3277,7 @@
       "eures": 215,
       "goodmorning": 4,
       "hobij": 5,
-      "jobspy_indeed": 198,
+      "jobspy_indeed": 196,
       "nl_jobs": 1,
       "ottoworkforce": 2,
       "pl_cbop": 49,
@@ -3286,23 +3286,23 @@
     "retained_post_prune": {
       "czech_mpsv": 1,
       "eures": 116,
-      "jobspy_indeed": 193,
+      "jobspy_indeed": 192,
       "pl_cbop": 25,
       "telegram_polandworkportal": 1
     }
   },
   "totals": {
-    "active": 4195,
-    "below_min_score": 13,
-    "contacts_extracted": 140,
-    "excluded": 265,
-    "fetched": 782,
+    "active": 4198,
+    "below_min_score": 12,
+    "contacts_extracted": 142,
+    "excluded": 266,
+    "fetched": 780,
     "l1_dropped": 4,
-    "l2_language_excluded": 1,
+    "l2_language_excluded": 2,
     "lifecycle_deactivated": 0,
     "lifecycle_deactivated_total": 92,
-    "lifecycle_dead_confirmed": 0,
-    "lifecycle_live_confirmed": 38,
+    "lifecycle_dead_confirmed": 1,
+    "lifecycle_live_confirmed": 39,
     "lifecycle_reactivated": 0,
     "new": 3,
     "notified_telegram": 0,
@@ -3311,6 +3311,6 @@
     "translated_ar": 0,
     "translated_titles": 0,
     "uid_migration": 0,
-    "updated": 341
+    "updated": 340
   }
 }
