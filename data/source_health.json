@@ -70,9 +70,28 @@
       "status": "ok"
     },
     "anyworkanywhere|CZ": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "CZ",
-      "duration_sec": 15.3,
+      "duration_sec": 4.2,
+      "errors": [],
+      "fetched": 0,
+      "kept": 0,
+      "notes": [
+        "reused 1491 sitemap urls fetched earlier this run"
+      ],
+      "source": "anyworkanywhere",
+      "stats": {
+        "expired_skipped": 5,
+        "other_country": 5,
+        "pages_fetched": 10,
+        "urls_consumed": 20
+      },
+      "status": "ok"
+    },
+    "anyworkanywhere|DE": {
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
+      "country": "DE",
+      "duration_sec": 3.8,
       "errors": [],
       "fetched": 0,
       "kept": 0,
@@ -82,25 +101,6 @@
       "source": "anyworkanywhere",
       "stats": {
         "other_country": 10,
-        "pages_fetched": 10,
-        "urls_consumed": 20
-      },
-      "status": "ok"
-    },
-    "anyworkanywhere|DE": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
-      "country": "DE",
-      "duration_sec": 2.4,
-      "errors": [],
-      "fetched": 0,
-      "kept": 0,
-      "notes": [
-        "reused 1491 sitemap urls fetched earlier this run"
-      ],
-      "source": "anyworkanywhere",
-      "stats": {
-        "expired_skipped": 4,
-        "other_country": 6,
         "pages_fetched": 10,
         "urls_consumed": 30
       },
@@ -234,9 +234,9 @@
       "status": "ok"
     },
     "anyworkanywhere|HU": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "HU",
-      "duration_sec": 2.4,
+      "duration_sec": 5.8,
       "errors": [],
       "fetched": 0,
       "kept": 0,
@@ -288,9 +288,9 @@
       "status": "ok"
     },
     "anyworkanywhere|LT": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "LT",
-      "duration_sec": 2.5,
+      "duration_sec": 1.9,
       "errors": [],
       "fetched": 0,
       "kept": 0,
@@ -361,9 +361,9 @@
       "status": "ok"
     },
     "anyworkanywhere|NL": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "NL",
-      "duration_sec": 2.4,
+      "duration_sec": 9.7,
       "errors": [],
       "fetched": 0,
       "kept": 0,
@@ -379,16 +379,16 @@
       "status": "ok"
     },
     "anyworkanywhere|PL": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "PL",
-      "duration_sec": 41.3,
+      "duration_sec": 42.8,
       "errors": [],
-      "fetched": 0,
+      "fetched": 1,
       "kept": 0,
       "notes": [],
       "source": "anyworkanywhere",
       "stats": {
-        "other_country": 10,
+        "other_country": 9,
         "pages_fetched": 10,
         "sitemap_urls": 1491,
         "urls_consumed": 10
@@ -414,17 +414,18 @@
       "status": "ok"
     },
     "anyworkanywhere|RO": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "RO",
-      "duration_sec": 6.0,
+      "duration_sec": 1.9,
       "errors": [],
-      "fetched": 1,
+      "fetched": 0,
       "kept": 0,
       "notes": [
         "reused 1491 sitemap urls fetched earlier this run"
       ],
       "source": "anyworkanywhere",
       "stats": {
+        "expired_skipped": 1,
         "other_country": 9,
         "pages_fetched": 10,
         "urls_consumed": 60
@@ -468,9 +469,9 @@
       "status": "ok"
     },
     "anyworkanywhere|SK": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "SK",
-      "duration_sec": 4.6,
+      "duration_sec": 1.8,
       "errors": [],
       "fetched": 0,
       "kept": 0,
@@ -554,7 +555,7 @@
       "status": "ok"
     },
     "arbeitnow|CZ": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "CZ",
       "duration_sec": 0.0,
       "errors": [],
@@ -566,25 +567,25 @@
       "source": "arbeitnow",
       "stats": {
         "non_eu_rejects": 61,
-        "quarantined": 393
+        "quarantined": 451
       },
       "status": "ok"
     },
     "arbeitnow|DE": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "DE",
       "duration_sec": 0.0,
       "errors": [],
-      "fetched": 13,
+      "fetched": 3,
       "kept": 0,
       "notes": [
         "reused 600 rows fetched earlier this run"
       ],
       "source": "arbeitnow",
       "stats": {
-        "early_title_excluded": 42,
+        "early_title_excluded": 19,
         "non_eu_rejects": 61,
-        "quarantined": 393
+        "quarantined": 451
       },
       "status": "ok"
     },
@@ -709,7 +710,7 @@
       "status": "ok"
     },
     "arbeitnow|HU": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "HU",
       "duration_sec": 0.0,
       "errors": [],
@@ -721,7 +722,7 @@
       "source": "arbeitnow",
       "stats": {
         "non_eu_rejects": 61,
-        "quarantined": 393
+        "quarantined": 451
       },
       "status": "ok"
     },
@@ -760,7 +761,7 @@
       "status": "ok"
     },
     "arbeitnow|LT": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "LT",
       "duration_sec": 0.0,
       "errors": [],
@@ -772,7 +773,7 @@
       "source": "arbeitnow",
       "stats": {
         "non_eu_rejects": 61,
-        "quarantined": 393
+        "quarantined": 451
       },
       "status": "ok"
     },
@@ -828,27 +829,27 @@
       "status": "ok"
     },
     "arbeitnow|NL": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "NL",
       "duration_sec": 0.0,
       "errors": [],
-      "fetched": 23,
+      "fetched": 12,
       "kept": 0,
       "notes": [
         "reused 600 rows fetched earlier this run"
       ],
       "source": "arbeitnow",
       "stats": {
-        "early_title_excluded": 40,
+        "early_title_excluded": 35,
         "non_eu_rejects": 61,
-        "quarantined": 393
+        "quarantined": 451
       },
       "status": "ok"
     },
     "arbeitnow|PL": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "PL",
-      "duration_sec": 7.0,
+      "duration_sec": 3.8,
       "errors": [],
       "fetched": 0,
       "kept": 0,
@@ -857,7 +858,7 @@
       "stats": {
         "non_eu_rejects": 61,
         "pages_fetched": 2,
-        "quarantined": 393,
+        "quarantined": 451,
         "rows_returned": 600
       },
       "status": "ok"
@@ -880,7 +881,7 @@
       "status": "ok"
     },
     "arbeitnow|RO": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "RO",
       "duration_sec": 0.0,
       "errors": [],
@@ -892,7 +893,7 @@
       "source": "arbeitnow",
       "stats": {
         "non_eu_rejects": 61,
-        "quarantined": 393
+        "quarantined": 451
       },
       "status": "ok"
     },
@@ -931,7 +932,7 @@
       "status": "ok"
     },
     "arbeitnow|SK": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "SK",
       "duration_sec": 0.0,
       "errors": [],
@@ -943,7 +944,7 @@
       "source": "arbeitnow",
       "stats": {
         "non_eu_rejects": 61,
-        "quarantined": 393
+        "quarantined": 451
       },
       "status": "ok"
     },
@@ -1004,7 +1005,7 @@
       "status": "skipped"
     },
     "covebo|CZ": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "CZ",
       "duration_sec": 0.0,
       "errors": [],
@@ -1018,7 +1019,7 @@
       "status": "skipped"
     },
     "covebo|DE": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "DE",
       "duration_sec": 0.0,
       "errors": [],
@@ -1130,7 +1131,7 @@
       "status": "skipped"
     },
     "covebo|HU": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "HU",
       "duration_sec": 0.0,
       "errors": [],
@@ -1172,7 +1173,7 @@
       "status": "skipped"
     },
     "covebo|LT": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "LT",
       "duration_sec": 0.0,
       "errors": [],
@@ -1228,9 +1229,9 @@
       "status": "skipped"
     },
     "covebo|NL": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "NL",
-      "duration_sec": 42.3,
+      "duration_sec": 39.3,
       "errors": [],
       "fetched": 10,
       "kept": 3,
@@ -1245,7 +1246,7 @@
       "status": "ok"
     },
     "covebo|PL": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "PL",
       "duration_sec": 0.0,
       "errors": [],
@@ -1273,7 +1274,7 @@
       "status": "skipped"
     },
     "covebo|RO": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "RO",
       "duration_sec": 0.0,
       "errors": [],
@@ -1315,7 +1316,7 @@
       "status": "skipped"
     },
     "covebo|SK": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "SK",
       "duration_sec": 0.0,
       "errors": [],
@@ -1385,22 +1386,22 @@
       "status": "skipped"
     },
     "czech_mpsv|CZ": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "CZ",
-      "duration_sec": 2.2,
+      "duration_sec": 1.8,
       "errors": [],
       "fetched": 50,
       "kept": 4,
       "notes": [],
       "source": "czech_mpsv",
       "stats": {
-        "quarantined": 1436,
-        "rows_streamed": 1487
+        "quarantined": 1437,
+        "rows_streamed": 1488
       },
       "status": "ok"
     },
     "czech_mpsv|DE": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "DE",
       "duration_sec": 0.0,
       "errors": [],
@@ -1512,7 +1513,7 @@
       "status": "skipped"
     },
     "czech_mpsv|HU": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "HU",
       "duration_sec": 0.0,
       "errors": [],
@@ -1554,7 +1555,7 @@
       "status": "skipped"
     },
     "czech_mpsv|LT": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "LT",
       "duration_sec": 0.0,
       "errors": [],
@@ -1610,7 +1611,7 @@
       "status": "skipped"
     },
     "czech_mpsv|NL": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "NL",
       "duration_sec": 0.0,
       "errors": [],
@@ -1624,7 +1625,7 @@
       "status": "skipped"
     },
     "czech_mpsv|PL": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "PL",
       "duration_sec": 0.0,
       "errors": [],
@@ -1652,7 +1653,7 @@
       "status": "skipped"
     },
     "czech_mpsv|RO": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "RO",
       "duration_sec": 0.0,
       "errors": [],
@@ -1694,7 +1695,7 @@
       "status": "skipped"
     },
     "czech_mpsv|SK": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "SK",
       "duration_sec": 0.0,
       "errors": [],
@@ -1758,26 +1759,26 @@
       "status": "ok"
     },
     "eures|CZ": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "CZ",
-      "duration_sec": 8.0,
+      "duration_sec": 26.6,
       "errors": [],
       "fetched": 50,
-      "kept": 41,
+      "kept": 42,
       "notes": [],
       "source": "eures",
       "stats": {
-        "early_title_excluded": 1
+        "early_title_excluded": 2
       },
       "status": "ok"
     },
     "eures|DE": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "DE",
-      "duration_sec": 4.8,
+      "duration_sec": 3.0,
       "errors": [],
       "fetched": 50,
-      "kept": 44,
+      "kept": 45,
       "notes": [],
       "source": "eures",
       "stats": {},
@@ -1872,12 +1873,12 @@
       "status": "ok"
     },
     "eures|HU": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "HU",
-      "duration_sec": 8.7,
+      "duration_sec": 8.4,
       "errors": [],
       "fetched": 50,
-      "kept": 5,
+      "kept": 6,
       "notes": [],
       "source": "eures",
       "stats": {},
@@ -1912,9 +1913,9 @@
       "status": "ok"
     },
     "eures|LT": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "LT",
-      "duration_sec": 4.6,
+      "duration_sec": 10.3,
       "errors": [],
       "fetched": 50,
       "kept": 12,
@@ -1966,9 +1967,9 @@
       "status": "ok"
     },
     "eures|NL": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "NL",
-      "duration_sec": 4.6,
+      "duration_sec": 7.5,
       "errors": [],
       "fetched": 50,
       "kept": 39,
@@ -1978,9 +1979,9 @@
       "status": "ok"
     },
     "eures|PL": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "PL",
-      "duration_sec": 11.3,
+      "duration_sec": 9.6,
       "errors": [],
       "fetched": 50,
       "kept": 38,
@@ -2004,9 +2005,9 @@
       "status": "ok"
     },
     "eures|RO": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "RO",
-      "duration_sec": 4.2,
+      "duration_sec": 5.5,
       "errors": [],
       "fetched": 50,
       "kept": 34,
@@ -2040,9 +2041,9 @@
       "status": "ok"
     },
     "eures|SK": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "SK",
-      "duration_sec": 4.7,
+      "duration_sec": 4.9,
       "errors": [],
       "fetched": 50,
       "kept": 19,
@@ -2110,7 +2111,7 @@
       "status": "skipped"
     },
     "goodmorning|CZ": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "CZ",
       "duration_sec": 0.0,
       "errors": [],
@@ -2124,7 +2125,7 @@
       "status": "skipped"
     },
     "goodmorning|DE": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "DE",
       "duration_sec": 0.0,
       "errors": [],
@@ -2236,7 +2237,7 @@
       "status": "skipped"
     },
     "goodmorning|HU": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "HU",
       "duration_sec": 0.0,
       "errors": [],
@@ -2278,7 +2279,7 @@
       "status": "skipped"
     },
     "goodmorning|LT": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "LT",
       "duration_sec": 0.0,
       "errors": [],
@@ -2334,9 +2335,9 @@
       "status": "skipped"
     },
     "goodmorning|NL": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "NL",
-      "duration_sec": 34.7,
+      "duration_sec": 36.0,
       "errors": [],
       "fetched": 10,
       "kept": 3,
@@ -2351,7 +2352,7 @@
       "status": "ok"
     },
     "goodmorning|PL": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "PL",
       "duration_sec": 0.0,
       "errors": [],
@@ -2379,7 +2380,7 @@
       "status": "skipped"
     },
     "goodmorning|RO": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "RO",
       "duration_sec": 0.0,
       "errors": [],
@@ -2421,7 +2422,7 @@
       "status": "skipped"
     },
     "goodmorning|SK": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "SK",
       "duration_sec": 0.0,
       "errors": [],
@@ -2491,7 +2492,7 @@
       "status": "skipped"
     },
     "hobij|CZ": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "CZ",
       "duration_sec": 0.0,
       "errors": [],
@@ -2505,7 +2506,7 @@
       "status": "skipped"
     },
     "hobij|DE": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "DE",
       "duration_sec": 0.0,
       "errors": [],
@@ -2617,7 +2618,7 @@
       "status": "skipped"
     },
     "hobij|HU": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "HU",
       "duration_sec": 0.0,
       "errors": [],
@@ -2659,7 +2660,7 @@
       "status": "skipped"
     },
     "hobij|LT": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "LT",
       "duration_sec": 0.0,
       "errors": [],
@@ -2715,12 +2716,12 @@
       "status": "skipped"
     },
     "hobij|NL": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "NL",
-      "duration_sec": 40.1,
+      "duration_sec": 43.0,
       "errors": [],
       "fetched": 10,
-      "kept": 7,
+      "kept": 2,
       "notes": [],
       "source": "hobij",
       "stats": {
@@ -2732,7 +2733,7 @@
       "status": "ok"
     },
     "hobij|PL": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "PL",
       "duration_sec": 0.0,
       "errors": [],
@@ -2760,7 +2761,7 @@
       "status": "skipped"
     },
     "hobij|RO": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "RO",
       "duration_sec": 0.0,
       "errors": [],
@@ -2802,7 +2803,7 @@
       "status": "skipped"
     },
     "hobij|SK": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "SK",
       "duration_sec": 0.0,
       "errors": [],
@@ -2868,9 +2869,9 @@
       "status": "skipped"
     },
     "jobspy|CZ": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "CZ",
-      "duration_sec": 16.1,
+      "duration_sec": 15.9,
       "errors": [],
       "fetched": 50,
       "kept": 38,
@@ -2880,12 +2881,12 @@
       "status": "ok"
     },
     "jobspy|DE": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "DE",
-      "duration_sec": 5.9,
+      "duration_sec": 6.7,
       "errors": [],
       "fetched": 50,
-      "kept": 41,
+      "kept": 44,
       "notes": [],
       "source": "jobspy",
       "stats": {},
@@ -2980,9 +2981,9 @@
       "status": "skipped"
     },
     "jobspy|HU": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "HU",
-      "duration_sec": 20.3,
+      "duration_sec": 19.2,
       "errors": [],
       "fetched": 28,
       "kept": 22,
@@ -3016,7 +3017,7 @@
       "status": "ok"
     },
     "jobspy|LT": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "LT",
       "duration_sec": 0.0,
       "errors": [],
@@ -3070,21 +3071,21 @@
       "status": "skipped"
     },
     "jobspy|NL": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "NL",
-      "duration_sec": 13.1,
+      "duration_sec": 12.9,
       "errors": [],
       "fetched": 50,
-      "kept": 43,
+      "kept": 42,
       "notes": [],
       "source": "jobspy",
       "stats": {},
       "status": "ok"
     },
     "jobspy|PL": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "PL",
-      "duration_sec": 16.3,
+      "duration_sec": 12.4,
       "errors": [],
       "fetched": 50,
       "kept": 48,
@@ -3106,9 +3107,9 @@
       "status": "ok"
     },
     "jobspy|RO": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "RO",
-      "duration_sec": 23.8,
+      "duration_sec": 25.0,
       "errors": [],
       "fetched": 11,
       "kept": 5,
@@ -3144,7 +3145,7 @@
       "status": "skipped"
     },
     "jobspy|SK": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "SK",
       "duration_sec": 0.0,
       "errors": [],
@@ -3214,7 +3215,7 @@
       "status": "skipped"
     },
     "latvia_nva|CZ": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "CZ",
       "duration_sec": 0.0,
       "errors": [],
@@ -3228,7 +3229,7 @@
       "status": "skipped"
     },
     "latvia_nva|DE": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "DE",
       "duration_sec": 0.0,
       "errors": [],
@@ -3340,7 +3341,7 @@
       "status": "skipped"
     },
     "latvia_nva|HU": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "HU",
       "duration_sec": 0.0,
       "errors": [],
@@ -3382,7 +3383,7 @@
       "status": "skipped"
     },
     "latvia_nva|LT": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "LT",
       "duration_sec": 0.0,
       "errors": [],
@@ -3440,7 +3441,7 @@
       "status": "skipped"
     },
     "latvia_nva|NL": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "NL",
       "duration_sec": 0.0,
       "errors": [],
@@ -3454,7 +3455,7 @@
       "status": "skipped"
     },
     "latvia_nva|PL": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "PL",
       "duration_sec": 0.0,
       "errors": [],
@@ -3482,7 +3483,7 @@
       "status": "skipped"
     },
     "latvia_nva|RO": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "RO",
       "duration_sec": 0.0,
       "errors": [],
@@ -3524,7 +3525,7 @@
       "status": "skipped"
     },
     "latvia_nva|SK": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "SK",
       "duration_sec": 0.0,
       "errors": [],
@@ -3667,9 +3668,9 @@
       "status": "ok"
     },
     "nl_jobs|CZ": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "CZ",
-      "duration_sec": 3.0,
+      "duration_sec": 3.1,
       "errors": [],
       "fetched": 0,
       "kept": 0,
@@ -3700,9 +3701,9 @@
       "status": "ok"
     },
     "nl_jobs|DE": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "DE",
-      "duration_sec": 2.8,
+      "duration_sec": 2.9,
       "errors": [],
       "fetched": 0,
       "kept": 0,
@@ -3962,9 +3963,9 @@
       "status": "ok"
     },
     "nl_jobs|HU": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "HU",
-      "duration_sec": 3.0,
+      "duration_sec": 3.7,
       "errors": [],
       "fetched": 0,
       "kept": 0,
@@ -4061,9 +4062,9 @@
       "status": "ok"
     },
     "nl_jobs|LT": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "LT",
-      "duration_sec": 2.9,
+      "duration_sec": 2.5,
       "errors": [],
       "fetched": 0,
       "kept": 0,
@@ -4193,9 +4194,9 @@
       "status": "ok"
     },
     "nl_jobs|NL": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "NL",
-      "duration_sec": 10.6,
+      "duration_sec": 8.5,
       "errors": [],
       "fetched": 2,
       "kept": 1,
@@ -4225,9 +4226,9 @@
       "status": "ok"
     },
     "nl_jobs|PL": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "PL",
-      "duration_sec": 4.8,
+      "duration_sec": 2.9,
       "errors": [],
       "fetched": 0,
       "kept": 0,
@@ -4290,9 +4291,9 @@
       "status": "ok"
     },
     "nl_jobs|RO": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "RO",
-      "duration_sec": 2.9,
+      "duration_sec": 2.6,
       "errors": [],
       "fetched": 0,
       "kept": 0,
@@ -4389,7 +4390,7 @@
       "status": "ok"
     },
     "nl_jobs|SK": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "SK",
       "duration_sec": 2.9,
       "errors": [],
@@ -4478,7 +4479,7 @@
       "status": "skipped"
     },
     "ottoworkforce|CZ": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "CZ",
       "duration_sec": 0.0,
       "errors": [],
@@ -4492,7 +4493,7 @@
       "status": "skipped"
     },
     "ottoworkforce|DE": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "DE",
       "duration_sec": 0.0,
       "errors": [],
@@ -4604,7 +4605,7 @@
       "status": "skipped"
     },
     "ottoworkforce|HU": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "HU",
       "duration_sec": 0.0,
       "errors": [],
@@ -4646,7 +4647,7 @@
       "status": "skipped"
     },
     "ottoworkforce|LT": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "LT",
       "duration_sec": 0.0,
       "errors": [],
@@ -4702,9 +4703,9 @@
       "status": "skipped"
     },
     "ottoworkforce|NL": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "NL",
-      "duration_sec": 38.0,
+      "duration_sec": 45.7,
       "errors": [],
       "fetched": 9,
       "kept": 2,
@@ -4724,7 +4725,7 @@
       "status": "ok"
     },
     "ottoworkforce|PL": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "PL",
       "duration_sec": 0.0,
       "errors": [],
@@ -4752,7 +4753,7 @@
       "status": "skipped"
     },
     "ottoworkforce|RO": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "RO",
       "duration_sec": 0.0,
       "errors": [],
@@ -4794,7 +4795,7 @@
       "status": "skipped"
     },
     "ottoworkforce|SK": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "SK",
       "duration_sec": 0.0,
       "errors": [],
@@ -4864,7 +4865,7 @@
       "status": "skipped"
     },
     "pl_cbop|CZ": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "CZ",
       "duration_sec": 0.0,
       "errors": [],
@@ -4878,7 +4879,7 @@
       "status": "skipped"
     },
     "pl_cbop|DE": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "DE",
       "duration_sec": 0.0,
       "errors": [],
@@ -4990,7 +4991,7 @@
       "status": "skipped"
     },
     "pl_cbop|HU": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "HU",
       "duration_sec": 0.0,
       "errors": [],
@@ -5032,7 +5033,7 @@
       "status": "skipped"
     },
     "pl_cbop|LT": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "LT",
       "duration_sec": 0.0,
       "errors": [],
@@ -5088,7 +5089,7 @@
       "status": "skipped"
     },
     "pl_cbop|NL": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "NL",
       "duration_sec": 0.0,
       "errors": [],
@@ -5102,9 +5103,9 @@
       "status": "skipped"
     },
     "pl_cbop|PL": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "PL",
-      "duration_sec": 20.1,
+      "duration_sec": 16.8,
       "errors": [],
       "fetched": 50,
       "kept": 50,
@@ -5130,7 +5131,7 @@
       "status": "skipped"
     },
     "pl_cbop|RO": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "RO",
       "duration_sec": 0.0,
       "errors": [],
@@ -5172,7 +5173,7 @@
       "status": "skipped"
     },
     "pl_cbop|SK": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "SK",
       "duration_sec": 0.0,
       "errors": [],
@@ -5242,7 +5243,7 @@
       "status": "skipped"
     },
     "sweden_jobsearch|CZ": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "CZ",
       "duration_sec": 0.0,
       "errors": [],
@@ -5256,7 +5257,7 @@
       "status": "skipped"
     },
     "sweden_jobsearch|DE": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "DE",
       "duration_sec": 0.0,
       "errors": [],
@@ -5368,7 +5369,7 @@
       "status": "skipped"
     },
     "sweden_jobsearch|HU": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "HU",
       "duration_sec": 0.0,
       "errors": [],
@@ -5410,7 +5411,7 @@
       "status": "skipped"
     },
     "sweden_jobsearch|LT": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "LT",
       "duration_sec": 0.0,
       "errors": [],
@@ -5466,7 +5467,7 @@
       "status": "skipped"
     },
     "sweden_jobsearch|NL": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "NL",
       "duration_sec": 0.0,
       "errors": [],
@@ -5480,7 +5481,7 @@
       "status": "skipped"
     },
     "sweden_jobsearch|PL": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "PL",
       "duration_sec": 0.0,
       "errors": [],
@@ -5508,7 +5509,7 @@
       "status": "skipped"
     },
     "sweden_jobsearch|RO": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "RO",
       "duration_sec": 0.0,
       "errors": [],
@@ -5548,7 +5549,7 @@
       "status": "skipped"
     },
     "sweden_jobsearch|SK": {
-      "checked_at_utc": "2026-11-29T04:11:38+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "country": "SK",
       "duration_sec": 0.0,
       "errors": [],
@@ -5732,6 +5733,12 @@
   },
   "recent_runs": [
     {
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
+      "failing": 0,
+      "label": "tier=1 sources=anyworkanywhere,arbeitnow,covebo,czech_mpsv,eures,goodmorning,hobij,jobspy,latvia_nva,nl_jobs,ottoworkforce,pl_cbop,sweden_jobsearch",
+      "source_country_records": 104
+    },
+    {
       "checked_at_utc": "2026-12-05T23:29:03+00:00",
       "failing": 0,
       "label": "tier=1 sources=anyworkanywhere,covebo,czech_mpsv,eures,goodmorning,hobij,jobspy,nl_jobs,ottoworkforce,pl_cbop,telegram_channels",
@@ -5904,13 +5911,7 @@
       "failing": 0,
       "label": "tier=3 sources=anyworkanywhere,covebo,eures,goodmorning,hobij,jobspy,latvia_nva,nl_jobs,ottoworkforce,pl_cbop,sweden_jobsearch",
       "source_country_records": 33
-    },
-    {
-      "checked_at_utc": "2026-11-27T18:18:51+00:00",
-      "failing": 0,
-      "label": "tier=1 sources=anyworkanywhere,covebo,czech_mpsv,eures,goodmorning,hobij,jobspy,nl_jobs,ottoworkforce,pl_cbop,telegram_channels",
-      "source_country_records": 88
     }
   ],
-  "updated_utc": "2026-12-05T23:29:03+00:00"
+  "updated_utc": "2026-12-06T04:11:38+00:00"
 }

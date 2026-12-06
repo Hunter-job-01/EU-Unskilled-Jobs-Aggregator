@@ -9,6 +9,14 @@
         ],
         "status": "ok"
       },
+      "arbeitnow": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 600 rows fetched earlier this run"
+        ],
+        "status": "ok"
+      },
       "covebo": {
         "errors": [],
         "fetched": 0,
@@ -51,6 +59,14 @@
         "notes": [],
         "status": "ok"
       },
+      "latvia_nva": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the NVA dataset covers Latvia only"
+        ],
+        "status": "skipped"
+      },
       "nl_jobs": {
         "errors": [],
         "fetched": 0,
@@ -76,11 +92,13 @@
         ],
         "status": "skipped"
       },
-      "telegram_channels": {
+      "sweden_jobsearch": {
         "errors": [],
         "fetched": 0,
-        "notes": [],
-        "status": "ok"
+        "notes": [
+          "Platsbanken/JobSearch covers Sweden only"
+        ],
+        "status": "skipped"
       }
     },
     "DE": {
@@ -89,6 +107,14 @@
         "fetched": 0,
         "notes": [
           "reused 1491 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "arbeitnow": {
+        "errors": [],
+        "fetched": 3,
+        "notes": [
+          "reused 600 rows fetched earlier this run"
         ],
         "status": "ok"
       },
@@ -136,6 +162,14 @@
         "notes": [],
         "status": "ok"
       },
+      "latvia_nva": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the NVA dataset covers Latvia only"
+        ],
+        "status": "skipped"
+      },
       "nl_jobs": {
         "errors": [],
         "fetched": 0,
@@ -161,11 +195,13 @@
         ],
         "status": "skipped"
       },
-      "telegram_channels": {
+      "sweden_jobsearch": {
         "errors": [],
         "fetched": 0,
-        "notes": [],
-        "status": "ok"
+        "notes": [
+          "Platsbanken/JobSearch covers Sweden only"
+        ],
+        "status": "skipped"
       }
     },
     "HU": {
@@ -174,6 +210,14 @@
         "fetched": 0,
         "notes": [
           "reused 1491 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "arbeitnow": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 600 rows fetched earlier this run"
         ],
         "status": "ok"
       },
@@ -221,6 +265,14 @@
         "notes": [],
         "status": "ok"
       },
+      "latvia_nva": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the NVA dataset covers Latvia only"
+        ],
+        "status": "skipped"
+      },
       "nl_jobs": {
         "errors": [],
         "fetched": 0,
@@ -246,11 +298,13 @@
         ],
         "status": "skipped"
       },
-      "telegram_channels": {
+      "sweden_jobsearch": {
         "errors": [],
         "fetched": 0,
-        "notes": [],
-        "status": "ok"
+        "notes": [
+          "Platsbanken/JobSearch covers Sweden only"
+        ],
+        "status": "skipped"
       }
     },
     "LT": {
@@ -259,6 +313,14 @@
         "fetched": 0,
         "notes": [
           "reused 1491 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "arbeitnow": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 600 rows fetched earlier this run"
         ],
         "status": "ok"
       },
@@ -310,6 +372,14 @@
         ],
         "status": "skipped"
       },
+      "latvia_nva": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the NVA dataset covers Latvia only"
+        ],
+        "status": "skipped"
+      },
       "nl_jobs": {
         "errors": [],
         "fetched": 0,
@@ -335,11 +405,13 @@
         ],
         "status": "skipped"
       },
-      "telegram_channels": {
+      "sweden_jobsearch": {
         "errors": [],
         "fetched": 0,
-        "notes": [],
-        "status": "ok"
+        "notes": [
+          "Platsbanken/JobSearch covers Sweden only"
+        ],
+        "status": "skipped"
       }
     },
     "NL": {
@@ -348,6 +420,14 @@
         "fetched": 0,
         "notes": [
           "reused 1491 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "arbeitnow": {
+        "errors": [],
+        "fetched": 12,
+        "notes": [
+          "reused 600 rows fetched earlier this run"
         ],
         "status": "ok"
       },
@@ -389,6 +469,14 @@
         "notes": [],
         "status": "ok"
       },
+      "latvia_nva": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the NVA dataset covers Latvia only"
+        ],
+        "status": "skipped"
+      },
       "nl_jobs": {
         "errors": [],
         "fetched": 2,
@@ -414,15 +502,23 @@
         ],
         "status": "skipped"
       },
-      "telegram_channels": {
+      "sweden_jobsearch": {
         "errors": [],
         "fetched": 0,
-        "notes": [],
-        "status": "ok"
+        "notes": [
+          "Platsbanken/JobSearch covers Sweden only"
+        ],
+        "status": "skipped"
       }
     },
     "PL": {
       "anyworkanywhere": {
+        "errors": [],
+        "fetched": 1,
+        "notes": [],
+        "status": "ok"
+      },
+      "arbeitnow": {
         "errors": [],
         "fetched": 0,
         "notes": [],
@@ -472,6 +568,14 @@
         "notes": [],
         "status": "ok"
       },
+      "latvia_nva": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the NVA dataset covers Latvia only"
+        ],
+        "status": "skipped"
+      },
       "nl_jobs": {
         "errors": [],
         "fetched": 0,
@@ -494,19 +598,29 @@
         "notes": [],
         "status": "ok"
       },
-      "telegram_channels": {
+      "sweden_jobsearch": {
         "errors": [],
-        "fetched": 23,
-        "notes": [],
-        "status": "ok"
+        "fetched": 0,
+        "notes": [
+          "Platsbanken/JobSearch covers Sweden only"
+        ],
+        "status": "skipped"
       }
     },
     "RO": {
       "anyworkanywhere": {
         "errors": [],
-        "fetched": 1,
+        "fetched": 0,
         "notes": [
           "reused 1491 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "arbeitnow": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 600 rows fetched earlier this run"
         ],
         "status": "ok"
       },
@@ -554,6 +668,14 @@
         "notes": [],
         "status": "ok"
       },
+      "latvia_nva": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the NVA dataset covers Latvia only"
+        ],
+        "status": "skipped"
+      },
       "nl_jobs": {
         "errors": [],
         "fetched": 0,
@@ -579,11 +701,13 @@
         ],
         "status": "skipped"
       },
-      "telegram_channels": {
+      "sweden_jobsearch": {
         "errors": [],
         "fetched": 0,
-        "notes": [],
-        "status": "ok"
+        "notes": [
+          "Platsbanken/JobSearch covers Sweden only"
+        ],
+        "status": "skipped"
       }
     },
     "SK": {
@@ -592,6 +716,14 @@
         "fetched": 0,
         "notes": [
           "reused 1491 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "arbeitnow": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 600 rows fetched earlier this run"
         ],
         "status": "ok"
       },
@@ -643,6 +775,14 @@
         ],
         "status": "skipped"
       },
+      "latvia_nva": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the NVA dataset covers Latvia only"
+        ],
+        "status": "skipped"
+      },
       "nl_jobs": {
         "errors": [],
         "fetched": 0,
@@ -668,16 +808,18 @@
         ],
         "status": "skipped"
       },
-      "telegram_channels": {
+      "sweden_jobsearch": {
         "errors": [],
         "fetched": 0,
-        "notes": [],
-        "status": "ok"
+        "notes": [
+          "Platsbanken/JobSearch covers Sweden only"
+        ],
+        "status": "skipped"
       }
     }
   },
-  "duration_sec": 628.6,
-  "last_run_utc": "2026-12-05T23:29:03+00:00",
+  "duration_sec": 636.7,
+  "last_run_utc": "2026-12-06T04:11:38+00:00",
   "latest_by_country": {
     "AT": {
       "checked_at_utc": "2026-12-05T11:21:54+00:00",
@@ -1033,13 +1175,21 @@
       }
     },
     "CZ": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
           "fetched": 0,
           "notes": [
             "reused 1491 sitemap urls fetched earlier this run"
+          ],
+          "status": "ok"
+        },
+        "arbeitnow": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "reused 600 rows fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -1085,6 +1235,14 @@
           "notes": [],
           "status": "ok"
         },
+        "latvia_nva": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "the NVA dataset covers Latvia only"
+          ],
+          "status": "skipped"
+        },
         "nl_jobs": {
           "errors": [],
           "fetched": 0,
@@ -1110,22 +1268,32 @@
           ],
           "status": "skipped"
         },
-        "telegram_channels": {
+        "sweden_jobsearch": {
           "errors": [],
           "fetched": 0,
-          "notes": [],
-          "status": "ok"
+          "notes": [
+            "Platsbanken/JobSearch covers Sweden only"
+          ],
+          "status": "skipped"
         }
       }
     },
     "DE": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
           "fetched": 0,
           "notes": [
             "reused 1491 sitemap urls fetched earlier this run"
+          ],
+          "status": "ok"
+        },
+        "arbeitnow": {
+          "errors": [],
+          "fetched": 3,
+          "notes": [
+            "reused 600 rows fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -1173,6 +1341,14 @@
           "notes": [],
           "status": "ok"
         },
+        "latvia_nva": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "the NVA dataset covers Latvia only"
+          ],
+          "status": "skipped"
+        },
         "nl_jobs": {
           "errors": [],
           "fetched": 0,
@@ -1198,11 +1374,13 @@
           ],
           "status": "skipped"
         },
-        "telegram_channels": {
+        "sweden_jobsearch": {
           "errors": [],
           "fetched": 0,
-          "notes": [],
-          "status": "ok"
+          "notes": [
+            "Platsbanken/JobSearch covers Sweden only"
+          ],
+          "status": "skipped"
         }
       }
     },
@@ -1831,13 +2009,21 @@
       }
     },
     "HU": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
           "fetched": 0,
           "notes": [
             "reused 1491 sitemap urls fetched earlier this run"
+          ],
+          "status": "ok"
+        },
+        "arbeitnow": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "reused 600 rows fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -1885,6 +2071,14 @@
           "notes": [],
           "status": "ok"
         },
+        "latvia_nva": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "the NVA dataset covers Latvia only"
+          ],
+          "status": "skipped"
+        },
         "nl_jobs": {
           "errors": [],
           "fetched": 0,
@@ -1910,11 +2104,13 @@
           ],
           "status": "skipped"
         },
-        "telegram_channels": {
+        "sweden_jobsearch": {
           "errors": [],
           "fetched": 0,
-          "notes": [],
-          "status": "ok"
+          "notes": [
+            "Platsbanken/JobSearch covers Sweden only"
+          ],
+          "status": "skipped"
         }
       }
     },
@@ -2095,13 +2291,21 @@
       }
     },
     "LT": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
           "fetched": 0,
           "notes": [
             "reused 1491 sitemap urls fetched earlier this run"
+          ],
+          "status": "ok"
+        },
+        "arbeitnow": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "reused 600 rows fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -2153,6 +2357,14 @@
           ],
           "status": "skipped"
         },
+        "latvia_nva": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "the NVA dataset covers Latvia only"
+          ],
+          "status": "skipped"
+        },
         "nl_jobs": {
           "errors": [],
           "fetched": 0,
@@ -2178,11 +2390,13 @@
           ],
           "status": "skipped"
         },
-        "telegram_channels": {
+        "sweden_jobsearch": {
           "errors": [],
           "fetched": 0,
-          "notes": [],
-          "status": "ok"
+          "notes": [
+            "Platsbanken/JobSearch covers Sweden only"
+          ],
+          "status": "skipped"
         }
       }
     },
@@ -2459,13 +2673,21 @@
       }
     },
     "NL": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
           "fetched": 0,
           "notes": [
             "reused 1491 sitemap urls fetched earlier this run"
+          ],
+          "status": "ok"
+        },
+        "arbeitnow": {
+          "errors": [],
+          "fetched": 12,
+          "notes": [
+            "reused 600 rows fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -2507,6 +2729,14 @@
           "notes": [],
           "status": "ok"
         },
+        "latvia_nva": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "the NVA dataset covers Latvia only"
+          ],
+          "status": "skipped"
+        },
         "nl_jobs": {
           "errors": [],
           "fetched": 2,
@@ -2532,18 +2762,26 @@
           ],
           "status": "skipped"
         },
-        "telegram_channels": {
+        "sweden_jobsearch": {
           "errors": [],
           "fetched": 0,
-          "notes": [],
-          "status": "ok"
+          "notes": [
+            "Platsbanken/JobSearch covers Sweden only"
+          ],
+          "status": "skipped"
         }
       }
     },
     "PL": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "sources": {
         "anyworkanywhere": {
+          "errors": [],
+          "fetched": 1,
+          "notes": [],
+          "status": "ok"
+        },
+        "arbeitnow": {
           "errors": [],
           "fetched": 0,
           "notes": [],
@@ -2593,6 +2831,14 @@
           "notes": [],
           "status": "ok"
         },
+        "latvia_nva": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "the NVA dataset covers Latvia only"
+          ],
+          "status": "skipped"
+        },
         "nl_jobs": {
           "errors": [],
           "fetched": 0,
@@ -2615,11 +2861,13 @@
           "notes": [],
           "status": "ok"
         },
-        "telegram_channels": {
+        "sweden_jobsearch": {
           "errors": [],
-          "fetched": 23,
-          "notes": [],
-          "status": "ok"
+          "fetched": 0,
+          "notes": [
+            "Platsbanken/JobSearch covers Sweden only"
+          ],
+          "status": "skipped"
         }
       }
     },
@@ -2712,13 +2960,21 @@
       }
     },
     "RO": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
-          "fetched": 1,
+          "fetched": 0,
           "notes": [
             "reused 1491 sitemap urls fetched earlier this run"
+          ],
+          "status": "ok"
+        },
+        "arbeitnow": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "reused 600 rows fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -2766,6 +3022,14 @@
           "notes": [],
           "status": "ok"
         },
+        "latvia_nva": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "the NVA dataset covers Latvia only"
+          ],
+          "status": "skipped"
+        },
         "nl_jobs": {
           "errors": [],
           "fetched": 0,
@@ -2791,11 +3055,13 @@
           ],
           "status": "skipped"
         },
-        "telegram_channels": {
+        "sweden_jobsearch": {
           "errors": [],
           "fetched": 0,
-          "notes": [],
-          "status": "ok"
+          "notes": [
+            "Platsbanken/JobSearch covers Sweden only"
+          ],
+          "status": "skipped"
         }
       }
     },
@@ -2980,13 +3246,21 @@
       }
     },
     "SK": {
-      "checked_at_utc": "2026-12-05T23:29:03+00:00",
+      "checked_at_utc": "2026-12-06T04:11:38+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
           "fetched": 0,
           "notes": [
             "reused 1491 sitemap urls fetched earlier this run"
+          ],
+          "status": "ok"
+        },
+        "arbeitnow": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "reused 600 rows fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -3038,6 +3312,14 @@
           ],
           "status": "skipped"
         },
+        "latvia_nva": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "the NVA dataset covers Latvia only"
+          ],
+          "status": "skipped"
+        },
         "nl_jobs": {
           "errors": [],
           "fetched": 0,
@@ -3063,11 +3345,13 @@
           ],
           "status": "skipped"
         },
-        "telegram_channels": {
+        "sweden_jobsearch": {
           "errors": [],
           "fetched": 0,
-          "notes": [],
-          "status": "ok"
+          "notes": [
+            "Platsbanken/JobSearch covers Sweden only"
+          ],
+          "status": "skipped"
         }
       }
     }
@@ -3087,68 +3371,66 @@
     "min_score": 20,
     "sources": [
       "anyworkanywhere",
+      "arbeitnow",
       "covebo",
       "czech_mpsv",
       "eures",
       "goodmorning",
       "hobij",
       "jobspy",
+      "latvia_nva",
       "nl_jobs",
       "ottoworkforce",
       "pl_cbop",
-      "telegram_channels"
+      "sweden_jobsearch"
     ],
     "tier": "1"
   },
   "review_queue": {
-    "candidates_held_total": 196,
-    "candidates_stored": 196,
+    "candidates_held_total": 192,
+    "candidates_stored": 192,
     "sealed": true,
-    "sha256": "43227f59d0704dfc6208fcc83ac2d8769a77a073dc83f050ad934943ada6ee8c"
+    "sha256": "bf3b6fee9c951071982d9ede713f8597b3700f2290b42f13c95e0c69233ec87f"
   },
   "source_retention": {
     "kept_pre_prune": {
       "covebo": 2,
       "czech_mpsv": 3,
-      "eures": 211,
+      "eures": 215,
       "goodmorning": 3,
-      "hobij": 6,
-      "jobspy_indeed": 195,
+      "hobij": 2,
+      "jobspy_indeed": 199,
       "nl_jobs": 1,
       "ottoworkforce": 2,
-      "pl_cbop": 49,
-      "telegram_polandworkportal": 1,
-      "telegram_teealpl": 11
+      "pl_cbop": 49
     },
     "retained_post_prune": {
       "czech_mpsv": 1,
-      "eures": 115,
-      "jobspy_indeed": 191,
-      "pl_cbop": 27,
-      "telegram_polandworkportal": 1,
-      "telegram_teealpl": 11
+      "eures": 116,
+      "jobspy_indeed": 195,
+      "pl_cbop": 25
     }
   },
   "totals": {
-    "active": 4265,
+    "active": 4031,
     "below_min_score": 15,
     "contacts_extracted": 134,
-    "excluded": 278,
-    "fetched": 804,
-    "l1_dropped": 3,
+    "excluded": 282,
+    "fetched": 796,
+    "l1_dropped": 58,
     "l2_language_excluded": 1,
     "lifecycle_deactivated": 1,
-    "lifecycle_deactivated_total": 83,
-    "lifecycle_dead_confirmed": 1,
-    "lifecycle_live_confirmed": 39,
+    "lifecycle_deactivated_total": 84,
+    "lifecycle_dead_confirmed": 0,
+    "lifecycle_live_confirmed": 40,
     "lifecycle_reactivated": 0,
-    "new": 6,
-    "notified_telegram": 0,
-    "pruned": 3,
-    "reviewed_fills": 9,
+    "new": 7,
+    "notified_telegram": 10,
+    "pruned": 241,
+    "reviewed_fills": 12,
     "translated_ar": 0,
     "translated_titles": 0,
     "uid_migration": 0,
-    "updated": 353
+    "updated": 342
   }
 }
