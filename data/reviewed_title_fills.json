@@ -1,6 +1,6 @@
 {
-  "updated_on": "2026-12-05",
-  "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json.",
+  "updated_on": "2026-12-06",
+  "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json. and data/title_review_batch48.json.",
   "fills": [
     {
       "uid": "2765ea841f84dd71",
@@ -3600,6 +3600,132 @@
       "title_ar": "حرفي إنتاج في قطاع الجلود (ذكور/إناث)",
       "translated": true,
       "review": "data/title_review_batch47.json"
+    },
+    {
+      "uid": "4a7c472340d80782",
+      "expected_title": "Majahoidja-perenaine",
+      "expected_source_id": "MTY3MDc1OCA4",
+      "title_en": "Building caretaker (house and yard upkeep)",
+      "title_ar": "مسؤول/مسؤولة عن العناية بالمبنى والساحة",
+      "translated": true,
+      "review": "data/title_review_batch48.json"
+    },
+    {
+      "uid": "4a8be88f00f7f4ab",
+      "expected_title": "Staplerfahrer / Lagerhelfer / Lagerarbeiter m/w/d Alt Bork bei Borkheide ab Ende November 2026 (Gabelstaplerfahrer/in)",
+      "expected_source_id": "MTAwMDEtMTAwNDAxNDc3Mi1TIDE",
+      "title_en": "Forklift driver / warehouse helper / warehouse worker (m/f/d) Alt Bork near Borkheide from end of November 2026",
+      "title_ar": "سائق رافعة شوكية / مساعد مستودع / عامل مستودع (ذكور/إناث) ألت بورك قرب بوركهايده من نهاية نوفمبر 2026",
+      "translated": true,
+      "review": "data/title_review_batch48.json"
+    },
+    {
+      "uid": "4a958c8be30f6825",
+      "expected_title": "Kommissionierer (m/w/d Ludwigsfelde 14974 (Kommissionierer/in)",
+      "expected_source_id": "MTI3MDQtMDVBRlhKOE5GRDlVVENSRS1TIDE",
+      "title_en": "Order picker (m/f/d) Ludwigsfelde 14974",
+      "title_ar": "عامل تجهيز طلبات (ذكور/إناث) لودفيغسفيلده 14974",
+      "translated": true,
+      "review": "data/title_review_batch48.json"
+    },
+    {
+      "uid": "4b0c272f312b06c1",
+      "expected_title": "Pomocní skladníci (m/ž), Pomocní skladníci",
+      "expected_source_id": "MzUxMzEyNzc3MzggNg",
+      "title_en": "Warehouse helpers (m/f), warehouse helpers",
+      "title_ar": "مساعدو مستودع (ذكور/إناث)",
+      "translated": true,
+      "review": "data/title_review_batch48.json"
+    },
+    {
+      "uid": "4b21cb5d8bc3bae3",
+      "expected_title": "4. REFERENT / REFERENTICA – SKLADIŠTAR / SKLADIŠTARKA ZA POTREBE SLUŽBE ZA NABAVU",
+      "expected_source_id": "Mjk0MTIxMCAxOQ",
+      "title_en": "No. 4 Officer (m/f) - storekeeper for the Procurement Service",
+      "title_ar": "الموظف رقم 4 (ذكور/إناث) - أمين مخزن لدائرة المشتريات",
+      "translated": true,
+      "review": "data/title_review_batch48.json"
+    },
+    {
+      "uid": "4b25548f37d9300a",
+      "expected_title": "Lagerhelfer (m/w/d) in der Handelslogistik (Lager- und Transportarbeiter/in)",
+      "expected_source_id": "MTIwNTQtTkNRTDhUR1FLM1BUSDUxQy1TIDE",
+      "title_en": "Warehouse helper (m/f/d) in trade logistics (warehouse and transport worker)",
+      "title_ar": "مساعد مستودع (ذكور/إناث) في اللوجستيات التجارية (عامل مستودع ونقل)",
+      "translated": true,
+      "review": "data/title_review_batch48.json"
+    },
+    {
+      "uid": "4b37f97661886c9b",
+      "expected_title": "Technici vo fyzikálnych, technických vedách a doprave inde neuvedení",
+      "expected_source_id": "MTAwMDAwMDAzMTE2ODc4NCA0MQ",
+      "title_en": "Technician in physical and technical sciences and transport (logistics team lead)",
+      "title_ar": "فني في العلوم الفيزيائية والتقنية والنقل (قائد فريق لوجستيات)",
+      "translated": true,
+      "review": "data/title_review_batch48.json"
+    },
+    {
+      "uid": "4b64560f687180cb",
+      "expected_title": "Orderpicker dagdienst €19,09 per uur",
+      "expected_source_id": "MTQwZGUyNGUtODEwYy00YjhmLTg1ODAtMDdjNzJjNjAxODQzIDM",
+      "title_en": "Order picker, day shift, EUR 19.09 per hour",
+      "title_ar": "عامل تجهيز طلبات، وردية نهارية، 19.09 يورو في الساعة",
+      "translated": true,
+      "review": "data/title_review_batch48.json"
+    },
+    {
+      "uid": "4b6a10cd1508a0f1",
+      "expected_title": "Lagermitarbeiter - Lagerhelfer (m/w/d) Tribsees (Helfer/in - Lagerwirtschaft, Transport)",
+      "expected_source_id": "MTQzODUtNDM4LTI2NjI3MDMtMjYtUyAx",
+      "title_en": "Warehouse employee - warehouse helper (m/f/d) Tribsees",
+      "title_ar": "موظف مستودع - مساعد مستودع (ذكور/إناث) تريبزيس",
+      "translated": true,
+      "review": "data/title_review_batch48.json"
+    },
+    {
+      "uid": "4b6f648a163f5f31",
+      "expected_title": "Pracownik Magazynu (k/m) przyjęcie towaru",
+      "expected_source_id": "MTQ5Mzg4MTggMTI",
+      "title_en": "Warehouse worker (M/F), goods receiving",
+      "title_ar": "عامل مستودع (ذكور/إناث)، استلام البضائع",
+      "translated": true,
+      "review": "data/title_review_batch48.json"
+    },
+    {
+      "uid": "4b8568c56850477b",
+      "expected_title": "Säsongs- och Sommarjobb 2027",
+      "expected_source_id": "NjQxODY3OSAxMjE",
+      "title_en": "Seasonal and summer jobs 2027",
+      "title_ar": "وظائف موسمية وصيفية 2027",
+      "translated": true,
+      "review": "data/title_review_batch48.json"
+    },
+    {
+      "uid": "4b93d44842352d98",
+      "expected_title": "Produktionsmitarbeiter – 22,86 Euro (m/w/d) (Helfer/in - Lebensmittelherstellung)",
+      "expected_source_id": "MTIwMTYtMTAwMDU5NDYyNDEtUyAx",
+      "title_en": "Production worker - EUR 22.86 (m/f/d) (food production helper)",
+      "title_ar": "عامل إنتاج - 22.86 يورو (ذكور/إناث) (مساعد إنتاج أغذية)",
+      "translated": true,
+      "review": "data/title_review_batch48.json"
+    },
+    {
+      "uid": "4ba34a78a1b89c6b",
+      "expected_title": "Pracovníci v sklade",
+      "expected_source_id": "MTAwMDAwMDAzMTEzNDM0OCA0MQ",
+      "title_en": "Warehouse workers",
+      "title_ar": "عاملو مستودع",
+      "translated": true,
+      "review": "data/title_review_batch48.json"
+    },
+    {
+      "uid": "4bb465324a82ac51",
+      "expected_title": "Pagalbinis (-a) darbuotojas (-a)/ valytojas (-a)",
+      "expected_source_id": "OTJFOEQwMTMtM0MyMi00MzE5LUEyMTktQzk5NDA1NDMyNkY0IDIyMQ",
+      "title_en": "Assistant worker / cleaner (m/f)",
+      "title_ar": "عامل مساعد / عامل نظافة (ذكور/إناث)",
+      "translated": true,
+      "review": "data/title_review_batch48.json"
     }
   ]
 }
