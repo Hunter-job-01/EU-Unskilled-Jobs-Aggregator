@@ -1,6 +1,6 @@
 {
-  "updated_on": "2026-12-07",
-  "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json. and data/title_review_batch48.json. and data/title_review_batch49.json.",
+  "updated_on": "2026-12-08",
+  "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json. and data/title_review_batch48.json. and data/title_review_batch49.json. and data/title_review_batch50.json.",
   "fills": [
     {
       "uid": "2765ea841f84dd71",
@@ -3789,6 +3789,105 @@
       "title_ar": "مساعد مستودع، لوجستيات تقنية المعلومات (ذكور/إناث) (عامل مؤهل - لوجستيات المستودعات)",
       "translated": true,
       "review": "data/title_review_batch49.json"
+    },
+    {
+      "uid": "4d782340cb1f5b10",
+      "expected_title": "Lagerhelfer (m/w/d) in der Retourenabteilung (Helfer/in - Lagerwirtschaft, Transport)",
+      "expected_source_id": "MTM0MjQtTjVFSktKRVlSUDNWMFo5Uy1TIDE",
+      "title_en": "Warehouse helper (m/f/d) in the returns department (warehouse and transport worker)",
+      "title_ar": "مساعد مستودع (ذكور/إناث) في قسم المرتجعات (عامل مستودع ونقل)",
+      "translated": true,
+      "review": "data/title_review_batch50.json"
+    },
+    {
+      "uid": "4d83647e1eb459a2",
+      "expected_title": "Planner",
+      "expected_source_id": "NzA5YzYyMjktM2YzNy00ZDAyLWI1ZDYtYzkzNzc2MTA3ODNkIDM",
+      "title_en": "Planner",
+      "title_ar": "مخطط",
+      "translated": true,
+      "review": "data/title_review_batch50.json"
+    },
+    {
+      "uid": "4d85687b85c8773c",
+      "expected_title": "Vi søger vores næste kollega til rengøringsvirksomhed",
+      "expected_source_id": "ZTUzOGJhYTAtNmViNi00NGFmLTkyMzItZWU4MmEwOTI3OTYxIDc",
+      "title_en": "We are looking for our next colleague for a cleaning company",
+      "title_ar": "نبحث عن زميلنا القادم للعمل في شركة تنظيف",
+      "translated": true,
+      "review": "data/title_review_batch50.json"
+    },
+    {
+      "uid": "4da416ca7dece805",
+      "expected_title": "SKLADIŠTAR-DOSTAVLJAČ / SKLADIŠTARKA-DOSTAVLJAČICA",
+      "expected_source_id": "MjkzNDcyMiAxOQ",
+      "title_en": "Warehouse worker - delivery driver (m/f)",
+      "title_ar": "عامل/عاملة مستودع - سائق/سائقة توصيل",
+      "translated": true,
+      "review": "data/title_review_batch50.json"
+    },
+    {
+      "uid": "4dc2dff7c67c7790",
+      "expected_title": "Lagerhelfer (m/w/d) in Teilzeit (Helfer/in - Lagerwirtschaft, Transport)",
+      "expected_source_id": "MTAwMDEtMTAwNDA5NDkwMS1TIDE",
+      "title_en": "Part-time warehouse helper (m/f/d) (warehouse and transport worker)",
+      "title_ar": "مساعد مستودع (ذكور/إناث) بدوام جزئي (عامل مستودع ونقل)",
+      "translated": true,
+      "review": "data/title_review_batch50.json"
+    },
+    {
+      "uid": "4ddcf0048977d321",
+      "expected_title": "Lagerhelfer (m/w/d)  (Helfer/in - Lagerwirtschaft, Transport)",
+      "expected_source_id": "MTI3MDQtUjRXNjlTREpZWFFNU0xROS1TIDE",
+      "title_en": "Warehouse helper (m/f/d) (warehouse and transport worker)",
+      "title_ar": "مساعد مستودع (ذكور/إناث) (عامل مستودع ونقل)",
+      "translated": true,
+      "review": "data/title_review_batch50.json"
+    },
+    {
+      "uid": "4e17f47eff448c7c",
+      "expected_title": "OPERARIO/A DE LIMPIEZA",
+      "expected_source_id": "NzQ3NTUyMCAxMDI",
+      "title_en": "Cleaning operative (m/f)",
+      "title_ar": "عامل/عاملة نظافة",
+      "translated": true,
+      "review": "data/title_review_batch50.json"
+    },
+    {
+      "uid": "4e6cc9a27fcc7efa",
+      "expected_title": "Chauffør til DinnerdeLuxe i Odense Øst",
+      "expected_source_id": "MzhkNzIyMjktZDJkMy00NjdhLWIyN2ItOGJjZmNmN2ViZTViIDc",
+      "title_en": "Driver for DinnerdeLuxe in Odense East",
+      "title_ar": "سائق لدى DinnerdeLuxe في أودنسه الشرقية",
+      "translated": true,
+      "review": "data/title_review_batch50.json"
+    },
+    {
+      "uid": "4e7e63b5fe4a8ce9",
+      "expected_title": "Préparateur de commandes / Magasinier cariste (H/F) – 32 h",
+      "expected_source_id": "MTA2NDY1IDEx",
+      "title_en": "Order picker / forklift storekeeper (m/f) - 32 h",
+      "title_ar": "عامل تجهيز طلبات / أمين مخزن سائق رافعة (ذكور/إناث) - 32 ساعة",
+      "translated": true,
+      "review": "data/title_review_batch50.json"
+    },
+    {
+      "uid": "4ea9178dadf93474",
+      "expected_title": "Produktionsmitarbeiter (m/w/d) (Helfer/in - Lebensmittelherstellung)",
+      "expected_source_id": "MTIxNDctMjAyNjExMTkyMjgyNTQtUyAx",
+      "title_en": "Production worker (m/f/d) (food production helper)",
+      "title_ar": "عامل إنتاج (ذكور/إناث) (مساعد إنتاج أغذية)",
+      "translated": true,
+      "review": "data/title_review_batch50.json"
+    },
+    {
+      "uid": "4ee239d156456f94",
+      "expected_title": "Vi söker lagerplockare till lager i Händelö!",
+      "expected_source_id": "NjQxNzM5NiAxMjE",
+      "title_en": "We are looking for warehouse pickers for a warehouse in Händelö!",
+      "title_ar": "نبحث عن عمال تجهيز طلبات لمستودع في هاندلوه!",
+      "translated": true,
+      "review": "data/title_review_batch50.json"
     }
   ]
 }
