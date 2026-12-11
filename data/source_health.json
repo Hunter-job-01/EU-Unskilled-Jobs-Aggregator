@@ -159,14 +159,14 @@
       "status": "ok"
     },
     "anyworkanywhere|FI": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "FI",
-      "duration_sec": 9.6,
+      "duration_sec": 8.4,
       "errors": [],
       "fetched": 0,
       "kept": 0,
       "notes": [
-        "reused 1493 sitemap urls fetched earlier this run"
+        "reused 1490 sitemap urls fetched earlier this run"
       ],
       "source": "anyworkanywhere",
       "stats": {
@@ -213,19 +213,18 @@
       "status": "ok"
     },
     "anyworkanywhere|HR": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "HR",
-      "duration_sec": 39.0,
+      "duration_sec": 29.7,
       "errors": [],
       "fetched": 0,
       "kept": 0,
       "notes": [],
       "source": "anyworkanywhere",
       "stats": {
-        "expired_skipped": 3,
-        "other_country": 7,
+        "other_country": 10,
         "pages_fetched": 10,
-        "sitemap_urls": 1493,
+        "sitemap_urls": 1490,
         "urls_consumed": 10
       },
       "status": "ok"
@@ -341,19 +340,18 @@
       "status": "ok"
     },
     "anyworkanywhere|MT": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "MT",
-      "duration_sec": 5.7,
+      "duration_sec": 10.4,
       "errors": [],
       "fetched": 0,
       "kept": 0,
       "notes": [
-        "reused 1493 sitemap urls fetched earlier this run"
+        "reused 1490 sitemap urls fetched earlier this run"
       ],
       "source": "anyworkanywhere",
       "stats": {
-        "expired_skipped": 4,
-        "other_country": 6,
+        "other_country": 10,
         "pages_fetched": 10,
         "urls_consumed": 30
       },
@@ -1074,7 +1072,7 @@
       "status": "skipped"
     },
     "covebo|FI": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "FI",
       "duration_sec": 0.0,
       "errors": [],
@@ -1116,7 +1114,7 @@
       "status": "skipped"
     },
     "covebo|HR": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "HR",
       "duration_sec": 0.0,
       "errors": [],
@@ -1214,7 +1212,7 @@
       "status": "skipped"
     },
     "covebo|MT": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "MT",
       "duration_sec": 0.0,
       "errors": [],
@@ -1822,16 +1820,25 @@
       "status": "ok"
     },
     "eures|FI": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "FI",
-      "duration_sec": 3.3,
-      "errors": [],
-      "fetched": 50,
-      "kept": 26,
+      "duration_sec": 124.0,
+      "errors": [
+        "keyword 'varastotyontekija': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
+        "keyword 'pakkaaja': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
+        "keyword 'tuotantotyontekija': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
+        "keyword 'keraaja': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
+        "keyword 'siivooja': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
+        "keyword 'keittioapulainen': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
+        "keyword 'hotellisiivooja': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
+        "keyword 'kasvihuone': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/"
+      ],
+      "fetched": 0,
+      "kept": 0,
       "notes": [],
       "source": "eures",
       "stats": {},
-      "status": "ok"
+      "status": "failed"
     },
     "eures|FR": {
       "checked_at_utc": "2026-12-10T20:20:12+00:00",
@@ -1858,16 +1865,25 @@
       "status": "ok"
     },
     "eures|HR": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "HR",
-      "duration_sec": 4.3,
-      "errors": [],
-      "fetched": 50,
-      "kept": 38,
+      "duration_sec": 124.4,
+      "errors": [
+        "keyword 'skladistar': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
+        "keyword 'paker': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
+        "keyword 'operater proizvodnje': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
+        "keyword 'pomocni radnik': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
+        "keyword 'cistac': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
+        "keyword 'kuhinjski pomocnik': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
+        "keyword 'sobarica': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
+        "keyword 'staklenik': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/"
+      ],
+      "fetched": 0,
+      "kept": 0,
       "notes": [],
       "source": "eures",
       "stats": {},
-      "status": "ok"
+      "status": "failed"
     },
     "eures|HU": {
       "checked_at_utc": "2026-12-10T21:10:16+00:00",
@@ -1950,18 +1966,25 @@
       "status": "ok"
     },
     "eures|MT": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "MT",
-      "duration_sec": 30.7,
-      "errors": [],
-      "fetched": 50,
-      "kept": 7,
+      "duration_sec": 124.9,
+      "errors": [
+        "keyword 'warehouse worker': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
+        "keyword 'warehouse operative': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
+        "keyword 'order picker': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
+        "keyword 'picker': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
+        "keyword 'packer': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
+        "keyword 'packing operative': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
+        "keyword 'production operator': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
+        "keyword 'production worker': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/"
+      ],
+      "fetched": 0,
+      "kept": 0,
       "notes": [],
       "source": "eures",
-      "stats": {
-        "early_title_excluded": 2
-      },
-      "status": "ok"
+      "stats": {},
+      "status": "failed"
     },
     "eures|NL": {
       "checked_at_utc": "2026-12-10T21:10:16+00:00",
@@ -2180,7 +2203,7 @@
       "status": "skipped"
     },
     "goodmorning|FI": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "FI",
       "duration_sec": 0.0,
       "errors": [],
@@ -2222,7 +2245,7 @@
       "status": "skipped"
     },
     "goodmorning|HR": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "HR",
       "duration_sec": 0.0,
       "errors": [],
@@ -2320,7 +2343,7 @@
       "status": "skipped"
     },
     "goodmorning|MT": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "MT",
       "duration_sec": 0.0,
       "errors": [],
@@ -2561,7 +2584,7 @@
       "status": "skipped"
     },
     "hobij|FI": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "FI",
       "duration_sec": 0.0,
       "errors": [],
@@ -2603,7 +2626,7 @@
       "status": "skipped"
     },
     "hobij|HR": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "HR",
       "duration_sec": 0.0,
       "errors": [],
@@ -2701,7 +2724,7 @@
       "status": "skipped"
     },
     "hobij|MT": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "MT",
       "duration_sec": 0.0,
       "errors": [],
@@ -2930,12 +2953,12 @@
       "status": "ok"
     },
     "jobspy|FI": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "FI",
-      "duration_sec": 23.9,
+      "duration_sec": 23.4,
       "errors": [],
-      "fetched": 27,
-      "kept": 26,
+      "fetched": 29,
+      "kept": 28,
       "notes": [],
       "source": "jobspy",
       "stats": {},
@@ -2966,9 +2989,9 @@
       "status": "ok"
     },
     "jobspy|HR": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "HR",
-      "duration_sec": 0.6,
+      "duration_sec": 0.5,
       "errors": [],
       "fetched": 0,
       "kept": 0,
@@ -3056,7 +3079,7 @@
       "status": "skipped"
     },
     "jobspy|MT": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "MT",
       "duration_sec": 0.0,
       "errors": [],
@@ -3284,7 +3307,7 @@
       "status": "skipped"
     },
     "latvia_nva|FI": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "FI",
       "duration_sec": 0.0,
       "errors": [],
@@ -3326,7 +3349,7 @@
       "status": "skipped"
     },
     "latvia_nva|HR": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "HR",
       "duration_sec": 0.0,
       "errors": [],
@@ -3426,7 +3449,7 @@
       "status": "ok"
     },
     "latvia_nva|MT": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "MT",
       "duration_sec": 0.0,
       "errors": [],
@@ -3796,9 +3819,9 @@
       "status": "ok"
     },
     "nl_jobs|FI": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "FI",
-      "duration_sec": 3.0,
+      "duration_sec": 3.6,
       "errors": [],
       "fetched": 0,
       "kept": 0,
@@ -3889,9 +3912,9 @@
       "status": "ok"
     },
     "nl_jobs|HR": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "HR",
-      "duration_sec": 3.8,
+      "duration_sec": 3.9,
       "errors": [],
       "fetched": 0,
       "kept": 0,
@@ -4104,9 +4127,9 @@
       "status": "ok"
     },
     "nl_jobs|MT": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "MT",
-      "duration_sec": 3.6,
+      "duration_sec": 2.4,
       "errors": [],
       "fetched": 0,
       "kept": 0,
@@ -4471,7 +4494,7 @@
       "status": "skipped"
     },
     "ottoworkforce|FI": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "FI",
       "duration_sec": 0.0,
       "errors": [],
@@ -4513,7 +4536,7 @@
       "status": "skipped"
     },
     "ottoworkforce|HR": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "HR",
       "duration_sec": 0.0,
       "errors": [],
@@ -4611,7 +4634,7 @@
       "status": "skipped"
     },
     "ottoworkforce|MT": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "MT",
       "duration_sec": 0.0,
       "errors": [],
@@ -4853,7 +4876,7 @@
       "status": "skipped"
     },
     "pl_cbop|FI": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "FI",
       "duration_sec": 0.0,
       "errors": [],
@@ -4895,7 +4918,7 @@
       "status": "skipped"
     },
     "pl_cbop|HR": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "HR",
       "duration_sec": 0.0,
       "errors": [],
@@ -4993,7 +5016,7 @@
       "status": "skipped"
     },
     "pl_cbop|MT": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "MT",
       "duration_sec": 0.0,
       "errors": [],
@@ -5231,7 +5254,7 @@
       "status": "skipped"
     },
     "sweden_jobsearch|FI": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "FI",
       "duration_sec": 0.0,
       "errors": [],
@@ -5273,7 +5296,7 @@
       "status": "skipped"
     },
     "sweden_jobsearch|HR": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "HR",
       "duration_sec": 0.0,
       "errors": [],
@@ -5371,7 +5394,7 @@
       "status": "skipped"
     },
     "sweden_jobsearch|MT": {
-      "checked_at_utc": "2026-12-07T12:17:32+00:00",
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
       "country": "MT",
       "duration_sec": 0.0,
       "errors": [],
@@ -5655,6 +5678,12 @@
   },
   "recent_runs": [
     {
+      "checked_at_utc": "2026-12-11T18:54:46+00:00",
+      "failing": 3,
+      "label": "tier=3 sources=anyworkanywhere,covebo,eures,goodmorning,hobij,jobspy,latvia_nva,nl_jobs,ottoworkforce,pl_cbop,sweden_jobsearch",
+      "source_country_records": 33
+    },
+    {
       "checked_at_utc": "2026-12-10T21:10:16+00:00",
       "failing": 0,
       "label": "tier=1 sources=anyworkanywhere,covebo,czech_mpsv,eures,goodmorning,hobij,jobspy,nl_jobs,ottoworkforce,pl_cbop,telegram_channels",
@@ -5827,13 +5856,7 @@
       "failing": 0,
       "label": "tier=2 sources=anyworkanywhere,covebo,czech_mpsv,eures,goodmorning,hobij,jobspy,nl_jobs,ottoworkforce,pl_cbop,telegram_channels",
       "source_country_records": 66
-    },
-    {
-      "checked_at_utc": "2026-12-02T04:55:41+00:00",
-      "failing": 0,
-      "label": "tier=3 sources=anyworkanywhere,covebo,eures,goodmorning,hobij,jobspy,latvia_nva,nl_jobs,ottoworkforce,pl_cbop,sweden_jobsearch",
-      "source_country_records": 33
     }
   ],
-  "updated_utc": "2026-12-10T21:10:16+00:00"
+  "updated_utc": "2026-12-11T18:54:46+00:00"
 }
