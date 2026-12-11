@@ -1,6 +1,6 @@
 {
- "updated_on": "2026-12-10",
- "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json. and data/title_review_batch48.json. and data/title_review_batch49.json. and data/title_review_batch50.json. and data/title_review_batch51.json. and data/title_review_batch52.json.",
+ "updated_on": "2026-12-11",
+ "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json. and data/title_review_batch48.json. and data/title_review_batch49.json. and data/title_review_batch50.json. and data/title_review_batch51.json. and data/title_review_batch52.json. and data/title_review_batch53.json.",
  "fills": [
   {
    "uid": "2765ea841f84dd71",
@@ -4095,6 +4095,132 @@
    "title_ar": "مستشار خدمة عملاء (بالدنماركية، عن بُعد من البرتغال)",
    "translated": true,
    "review": "data/title_review_batch52.json"
+  },
+  {
+   "uid": "53897d0c623e2c7f",
+   "expected_title": "Mitarbeiter Lager & Verpackung (m/w/d) (Helfer/in - Lagerwirtschaft, Transport)",
+   "expected_source_id": "MTI4MjYtU0EwMTUyNjE0X0pCNTMxMTU0OC1TIDE",
+   "title_en": "Warehouse and packing worker",
+   "title_ar": "عامل مستودع وتغليف",
+   "translated": true,
+   "review": "data/title_review_batch53.json"
+  },
+  {
+   "uid": "53a5b56abbf1f079",
+   "expected_title": "Lagerhelfer (m/w/d) Vollzeit (Helfer/in - Lagerwirtschaft, Transport)",
+   "expected_source_id": "MTUwMDUtMGM3NTlmYWMzYTgyN2E2Zi1TIDE",
+   "title_en": "Warehouse helper (full time)",
+   "title_ar": "مساعد مستودع (دوام كامل)",
+   "translated": true,
+   "review": "data/title_review_batch53.json"
+  },
+  {
+   "uid": "53bf7a6bf54fb7d9",
+   "expected_title": "Hilfskraft - Lager / Lagerhelferin (m/w/d) (Helfer/in - Lagerwirtschaft, Transport)",
+   "expected_source_id": "MTIwMTYtMTAwMDU5NDE1NTAtUyAx",
+   "title_en": "Warehouse helper (laundry warehouse)",
+   "title_ar": "مساعد مستودع (مستودع غسيل)",
+   "translated": true,
+   "review": "data/title_review_batch53.json"
+  },
+  {
+   "uid": "53f2f57548babca1",
+   "expected_title": "Magazynier (K/M)",
+   "expected_source_id": "MTQ5NDU0OTggMTI",
+   "title_en": "Warehouse worker",
+   "title_ar": "عامل مستودع",
+   "translated": true,
+   "review": "data/title_review_batch53.json"
+  },
+  {
+   "uid": "542ec6959147d3c5",
+   "expected_title": "Magazijnier I 2- ploegen",
+   "expected_source_id": "ZjY0MjBhMjItYTVhNy00NGRhLTkxNDMtNDA2MDc5NmIxNzViIDM",
+   "title_en": "Warehouse worker / order picker (two shifts)",
+   "title_ar": "عامل مستودع / مجهّز طلبات (نظام الورديات)",
+   "translated": true,
+   "review": "data/title_review_batch53.json"
+  },
+  {
+   "uid": "544d2bc396ac1dea",
+   "expected_title": "Técnico-a eléctrico industrial",
+   "expected_source_id": "NzQ2OTc3NCAxMDI",
+   "title_en": "Industrial electrical technician",
+   "title_ar": "فني كهرباء صناعية",
+   "translated": true,
+   "review": "data/title_review_batch53.json"
+  },
+  {
+   "uid": "546ae46c4cece44d",
+   "expected_title": "Lagermitarbeiter (m/w/d) (Helfer/in - Lagerwirtschaft, Transport)",
+   "expected_source_id": "MTIyMjItQVZCWkY2SEhTSjRDWERMTS1TIDE",
+   "title_en": "Warehouse worker (three shifts)",
+   "title_ar": "عامل مستودع (ثلاث ورديات)",
+   "translated": true,
+   "review": "data/title_review_batch53.json"
+  },
+  {
+   "uid": "54b435dbe105f14b",
+   "expected_title": "Lagerhelfer (m/w/d) 15,33 €/brutto (Helfer/in - Lagerwirtschaft, Transport)",
+   "expected_source_id": "MTEwODEtMEhJRzBKNDlROTc3VVBCTi1TIDE",
+   "title_en": "Warehouse helper",
+   "title_ar": "مساعد مستودع",
+   "translated": true,
+   "review": "data/title_review_batch53.json"
+  },
+  {
+   "uid": "54d1403a27ade989",
+   "expected_title": "Lagerhelfer - Tagesschicht - in Vollzeit (m/w/d) (Helfer/in - Lagerwirtschaft, Transport)",
+   "expected_source_id": "MTIwMTYtMTAwMDU5MzA3NjQtUyAx",
+   "title_en": "Warehouse helper (day shift, full time)",
+   "title_ar": "مساعد مستودع (وردية نهارية، دوام كامل)",
+   "translated": true,
+   "review": "data/title_review_batch53.json"
+  },
+  {
+   "uid": "54fcade874e5e1ec",
+   "expected_title": "Containerlosser",
+   "expected_source_id": "ZGRkYTk0OTMtZDRiNS00MDUyLWFjMWUtNjlhZjBhMjJiZTc3IDM",
+   "title_en": "Container unloader",
+   "title_ar": "عامل تفريغ حاويات",
+   "translated": true,
+   "review": "data/title_review_batch53.json"
+  },
+  {
+   "uid": "5513aadbd24c9941",
+   "expected_title": "Varasto/logistiikka-ala (Avoin hakemus)",
+   "expected_source_id": "NjljNjBmYTItYmI5NS00ZGNmLThiZTMtNjNjYzRkMzg4OGU2IDgx",
+   "title_en": "Warehouse / logistics work (open application)",
+   "title_ar": "عمل في المستودعات والخدمات اللوجستية (طلب مفتوح)",
+   "translated": true,
+   "review": "data/title_review_batch53.json"
+  },
+  {
+   "uid": "557edf6e35677804",
+   "expected_title": "Lastbilchauffør til fødevarevirksomhed / Truck driver for foodservice company",
+   "expected_source_id": "OTU4OGJiZDAtZjlmOC00MTYwLTk4MjAtMmIxNjgxMmE0MWIwIDc",
+   "title_en": "Truck driver (food distribution)",
+   "title_ar": "سائق شاحنة (توزيع أغذية)",
+   "translated": true,
+   "review": "data/title_review_batch53.json"
+  },
+  {
+   "uid": "55926f291e8fcee8",
+   "expected_title": "Maniküürija-pediküürija",
+   "expected_source_id": "MTY2OTk2NiA4",
+   "title_en": "Manicurist / pedicurist",
+   "title_ar": "أخصائي أظافر (يدين وقدمين)",
+   "translated": true,
+   "review": "data/title_review_batch53.json"
+  },
+  {
+   "uid": "5633e15d29216933",
+   "expected_title": "Sandėlininkas",
+   "expected_source_id": "NTg0QkQzM0MtREM2NC00RDMyLTgxMzYtM0I4RTlENkQ3MThGIDIyMQ",
+   "title_en": "Warehouse worker",
+   "title_ar": "عامل مستودع",
+   "translated": true,
+   "review": "data/title_review_batch53.json"
   }
  ]
 }
