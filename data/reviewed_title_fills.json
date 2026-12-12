@@ -1,6 +1,6 @@
 {
- "updated_on": "2026-12-11",
- "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json. and data/title_review_batch48.json. and data/title_review_batch49.json. and data/title_review_batch50.json. and data/title_review_batch51.json. and data/title_review_batch52.json. and data/title_review_batch53.json.",
+ "updated_on": "2026-12-12",
+ "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json. and data/title_review_batch48.json. and data/title_review_batch49.json. and data/title_review_batch50.json. and data/title_review_batch51.json. and data/title_review_batch52.json. and data/title_review_batch53.json. and data/title_review_batch54.json.",
  "fills": [
   {
    "uid": "2765ea841f84dd71",
@@ -4221,6 +4221,105 @@
    "title_ar": "عامل مستودع",
    "translated": true,
    "review": "data/title_review_batch53.json"
+  },
+  {
+   "uid": "567e7e807107ece9",
+   "expected_title": "Magazynier/ Handlowiec (k/m)",
+   "expected_source_id": "MTQ5NDQ5NTMgMTI",
+   "title_en": "Warehouse worker / sales assistant",
+   "title_ar": "عامل مستودع / مساعد مبيعات",
+   "translated": true,
+   "review": "data/title_review_batch54.json"
+  },
+  {
+   "uid": "5687cc0980cd6821",
+   "expected_title": "Lagerhelfer (m/w/d) ab 15,33 € / Std. (Helfer/in - Lagerwirtschaft, Transport)",
+   "expected_source_id": "MTk0NjYtNTAxODYyODY4NC1TIDE",
+   "title_en": "Warehouse helper",
+   "title_ar": "مساعد مستودع",
+   "translated": true,
+   "review": "data/title_review_batch54.json"
+  },
+  {
+   "uid": "5699cf403c327fa5",
+   "expected_title": "Lagerhelfer / Lagermitarbeiter (m/w/d) (Helfer/in - Lagerwirtschaft, Transport)",
+   "expected_source_id": "MTIxNTAtMTM5MjY1OTgtUyAx",
+   "title_en": "Warehouse helper",
+   "title_ar": "مساعد مستودع",
+   "translated": true,
+   "review": "data/title_review_batch54.json"
+  },
+  {
+   "uid": "56a3c1721a4bda0e",
+   "expected_title": "Magazynier (K/M)",
+   "expected_source_id": "MTQ5MzkyNzggMTI",
+   "title_en": "Warehouse worker",
+   "title_ar": "عامل مستودع",
+   "translated": true,
+   "review": "data/title_review_batch54.json"
+  },
+  {
+   "uid": "56e79e1df10455c8",
+   "expected_title": "Lagerhelfer (m/w/d) (Helfer/in - Lagerwirtschaft, Transport)",
+   "expected_source_id": "MTE4NjgtMTM5Mzg5NzYtUyAx",
+   "title_en": "Warehouse helper",
+   "title_ar": "مساعد مستودع",
+   "translated": true,
+   "review": "data/title_review_batch54.json"
+  },
+  {
+   "uid": "56f0739bf9c68b92",
+   "expected_title": "Lagerhelfer (m/w/d) (Helfer/in - Lagerwirtschaft, Transport)",
+   "expected_source_id": "MTczOTQtMjAyNS0xMjU2MDA0NC1TIDE",
+   "title_en": "Warehouse helper",
+   "title_ar": "مساعد مستودع",
+   "translated": true,
+   "review": "data/title_review_batch54.json"
+  },
+  {
+   "uid": "56f0e8e420b12817",
+   "expected_title": "Meewerkend Teamleider",
+   "expected_source_id": "NjAwZDVmOWQtOGFmYi0yODg3LWUwNjMtNjg5M2IyMGE3NDAyIDQy",
+   "title_en": "Working team leader",
+   "title_ar": "قائد فريق يعمل مع الفريق",
+   "translated": true,
+   "review": "data/title_review_batch54.json"
+  },
+  {
+   "uid": "571aade823aa904c",
+   "expected_title": "Magazynier",
+   "expected_source_id": "MTQ5NTA3NjQgMTI",
+   "title_en": "Warehouse worker",
+   "title_ar": "عامل مستودع",
+   "translated": true,
+   "review": "data/title_review_batch54.json"
+  },
+  {
+   "uid": "571d2b3601050666",
+   "expected_title": "SANDĖLININKAS - VAIRUOTOJAS",
+   "expected_source_id": "MjU1RTI0ODktM0RGRC00OUFELUE1QkItNTBBNjZDMEIzQzgwIDIyMQ",
+   "title_en": "Warehouse worker / driver",
+   "title_ar": "عامل مستودع / سائق",
+   "translated": true,
+   "review": "data/title_review_batch54.json"
+  },
+  {
+   "uid": "574a2287091fbe85",
+   "expected_title": "skladník/skladnice, Skladníci, obsluha manipulačních vozíků",
+   "expected_source_id": "MzUyMjc3NDA3NDYgNg",
+   "title_en": "Warehouse worker (forklift operation)",
+   "title_ar": "عامل مستودع (تشغيل رافعة شوكية)",
+   "translated": true,
+   "review": "data/title_review_batch54.json"
+  },
+  {
+   "uid": "577f0c9e3bae8ee8",
+   "expected_title": "Lagerarbetare med truckvana sökes till Vartex AB!",
+   "expected_source_id": "NjQxMjY5OSAxMjE",
+   "title_en": "Warehouse worker (forklift experience)",
+   "title_ar": "عامل مستودع (خبرة في الرافعة الشوكية)",
+   "translated": true,
+   "review": "data/title_review_batch54.json"
   }
  ]
 }
