@@ -1,6 +1,6 @@
 {
- "updated_on": "2026-12-12",
- "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json. and data/title_review_batch48.json. and data/title_review_batch49.json. and data/title_review_batch50.json. and data/title_review_batch51.json. and data/title_review_batch52.json. and data/title_review_batch53.json. and data/title_review_batch54.json.",
+ "updated_on": "2026-12-13",
+ "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json. and data/title_review_batch48.json. and data/title_review_batch49.json. and data/title_review_batch50.json. and data/title_review_batch51.json. and data/title_review_batch52.json. and data/title_review_batch53.json. and data/title_review_batch54.json. and data/title_review_batch55.json.",
  "fills": [
   {
    "uid": "2765ea841f84dd71",
@@ -4320,6 +4320,177 @@
    "title_ar": "عامل مستودع (خبرة في الرافعة الشوكية)",
    "translated": true,
    "review": "data/title_review_batch54.json"
+  },
+  {
+   "uid": "5798fb298b6b9e8a",
+   "expected_title": "Egebjerg rengøring søger medarbejder, til den private hjemmehjælp ( praktisk hjælp ) i Odsherred kommune",
+   "expected_source_id": "ZTJiMzBhODEtOWE3Yi00ZmZmLWFhZDEtMTgwZThlMTIxNjQ4IDc",
+   "title_en": "Cleaning worker (private home help)",
+   "title_ar": "عامل تنظيف (مساعدة منزلية خاصة)",
+   "translated": true,
+   "review": "data/title_review_batch55.json"
+  },
+  {
+   "uid": "57ca97aaf9cf7bb5",
+   "expected_title": "MAGASINIER - SERVICE RESTAURATION - H/F",
+   "expected_source_id": "OTYwMDM1NCA5",
+   "title_en": "Warehouse worker (hospital catering)",
+   "title_ar": "عامل مستودع (خدمات التغذية في مستشفى)",
+   "translated": true,
+   "review": "data/title_review_batch55.json"
+  },
+  {
+   "uid": "57d8ea203df062b5",
+   "expected_title": "Lagerhelfer/in (m/w/d) (Helfer/in - Lagerwirtschaft, Transport)",
+   "expected_source_id": "MTczOTQtMjAyNi0xMzQyMDAwOS1TIDE",
+   "title_en": "Warehouse helper",
+   "title_ar": "مساعد مستودع",
+   "translated": true,
+   "review": "data/title_review_batch55.json"
+  },
+  {
+   "uid": "57f193dc5f6f70e2",
+   "expected_title": "Magazynier (K/M)",
+   "expected_source_id": "MTQ5NDYzNTggMTI",
+   "title_en": "Warehouse worker (night shift, cold store)",
+   "title_ar": "عامل مستودع (وردية ليلية، مخزن مبرد)",
+   "translated": true,
+   "review": "data/title_review_batch55.json"
+  },
+  {
+   "uid": "580ada9897abf4a2",
+   "expected_title": "Magazijnier",
+   "expected_source_id": "Njk0YjE3ZDgtMGQ5OC00NDA5LWE5MmUtN2U0ZWMwMjE4NGM5IDM",
+   "title_en": "Warehouse worker",
+   "title_ar": "عامل مستودع",
+   "translated": true,
+   "review": "data/title_review_batch55.json"
+  },
+  {
+   "uid": "5816992b3ed129e8",
+   "expected_title": "Kucharz (k/m) w Żłobku Miejskim nr 5",
+   "expected_source_id": "MTQ5NTEyMzggMTI",
+   "title_en": "Cook (municipal nursery)",
+   "title_ar": "طاهٍ (حضانة بلدية)",
+   "translated": true,
+   "review": "data/title_review_batch55.json"
+  },
+  {
+   "uid": "5850f64031390719",
+   "expected_title": "Laotöötaja-komplekteerija",
+   "expected_source_id": "MTY3MTAzNiA4",
+   "title_en": "Warehouse worker / assembler",
+   "title_ar": "عامل مستودع / مجمّع",
+   "translated": true,
+   "review": "data/title_review_batch55.json"
+  },
+  {
+   "uid": "58976146e375cd30",
+   "expected_title": "Lagermedarbetare till Norra Stockholm",
+   "expected_source_id": "NjQwNDQxMCAxMjE",
+   "title_en": "Warehouse worker (north Stockholm)",
+   "title_ar": "عامل مستودع (شمال ستوكهولم)",
+   "translated": true,
+   "review": "data/title_review_batch55.json"
+  },
+  {
+   "uid": "58c15a148cda9d24",
+   "expected_title": "cameriere/cameriera",
+   "expected_source_id": "MTAwNTMwOCAxNw",
+   "title_en": "Waiter / waitress",
+   "title_ar": "نادل / نادلة",
+   "translated": true,
+   "review": "data/title_review_batch55.json"
+  },
+  {
+   "uid": "58c4087e290bf161",
+   "expected_title": "LAGERHELFER (m/w/d) in Gernsheim (Helfer/in - Lagerwirtschaft, Transport)",
+   "expected_source_id": "MTQwNDAtRkZaRTgwQTgyOTAwQ1lEOC1TIDE",
+   "title_en": "Warehouse helper",
+   "title_ar": "مساعد مستودع",
+   "translated": true,
+   "review": "data/title_review_batch55.json"
+  },
+  {
+   "uid": "58db63b935758bc7",
+   "expected_title": "VEĻAS PĀRZINIS",
+   "expected_source_id": "MjYxMTIwLTY1IDQwMQ",
+   "title_en": "Laundry supervisor",
+   "title_ar": "مشرف مغسلة",
+   "translated": true,
+   "review": "data/title_review_batch55.json"
+  },
+  {
+   "uid": "58e32dd514ef8346",
+   "expected_title": "Mööblitisler",
+   "expected_source_id": "MTY2OTkyOCA4",
+   "title_en": "Furniture joiner",
+   "title_ar": "نجّار أثاث",
+   "translated": true,
+   "review": "data/title_review_batch55.json"
+  },
+  {
+   "uid": "591a96cac9d198cf",
+   "expected_title": "Produktionshelfer (m/w/d)",
+   "expected_source_id": "MTc0MTkyMTggNDM",
+   "title_en": "Production helper",
+   "title_ar": "مساعد إنتاج",
+   "translated": true,
+   "review": "data/title_review_batch55.json"
+  },
+  {
+   "uid": "591db484366be3ea",
+   "expected_title": "Lagerhelfer(m/w/d) Kosmetik-13,90EUR-Gesundbrunnen (Lager- und Transportarbeiter/in)",
+   "expected_source_id": "MTIwMTYtMTAwMDU5NDY5MTktUyAx",
+   "title_en": "Warehouse helper (cosmetics)",
+   "title_ar": "مساعد مستودع (مستحضرات تجميل)",
+   "translated": true,
+   "review": "data/title_review_batch55.json"
+  },
+  {
+   "uid": "592fa23a006da5ff",
+   "expected_title": "tegelplaatser / magazijnier",
+   "expected_source_id": "ZDc2ZTA1NmQtMWI2MS00ODc1LWFiNGEtZDgzMmE4N2MwYTQ3IDM",
+   "title_en": "Tiler / warehouse worker",
+   "title_ar": "مبلّط / عامل مستودع",
+   "translated": true,
+   "review": "data/title_review_batch55.json"
+  },
+  {
+   "uid": "5941710e0f56c33c",
+   "expected_title": "Magasinier-Gestionnaire de stocks (F/H)",
+   "expected_source_id": "MjE3S0xKVCA5",
+   "title_en": "Warehouse worker / stock controller",
+   "title_ar": "عامل مستودع / مسؤول مخزون",
+   "translated": true,
+   "review": "data/title_review_batch55.json"
+  },
+  {
+   "uid": "59480aa028827e6c",
+   "expected_title": "Magazijnier bouw Wondelgem",
+   "expected_source_id": "YjdlMTEyMGEtMGVhYy00N2Y0LTkxZWUtZTExNTYzNzllYzY3IDM",
+   "title_en": "Warehouse worker (construction, forklift)",
+   "title_ar": "عامل مستودع (بناء، رافعة شوكية)",
+   "translated": true,
+   "review": "data/title_review_batch55.json"
+  },
+  {
+   "uid": "594dc5efa2ca392e",
+   "expected_title": "Operátori vysokozdvižných vozíkov",
+   "expected_source_id": "MTAwMDAwMDAzMTE4OTkyMyA0MQ",
+   "title_en": "Forklift operator",
+   "title_ar": "مشغّل رافعة شوكية",
+   "translated": true,
+   "review": "data/title_review_batch55.json"
+  },
+  {
+   "uid": "595bef430b961500",
+   "expected_title": "Flexibelt extrajobb på lager i Helsingborg!",
+   "expected_source_id": "NjQxODI2NyAxMjE",
+   "title_en": "Warehouse worker (flexible part-time, Helsingborg)",
+   "title_ar": "عامل مستودع (دوام جزئي مرن، هلسينغبورغ)",
+   "translated": true,
+   "review": "data/title_review_batch55.json"
   }
  ]
 }
