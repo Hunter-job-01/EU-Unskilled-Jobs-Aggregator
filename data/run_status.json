@@ -1,11 +1,111 @@
 {
   "countries": {
-    "BE": {
+    "AT": {
+      "anyworkanywhere": {
+        "errors": [
+          "sitemap 6: GET https://www.anyworkanywhere.com/job-sitemap6.xml failed after 3 attempts: HTTPSConnectionPool(host='www.anyworkanywhere.com', port=443): Read timed out. (read timeout=30.0)"
+        ],
+        "fetched": 0,
+        "notes": [],
+        "status": "failed"
+      },
+      "arbeitnow": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [],
+        "status": "ok"
+      },
+      "covebo": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Covebo board placements are NL (source-level, Dutch agency); skipped for AT"
+        ],
+        "status": "skipped"
+      },
+      "czech_mpsv": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the MPSV dataset covers Czechia only"
+        ],
+        "status": "skipped"
+      },
+      "eures": {
+        "errors": [],
+        "fetched": 50,
+        "notes": [],
+        "status": "ok"
+      },
+      "goodmorning": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for AT"
+        ],
+        "status": "skipped"
+      },
+      "hobij": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for AT"
+        ],
+        "status": "skipped"
+      },
+      "jobspy": {
+        "errors": [],
+        "fetched": 50,
+        "notes": [],
+        "status": "ok"
+      },
+      "latvia_nva": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the NVA dataset covers Latvia only"
+        ],
+        "status": "skipped"
+      },
+      "nl_jobs": {
+        "errors": [
+          "sitemap: GET https://www.nl-jobs.com/sitemap.xml failed after 3 attempts: HTTPSConnectionPool(host='www.nl-jobs.com', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nl-jobs.com', port=443) at 0x704862e3dcd0>, 'Connection to www.nl-jobs.com timed out. (connect timeout=30.0)'))"
+        ],
+        "fetched": 0,
+        "notes": [],
+        "status": "failed"
+      },
+      "ottoworkforce": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "OTTO board placements are NL (source-level, Dutch agency); skipped for AT"
+        ],
+        "status": "skipped"
+      },
+      "pl_cbop": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "CBOP is the Polish national board (PL only); skipped for AT"
+        ],
+        "status": "skipped"
+      },
+      "sweden_jobsearch": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Platsbanken/JobSearch covers Sweden only"
+        ],
+        "status": "skipped"
+      }
+    },
+    "BG": {
       "anyworkanywhere": {
         "errors": [],
         "fetched": 0,
         "notes": [
-          "reused 1493 sitemap urls fetched earlier this run"
+          "reused 1257 sitemap urls fetched earlier this run"
         ],
         "status": "ok"
       },
@@ -21,7 +121,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "Covebo board placements are NL (source-level, Dutch agency); skipped for BE"
+          "Covebo board placements are NL (source-level, Dutch agency); skipped for BG"
         ],
         "status": "skipped"
       },
@@ -43,7 +143,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for BE"
+          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for BG"
         ],
         "status": "skipped"
       },
@@ -51,15 +151,17 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for BE"
+          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for BG"
         ],
         "status": "skipped"
       },
       "jobspy": {
         "errors": [],
-        "fetched": 50,
-        "notes": [],
-        "status": "ok"
+        "fetched": 0,
+        "notes": [
+          "indeed: BG not supported by JobSpy/Indeed (EURES covers it)"
+        ],
+        "status": "skipped"
       },
       "latvia_nva": {
         "errors": [],
@@ -73,8 +175,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "reused 17 sitemap urls fetched earlier this run",
-          "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+          "reused 0 sitemap urls fetched earlier this run"
         ],
         "status": "ok"
       },
@@ -82,7 +183,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "OTTO board placements are NL (source-level, Dutch agency); skipped for BE"
+          "OTTO board placements are NL (source-level, Dutch agency); skipped for BG"
         ],
         "status": "skipped"
       },
@@ -90,7 +191,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "CBOP is the Polish national board (PL only); skipped for BE"
+          "CBOP is the Polish national board (PL only); skipped for BG"
         ],
         "status": "skipped"
       },
@@ -103,213 +204,12 @@
         "status": "skipped"
       }
     },
-    "ES": {
-      "anyworkanywhere": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [],
-        "status": "ok"
-      },
-      "arbeitnow": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [],
-        "status": "ok"
-      },
-      "covebo": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "Covebo board placements are NL (source-level, Dutch agency); skipped for ES"
-        ],
-        "status": "skipped"
-      },
-      "czech_mpsv": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "the MPSV dataset covers Czechia only"
-        ],
-        "status": "skipped"
-      },
-      "eures": {
-        "errors": [],
-        "fetched": 50,
-        "notes": [],
-        "status": "ok"
-      },
-      "goodmorning": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for ES"
-        ],
-        "status": "skipped"
-      },
-      "hobij": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for ES"
-        ],
-        "status": "skipped"
-      },
-      "jobspy": {
-        "errors": [],
-        "fetched": 50,
-        "notes": [],
-        "status": "ok"
-      },
-      "latvia_nva": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "the NVA dataset covers Latvia only"
-        ],
-        "status": "skipped"
-      },
-      "nl_jobs": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
-        ],
-        "status": "ok"
-      },
-      "ottoworkforce": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "OTTO board placements are NL (source-level, Dutch agency); skipped for ES"
-        ],
-        "status": "skipped"
-      },
-      "pl_cbop": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "CBOP is the Polish national board (PL only); skipped for ES"
-        ],
-        "status": "skipped"
-      },
-      "sweden_jobsearch": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "Platsbanken/JobSearch covers Sweden only"
-        ],
-        "status": "skipped"
-      }
-    },
-    "FR": {
+    "CY": {
       "anyworkanywhere": {
         "errors": [],
         "fetched": 0,
         "notes": [
-          "reused 1493 sitemap urls fetched earlier this run"
-        ],
-        "status": "ok"
-      },
-      "arbeitnow": {
-        "errors": [],
-        "fetched": 15,
-        "notes": [
-          "reused 600 rows fetched earlier this run"
-        ],
-        "status": "ok"
-      },
-      "covebo": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "Covebo board placements are NL (source-level, Dutch agency); skipped for FR"
-        ],
-        "status": "skipped"
-      },
-      "czech_mpsv": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "the MPSV dataset covers Czechia only"
-        ],
-        "status": "skipped"
-      },
-      "eures": {
-        "errors": [],
-        "fetched": 50,
-        "notes": [],
-        "status": "ok"
-      },
-      "goodmorning": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for FR"
-        ],
-        "status": "skipped"
-      },
-      "hobij": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for FR"
-        ],
-        "status": "skipped"
-      },
-      "jobspy": {
-        "errors": [],
-        "fetched": 50,
-        "notes": [],
-        "status": "ok"
-      },
-      "latvia_nva": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "the NVA dataset covers Latvia only"
-        ],
-        "status": "skipped"
-      },
-      "nl_jobs": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "reused 17 sitemap urls fetched earlier this run",
-          "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
-        ],
-        "status": "ok"
-      },
-      "ottoworkforce": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "OTTO board placements are NL (source-level, Dutch agency); skipped for FR"
-        ],
-        "status": "skipped"
-      },
-      "pl_cbop": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "CBOP is the Polish national board (PL only); skipped for FR"
-        ],
-        "status": "skipped"
-      },
-      "sweden_jobsearch": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "Platsbanken/JobSearch covers Sweden only"
-        ],
-        "status": "skipped"
-      }
-    },
-    "IE": {
-      "anyworkanywhere": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "reused 1493 sitemap urls fetched earlier this run"
+          "reused 1257 sitemap urls fetched earlier this run"
         ],
         "status": "ok"
       },
@@ -325,7 +225,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "Covebo board placements are NL (source-level, Dutch agency); skipped for IE"
+          "Covebo board placements are NL (source-level, Dutch agency); skipped for CY"
         ],
         "status": "skipped"
       },
@@ -339,7 +239,7 @@
       },
       "eures": {
         "errors": [],
-        "fetched": 49,
+        "fetched": 50,
         "notes": [],
         "status": "ok"
       },
@@ -347,7 +247,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for IE"
+          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for CY"
         ],
         "status": "skipped"
       },
@@ -355,15 +255,17 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for IE"
+          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for CY"
         ],
         "status": "skipped"
       },
       "jobspy": {
         "errors": [],
-        "fetched": 50,
-        "notes": [],
-        "status": "ok"
+        "fetched": 0,
+        "notes": [
+          "indeed: CY not supported by JobSpy/Indeed (EURES covers it)"
+        ],
+        "status": "skipped"
       },
       "latvia_nva": {
         "errors": [],
@@ -377,8 +279,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "reused 17 sitemap urls fetched earlier this run",
-          "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+          "reused 0 sitemap urls fetched earlier this run"
         ],
         "status": "ok"
       },
@@ -386,7 +287,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "OTTO board placements are NL (source-level, Dutch agency); skipped for IE"
+          "OTTO board placements are NL (source-level, Dutch agency); skipped for CY"
         ],
         "status": "skipped"
       },
@@ -394,7 +295,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "CBOP is the Polish national board (PL only); skipped for IE"
+          "CBOP is the Polish national board (PL only); skipped for CY"
         ],
         "status": "skipped"
       },
@@ -407,12 +308,12 @@
         "status": "skipped"
       }
     },
-    "IT": {
+    "DK": {
       "anyworkanywhere": {
         "errors": [],
         "fetched": 0,
         "notes": [
-          "reused 1493 sitemap urls fetched earlier this run"
+          "reused 1257 sitemap urls fetched earlier this run"
         ],
         "status": "ok"
       },
@@ -428,7 +329,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "Covebo board placements are NL (source-level, Dutch agency); skipped for IT"
+          "Covebo board placements are NL (source-level, Dutch agency); skipped for DK"
         ],
         "status": "skipped"
       },
@@ -442,7 +343,7 @@
       },
       "eures": {
         "errors": [],
-        "fetched": 49,
+        "fetched": 50,
         "notes": [],
         "status": "ok"
       },
@@ -450,7 +351,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for IT"
+          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for DK"
         ],
         "status": "skipped"
       },
@@ -458,7 +359,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for IT"
+          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for DK"
         ],
         "status": "skipped"
       },
@@ -480,8 +381,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "reused 17 sitemap urls fetched earlier this run",
-          "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+          "reused 0 sitemap urls fetched earlier this run"
         ],
         "status": "ok"
       },
@@ -489,7 +389,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "OTTO board placements are NL (source-level, Dutch agency); skipped for IT"
+          "OTTO board placements are NL (source-level, Dutch agency); skipped for DK"
         ],
         "status": "skipped"
       },
@@ -497,7 +397,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "CBOP is the Polish national board (PL only); skipped for IT"
+          "CBOP is the Polish national board (PL only); skipped for DK"
         ],
         "status": "skipped"
       },
@@ -510,12 +410,12 @@
         "status": "skipped"
       }
     },
-    "PT": {
+    "EE": {
       "anyworkanywhere": {
         "errors": [],
         "fetched": 0,
         "notes": [
-          "reused 1493 sitemap urls fetched earlier this run"
+          "reused 1257 sitemap urls fetched earlier this run"
         ],
         "status": "ok"
       },
@@ -531,7 +431,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "Covebo board placements are NL (source-level, Dutch agency); skipped for PT"
+          "Covebo board placements are NL (source-level, Dutch agency); skipped for EE"
         ],
         "status": "skipped"
       },
@@ -553,7 +453,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for PT"
+          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for EE"
         ],
         "status": "skipped"
       },
@@ -561,7 +461,213 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for PT"
+          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for EE"
+        ],
+        "status": "skipped"
+      },
+      "jobspy": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "indeed: EE not supported by JobSpy/Indeed (EURES covers it)"
+        ],
+        "status": "skipped"
+      },
+      "latvia_nva": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the NVA dataset covers Latvia only"
+        ],
+        "status": "skipped"
+      },
+      "nl_jobs": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 0 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "ottoworkforce": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "OTTO board placements are NL (source-level, Dutch agency); skipped for EE"
+        ],
+        "status": "skipped"
+      },
+      "pl_cbop": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "CBOP is the Polish national board (PL only); skipped for EE"
+        ],
+        "status": "skipped"
+      },
+      "sweden_jobsearch": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Platsbanken/JobSearch covers Sweden only"
+        ],
+        "status": "skipped"
+      }
+    },
+    "FI": {
+      "anyworkanywhere": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 1257 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "arbeitnow": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 600 rows fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "covebo": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Covebo board placements are NL (source-level, Dutch agency); skipped for FI"
+        ],
+        "status": "skipped"
+      },
+      "czech_mpsv": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the MPSV dataset covers Czechia only"
+        ],
+        "status": "skipped"
+      },
+      "eures": {
+        "errors": [],
+        "fetched": 50,
+        "notes": [],
+        "status": "ok"
+      },
+      "goodmorning": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for FI"
+        ],
+        "status": "skipped"
+      },
+      "hobij": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for FI"
+        ],
+        "status": "skipped"
+      },
+      "jobspy": {
+        "errors": [],
+        "fetched": 27,
+        "notes": [],
+        "status": "ok"
+      },
+      "latvia_nva": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the NVA dataset covers Latvia only"
+        ],
+        "status": "skipped"
+      },
+      "nl_jobs": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 0 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "ottoworkforce": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "OTTO board placements are NL (source-level, Dutch agency); skipped for FI"
+        ],
+        "status": "skipped"
+      },
+      "pl_cbop": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "CBOP is the Polish national board (PL only); skipped for FI"
+        ],
+        "status": "skipped"
+      },
+      "sweden_jobsearch": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Platsbanken/JobSearch covers Sweden only"
+        ],
+        "status": "skipped"
+      }
+    },
+    "GR": {
+      "anyworkanywhere": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 1257 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "arbeitnow": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 600 rows fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "covebo": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Covebo board placements are NL (source-level, Dutch agency); skipped for GR"
+        ],
+        "status": "skipped"
+      },
+      "czech_mpsv": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the MPSV dataset covers Czechia only"
+        ],
+        "status": "skipped"
+      },
+      "eures": {
+        "errors": [],
+        "fetched": 50,
+        "notes": [],
+        "status": "ok"
+      },
+      "goodmorning": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for GR"
+        ],
+        "status": "skipped"
+      },
+      "hobij": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for GR"
         ],
         "status": "skipped"
       },
@@ -583,8 +689,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "reused 17 sitemap urls fetched earlier this run",
-          "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+          "reused 0 sitemap urls fetched earlier this run"
         ],
         "status": "ok"
       },
@@ -592,7 +697,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "OTTO board placements are NL (source-level, Dutch agency); skipped for PT"
+          "OTTO board placements are NL (source-level, Dutch agency); skipped for GR"
         ],
         "status": "skipped"
       },
@@ -600,7 +705,623 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "CBOP is the Polish national board (PL only); skipped for PT"
+          "CBOP is the Polish national board (PL only); skipped for GR"
+        ],
+        "status": "skipped"
+      },
+      "sweden_jobsearch": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Platsbanken/JobSearch covers Sweden only"
+        ],
+        "status": "skipped"
+      }
+    },
+    "HR": {
+      "anyworkanywhere": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 1257 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "arbeitnow": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 600 rows fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "covebo": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Covebo board placements are NL (source-level, Dutch agency); skipped for HR"
+        ],
+        "status": "skipped"
+      },
+      "czech_mpsv": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the MPSV dataset covers Czechia only"
+        ],
+        "status": "skipped"
+      },
+      "eures": {
+        "errors": [],
+        "fetched": 50,
+        "notes": [],
+        "status": "ok"
+      },
+      "goodmorning": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for HR"
+        ],
+        "status": "skipped"
+      },
+      "hobij": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for HR"
+        ],
+        "status": "skipped"
+      },
+      "jobspy": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "indeed: HR not supported by JobSpy/Indeed (EURES covers it)"
+        ],
+        "status": "skipped"
+      },
+      "latvia_nva": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the NVA dataset covers Latvia only"
+        ],
+        "status": "skipped"
+      },
+      "nl_jobs": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 0 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "ottoworkforce": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "OTTO board placements are NL (source-level, Dutch agency); skipped for HR"
+        ],
+        "status": "skipped"
+      },
+      "pl_cbop": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "CBOP is the Polish national board (PL only); skipped for HR"
+        ],
+        "status": "skipped"
+      },
+      "sweden_jobsearch": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Platsbanken/JobSearch covers Sweden only"
+        ],
+        "status": "skipped"
+      }
+    },
+    "LU": {
+      "anyworkanywhere": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 1257 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "arbeitnow": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 600 rows fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "covebo": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Covebo board placements are NL (source-level, Dutch agency); skipped for LU"
+        ],
+        "status": "skipped"
+      },
+      "czech_mpsv": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the MPSV dataset covers Czechia only"
+        ],
+        "status": "skipped"
+      },
+      "eures": {
+        "errors": [],
+        "fetched": 50,
+        "notes": [],
+        "status": "ok"
+      },
+      "goodmorning": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for LU"
+        ],
+        "status": "skipped"
+      },
+      "hobij": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for LU"
+        ],
+        "status": "skipped"
+      },
+      "jobspy": {
+        "errors": [],
+        "fetched": 35,
+        "notes": [],
+        "status": "ok"
+      },
+      "latvia_nva": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the NVA dataset covers Latvia only"
+        ],
+        "status": "skipped"
+      },
+      "nl_jobs": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 0 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "ottoworkforce": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "OTTO board placements are NL (source-level, Dutch agency); skipped for LU"
+        ],
+        "status": "skipped"
+      },
+      "pl_cbop": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "CBOP is the Polish national board (PL only); skipped for LU"
+        ],
+        "status": "skipped"
+      },
+      "sweden_jobsearch": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Platsbanken/JobSearch covers Sweden only"
+        ],
+        "status": "skipped"
+      }
+    },
+    "LV": {
+      "anyworkanywhere": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 1257 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "arbeitnow": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 600 rows fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "covebo": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Covebo board placements are NL (source-level, Dutch agency); skipped for LV"
+        ],
+        "status": "skipped"
+      },
+      "czech_mpsv": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the MPSV dataset covers Czechia only"
+        ],
+        "status": "skipped"
+      },
+      "eures": {
+        "errors": [],
+        "fetched": 50,
+        "notes": [],
+        "status": "ok"
+      },
+      "goodmorning": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for LV"
+        ],
+        "status": "skipped"
+      },
+      "hobij": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for LV"
+        ],
+        "status": "skipped"
+      },
+      "jobspy": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "indeed: LV not supported by JobSpy/Indeed (EURES covers it)"
+        ],
+        "status": "skipped"
+      },
+      "latvia_nva": {
+        "errors": [],
+        "fetched": 50,
+        "notes": [],
+        "status": "ok"
+      },
+      "nl_jobs": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 0 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "ottoworkforce": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "OTTO board placements are NL (source-level, Dutch agency); skipped for LV"
+        ],
+        "status": "skipped"
+      },
+      "pl_cbop": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "CBOP is the Polish national board (PL only); skipped for LV"
+        ],
+        "status": "skipped"
+      },
+      "sweden_jobsearch": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Platsbanken/JobSearch covers Sweden only"
+        ],
+        "status": "skipped"
+      }
+    },
+    "MT": {
+      "anyworkanywhere": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 1257 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "arbeitnow": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 600 rows fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "covebo": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Covebo board placements are NL (source-level, Dutch agency); skipped for MT"
+        ],
+        "status": "skipped"
+      },
+      "czech_mpsv": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the MPSV dataset covers Czechia only"
+        ],
+        "status": "skipped"
+      },
+      "eures": {
+        "errors": [],
+        "fetched": 50,
+        "notes": [],
+        "status": "ok"
+      },
+      "goodmorning": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for MT"
+        ],
+        "status": "skipped"
+      },
+      "hobij": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for MT"
+        ],
+        "status": "skipped"
+      },
+      "jobspy": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "indeed: MT not supported by JobSpy/Indeed (EURES covers it)"
+        ],
+        "status": "skipped"
+      },
+      "latvia_nva": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the NVA dataset covers Latvia only"
+        ],
+        "status": "skipped"
+      },
+      "nl_jobs": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 0 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "ottoworkforce": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "OTTO board placements are NL (source-level, Dutch agency); skipped for MT"
+        ],
+        "status": "skipped"
+      },
+      "pl_cbop": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "CBOP is the Polish national board (PL only); skipped for MT"
+        ],
+        "status": "skipped"
+      },
+      "sweden_jobsearch": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Platsbanken/JobSearch covers Sweden only"
+        ],
+        "status": "skipped"
+      }
+    },
+    "SE": {
+      "anyworkanywhere": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 1257 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "arbeitnow": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 600 rows fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "covebo": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Covebo board placements are NL (source-level, Dutch agency); skipped for SE"
+        ],
+        "status": "skipped"
+      },
+      "czech_mpsv": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the MPSV dataset covers Czechia only"
+        ],
+        "status": "skipped"
+      },
+      "eures": {
+        "errors": [],
+        "fetched": 50,
+        "notes": [],
+        "status": "ok"
+      },
+      "goodmorning": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for SE"
+        ],
+        "status": "skipped"
+      },
+      "hobij": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for SE"
+        ],
+        "status": "skipped"
+      },
+      "jobspy": {
+        "errors": [],
+        "fetched": 48,
+        "notes": [],
+        "status": "ok"
+      },
+      "latvia_nva": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the NVA dataset covers Latvia only"
+        ],
+        "status": "skipped"
+      },
+      "nl_jobs": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 0 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "ottoworkforce": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "OTTO board placements are NL (source-level, Dutch agency); skipped for SE"
+        ],
+        "status": "skipped"
+      },
+      "pl_cbop": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "CBOP is the Polish national board (PL only); skipped for SE"
+        ],
+        "status": "skipped"
+      },
+      "sweden_jobsearch": {
+        "errors": [],
+        "fetched": 50,
+        "notes": [],
+        "status": "ok"
+      }
+    },
+    "SI": {
+      "anyworkanywhere": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 1257 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "arbeitnow": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 600 rows fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "covebo": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Covebo board placements are NL (source-level, Dutch agency); skipped for SI"
+        ],
+        "status": "skipped"
+      },
+      "czech_mpsv": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the MPSV dataset covers Czechia only"
+        ],
+        "status": "skipped"
+      },
+      "eures": {
+        "errors": [],
+        "fetched": 50,
+        "notes": [],
+        "status": "ok"
+      },
+      "goodmorning": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for SI"
+        ],
+        "status": "skipped"
+      },
+      "hobij": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for SI"
+        ],
+        "status": "skipped"
+      },
+      "jobspy": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "indeed: SI not supported by JobSpy/Indeed (EURES covers it)"
+        ],
+        "status": "skipped"
+      },
+      "latvia_nva": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the NVA dataset covers Latvia only"
+        ],
+        "status": "skipped"
+      },
+      "nl_jobs": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 0 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "ottoworkforce": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "OTTO board placements are NL (source-level, Dutch agency); skipped for SI"
+        ],
+        "status": "skipped"
+      },
+      "pl_cbop": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "CBOP is the Polish national board (PL only); skipped for SI"
         ],
         "status": "skipped"
       },
@@ -614,13 +1335,21 @@
       }
     }
   },
-  "duration_sec": 436.7,
-  "last_run_utc": "2026-12-13T17:48:32+00:00",
+  "duration_sec": 806.5,
+  "last_run_utc": "2026-12-13T18:03:52+00:00",
   "latest_by_country": {
     "AT": {
-      "checked_at_utc": "2026-12-13T16:50:56+00:00",
+      "checked_at_utc": "2026-12-13T18:03:52+00:00",
       "sources": {
         "anyworkanywhere": {
+          "errors": [
+            "sitemap 6: GET https://www.anyworkanywhere.com/job-sitemap6.xml failed after 3 attempts: HTTPSConnectionPool(host='www.anyworkanywhere.com', port=443): Read timed out. (read timeout=30.0)"
+          ],
+          "fetched": 0,
+          "notes": [],
+          "status": "failed"
+        },
+        "arbeitnow": {
           "errors": [],
           "fetched": 0,
           "notes": [],
@@ -631,6 +1360,14 @@
           "fetched": 0,
           "notes": [
             "Covebo board placements are NL (source-level, Dutch agency); skipped for AT"
+          ],
+          "status": "skipped"
+        },
+        "czech_mpsv": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "the MPSV dataset covers Czechia only"
           ],
           "status": "skipped"
         },
@@ -671,12 +1408,12 @@
           "status": "skipped"
         },
         "nl_jobs": {
-          "errors": [],
-          "fetched": 0,
-          "notes": [
-            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+          "errors": [
+            "sitemap: GET https://www.nl-jobs.com/sitemap.xml failed after 3 attempts: HTTPSConnectionPool(host='www.nl-jobs.com', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nl-jobs.com', port=443) at 0x704862e3dcd0>, 'Connection to www.nl-jobs.com timed out. (connect timeout=30.0)'))"
           ],
-          "status": "ok"
+          "fetched": 0,
+          "notes": [],
+          "status": "failed"
         },
         "ottoworkforce": {
           "errors": [],
@@ -811,12 +1548,22 @@
       }
     },
     "BG": {
-      "checked_at_utc": "2026-12-10T17:28:19+00:00",
+      "checked_at_utc": "2026-12-13T18:03:52+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
-          "fetched": 2,
-          "notes": [],
+          "fetched": 0,
+          "notes": [
+            "reused 1257 sitemap urls fetched earlier this run"
+          ],
+          "status": "ok"
+        },
+        "arbeitnow": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "reused 600 rows fetched earlier this run"
+          ],
           "status": "ok"
         },
         "covebo": {
@@ -824,6 +1571,14 @@
           "fetched": 0,
           "notes": [
             "Covebo board placements are NL (source-level, Dutch agency); skipped for BG"
+          ],
+          "status": "skipped"
+        },
+        "czech_mpsv": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "the MPSV dataset covers Czechia only"
           ],
           "status": "skipped"
         },
@@ -869,7 +1624,7 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+            "reused 0 sitemap urls fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -900,12 +1655,22 @@
       }
     },
     "CY": {
-      "checked_at_utc": "2026-12-12T17:31:02+00:00",
+      "checked_at_utc": "2026-12-13T18:03:52+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
           "fetched": 0,
-          "notes": [],
+          "notes": [
+            "reused 1257 sitemap urls fetched earlier this run"
+          ],
+          "status": "ok"
+        },
+        "arbeitnow": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "reused 600 rows fetched earlier this run"
+          ],
           "status": "ok"
         },
         "covebo": {
@@ -913,6 +1678,14 @@
           "fetched": 0,
           "notes": [
             "Covebo board placements are NL (source-level, Dutch agency); skipped for CY"
+          ],
+          "status": "skipped"
+        },
+        "czech_mpsv": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "the MPSV dataset covers Czechia only"
           ],
           "status": "skipped"
         },
@@ -958,7 +1731,7 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+            "reused 0 sitemap urls fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -1199,13 +1972,21 @@
       }
     },
     "DK": {
-      "checked_at_utc": "2026-12-13T16:50:56+00:00",
+      "checked_at_utc": "2026-12-13T18:03:52+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 1493 sitemap urls fetched earlier this run"
+            "reused 1257 sitemap urls fetched earlier this run"
+          ],
+          "status": "ok"
+        },
+        "arbeitnow": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "reused 600 rows fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -1214,6 +1995,14 @@
           "fetched": 0,
           "notes": [
             "Covebo board placements are NL (source-level, Dutch agency); skipped for DK"
+          ],
+          "status": "skipped"
+        },
+        "czech_mpsv": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "the MPSV dataset covers Czechia only"
           ],
           "status": "skipped"
         },
@@ -1257,8 +2046,7 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 17 sitemap urls fetched earlier this run",
-            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+            "reused 0 sitemap urls fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -1289,13 +2077,21 @@
       }
     },
     "EE": {
-      "checked_at_utc": "2026-12-10T17:28:19+00:00",
+      "checked_at_utc": "2026-12-13T18:03:52+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 1496 sitemap urls fetched earlier this run"
+            "reused 1257 sitemap urls fetched earlier this run"
+          ],
+          "status": "ok"
+        },
+        "arbeitnow": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "reused 600 rows fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -1304,6 +2100,14 @@
           "fetched": 0,
           "notes": [
             "Covebo board placements are NL (source-level, Dutch agency); skipped for EE"
+          ],
+          "status": "skipped"
+        },
+        "czech_mpsv": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "the MPSV dataset covers Czechia only"
           ],
           "status": "skipped"
         },
@@ -1349,8 +2153,7 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 17 sitemap urls fetched earlier this run",
-            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+            "reused 0 sitemap urls fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -1482,13 +2285,21 @@
       }
     },
     "FI": {
-      "checked_at_utc": "2026-12-11T18:54:46+00:00",
+      "checked_at_utc": "2026-12-13T18:03:52+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 1490 sitemap urls fetched earlier this run"
+            "reused 1257 sitemap urls fetched earlier this run"
+          ],
+          "status": "ok"
+        },
+        "arbeitnow": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "reused 600 rows fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -1500,20 +2311,19 @@
           ],
           "status": "skipped"
         },
-        "eures": {
-          "errors": [
-            "keyword 'varastotyontekija': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
-            "keyword 'pakkaaja': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
-            "keyword 'tuotantotyontekija': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
-            "keyword 'keraaja': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
-            "keyword 'siivooja': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
-            "keyword 'keittioapulainen': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
-            "keyword 'hotellisiivooja': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
-            "keyword 'kasvihuone': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/"
-          ],
+        "czech_mpsv": {
+          "errors": [],
           "fetched": 0,
+          "notes": [
+            "the MPSV dataset covers Czechia only"
+          ],
+          "status": "skipped"
+        },
+        "eures": {
+          "errors": [],
+          "fetched": 50,
           "notes": [],
-          "status": "failed"
+          "status": "ok"
         },
         "goodmorning": {
           "errors": [],
@@ -1533,7 +2343,7 @@
         },
         "jobspy": {
           "errors": [],
-          "fetched": 29,
+          "fetched": 27,
           "notes": [],
           "status": "ok"
         },
@@ -1549,8 +2359,7 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 17 sitemap urls fetched earlier this run",
-            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+            "reused 0 sitemap urls fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -1687,13 +2496,21 @@
       }
     },
     "GR": {
-      "checked_at_utc": "2026-12-12T17:31:02+00:00",
+      "checked_at_utc": "2026-12-13T18:03:52+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
-          "fetched": 3,
+          "fetched": 0,
           "notes": [
-            "reused 1491 sitemap urls fetched earlier this run"
+            "reused 1257 sitemap urls fetched earlier this run"
+          ],
+          "status": "ok"
+        },
+        "arbeitnow": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "reused 600 rows fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -1702,6 +2519,14 @@
           "fetched": 0,
           "notes": [
             "Covebo board placements are NL (source-level, Dutch agency); skipped for GR"
+          ],
+          "status": "skipped"
+        },
+        "czech_mpsv": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "the MPSV dataset covers Czechia only"
           ],
           "status": "skipped"
         },
@@ -1745,8 +2570,7 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 17 sitemap urls fetched earlier this run",
-            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+            "reused 0 sitemap urls fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -1777,12 +2601,22 @@
       }
     },
     "HR": {
-      "checked_at_utc": "2026-12-11T18:54:46+00:00",
+      "checked_at_utc": "2026-12-13T18:03:52+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
           "fetched": 0,
-          "notes": [],
+          "notes": [
+            "reused 1257 sitemap urls fetched earlier this run"
+          ],
+          "status": "ok"
+        },
+        "arbeitnow": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "reused 600 rows fetched earlier this run"
+          ],
           "status": "ok"
         },
         "covebo": {
@@ -1793,20 +2627,19 @@
           ],
           "status": "skipped"
         },
-        "eures": {
-          "errors": [
-            "keyword 'skladistar': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
-            "keyword 'paker': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
-            "keyword 'operater proizvodnje': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
-            "keyword 'pomocni radnik': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
-            "keyword 'cistac': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
-            "keyword 'kuhinjski pomocnik': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
-            "keyword 'sobarica': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
-            "keyword 'staklenik': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/"
-          ],
+        "czech_mpsv": {
+          "errors": [],
           "fetched": 0,
+          "notes": [
+            "the MPSV dataset covers Czechia only"
+          ],
+          "status": "skipped"
+        },
+        "eures": {
+          "errors": [],
+          "fetched": 50,
           "notes": [],
-          "status": "failed"
+          "status": "ok"
         },
         "goodmorning": {
           "errors": [],
@@ -1844,7 +2677,7 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+            "reused 0 sitemap urls fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -2303,13 +3136,21 @@
       }
     },
     "LU": {
-      "checked_at_utc": "2026-12-10T17:28:19+00:00",
+      "checked_at_utc": "2026-12-13T18:03:52+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 1496 sitemap urls fetched earlier this run"
+            "reused 1257 sitemap urls fetched earlier this run"
+          ],
+          "status": "ok"
+        },
+        "arbeitnow": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "reused 600 rows fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -2318,6 +3159,14 @@
           "fetched": 0,
           "notes": [
             "Covebo board placements are NL (source-level, Dutch agency); skipped for LU"
+          ],
+          "status": "skipped"
+        },
+        "czech_mpsv": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "the MPSV dataset covers Czechia only"
           ],
           "status": "skipped"
         },
@@ -2345,7 +3194,7 @@
         },
         "jobspy": {
           "errors": [],
-          "fetched": 38,
+          "fetched": 35,
           "notes": [],
           "status": "ok"
         },
@@ -2361,8 +3210,7 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 17 sitemap urls fetched earlier this run",
-            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+            "reused 0 sitemap urls fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -2393,13 +3241,21 @@
       }
     },
     "LV": {
-      "checked_at_utc": "2026-12-13T16:50:56+00:00",
+      "checked_at_utc": "2026-12-13T18:03:52+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 1493 sitemap urls fetched earlier this run"
+            "reused 1257 sitemap urls fetched earlier this run"
+          ],
+          "status": "ok"
+        },
+        "arbeitnow": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "reused 600 rows fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -2408,6 +3264,14 @@
           "fetched": 0,
           "notes": [
             "Covebo board placements are NL (source-level, Dutch agency); skipped for LV"
+          ],
+          "status": "skipped"
+        },
+        "czech_mpsv": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "the MPSV dataset covers Czechia only"
           ],
           "status": "skipped"
         },
@@ -2451,8 +3315,7 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 17 sitemap urls fetched earlier this run",
-            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+            "reused 0 sitemap urls fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -2483,13 +3346,21 @@
       }
     },
     "MT": {
-      "checked_at_utc": "2026-12-11T18:54:46+00:00",
+      "checked_at_utc": "2026-12-13T18:03:52+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 1490 sitemap urls fetched earlier this run"
+            "reused 1257 sitemap urls fetched earlier this run"
+          ],
+          "status": "ok"
+        },
+        "arbeitnow": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "reused 600 rows fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -2501,20 +3372,19 @@
           ],
           "status": "skipped"
         },
-        "eures": {
-          "errors": [
-            "keyword 'warehouse worker': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
-            "keyword 'warehouse operative': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
-            "keyword 'order picker': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
-            "keyword 'picker': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
-            "keyword 'packer': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
-            "keyword 'packing operative': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
-            "keyword 'production operator': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/",
-            "keyword 'production worker': POST https://europa.eu/eures/api/jv-searchengine/public/jv-search/search failed after 3 attempts: 403 Client Error: Forbidden for url: https://sorry.ec.europa.eu/"
-          ],
+        "czech_mpsv": {
+          "errors": [],
           "fetched": 0,
+          "notes": [
+            "the MPSV dataset covers Czechia only"
+          ],
+          "status": "skipped"
+        },
+        "eures": {
+          "errors": [],
+          "fetched": 50,
           "notes": [],
-          "status": "failed"
+          "status": "ok"
         },
         "goodmorning": {
           "errors": [],
@@ -2552,8 +3422,7 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 17 sitemap urls fetched earlier this run",
-            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+            "reused 0 sitemap urls fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -2993,13 +3862,21 @@
       }
     },
     "SE": {
-      "checked_at_utc": "2026-12-13T16:50:56+00:00",
+      "checked_at_utc": "2026-12-13T18:03:52+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
-          "fetched": 1,
+          "fetched": 0,
           "notes": [
-            "reused 1493 sitemap urls fetched earlier this run"
+            "reused 1257 sitemap urls fetched earlier this run"
+          ],
+          "status": "ok"
+        },
+        "arbeitnow": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "reused 600 rows fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -3008,6 +3885,14 @@
           "fetched": 0,
           "notes": [
             "Covebo board placements are NL (source-level, Dutch agency); skipped for SE"
+          ],
+          "status": "skipped"
+        },
+        "czech_mpsv": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "the MPSV dataset covers Czechia only"
           ],
           "status": "skipped"
         },
@@ -3035,7 +3920,7 @@
         },
         "jobspy": {
           "errors": [],
-          "fetched": 47,
+          "fetched": 48,
           "notes": [],
           "status": "ok"
         },
@@ -3051,8 +3936,7 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 17 sitemap urls fetched earlier this run",
-            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+            "reused 0 sitemap urls fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -3081,13 +3965,21 @@
       }
     },
     "SI": {
-      "checked_at_utc": "2026-12-12T17:31:02+00:00",
+      "checked_at_utc": "2026-12-13T18:03:52+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 1491 sitemap urls fetched earlier this run"
+            "reused 1257 sitemap urls fetched earlier this run"
+          ],
+          "status": "ok"
+        },
+        "arbeitnow": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "reused 600 rows fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -3096,6 +3988,14 @@
           "fetched": 0,
           "notes": [
             "Covebo board placements are NL (source-level, Dutch agency); skipped for SI"
+          ],
+          "status": "skipped"
+        },
+        "czech_mpsv": {
+          "errors": [],
+          "fetched": 0,
+          "notes": [
+            "the MPSV dataset covers Czechia only"
           ],
           "status": "skipped"
         },
@@ -3141,8 +4041,7 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 17 sitemap urls fetched earlier this run",
-            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+            "reused 0 sitemap urls fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -3285,12 +4184,19 @@
   },
   "parameters": {
     "countries": [
-      "ES",
-      "IT",
-      "FR",
-      "BE",
-      "PT",
-      "IE"
+      "AT",
+      "BG",
+      "HR",
+      "CY",
+      "DK",
+      "EE",
+      "FI",
+      "GR",
+      "LV",
+      "LU",
+      "MT",
+      "SI",
+      "SE"
     ],
     "max_jobs": 50,
     "min_score": 20,
@@ -3309,44 +4215,46 @@
       "pl_cbop",
       "sweden_jobsearch"
     ],
-    "tier": "2"
+    "tier": "3"
   },
   "review_queue": {
-    "candidates_held_total": 108,
-    "candidates_stored": 108,
+    "candidates_held_total": 169,
+    "candidates_stored": 169,
     "sealed": true,
-    "sha256": "4ae35bdbd0258f765d30f3901b8821437ba8769d7b677a61a0841e6dbfceacac"
+    "sha256": "dac0fc8d5555e5a30c00804235b8f0dec367ef0f903d9847d69f4438cfb12132"
   },
   "source_retention": {
     "kept_pre_prune": {
-      "eures": 114,
-      "jobspy_indeed": 191
+      "eures": 274,
+      "jobspy_indeed": 189,
+      "sweden_jobsearch": 37
     },
     "retained_post_prune": {
-      "eures": 76,
-      "jobspy_indeed": 181
+      "eures": 166,
+      "jobspy_indeed": 175,
+      "sweden_jobsearch": 23
     }
   },
   "totals": {
-    "active": 4026,
-    "below_min_score": 22,
-    "contacts_extracted": 57,
-    "excluded": 273,
-    "fetched": 613,
-    "l1_dropped": 66,
-    "l2_language_excluded": 3,
-    "lifecycle_deactivated": 17,
-    "lifecycle_deactivated_total": 121,
-    "lifecycle_dead_confirmed": 1,
-    "lifecycle_live_confirmed": 39,
+    "active": 4058,
+    "below_min_score": 24,
+    "contacts_extracted": 133,
+    "excluded": 454,
+    "fetched": 1010,
+    "l1_dropped": 10,
+    "l2_language_excluded": 1,
+    "lifecycle_deactivated": 20,
+    "lifecycle_deactivated_total": 141,
+    "lifecycle_dead_confirmed": 0,
+    "lifecycle_live_confirmed": 40,
     "lifecycle_reactivated": 0,
-    "new": 21,
+    "new": 32,
     "notified_telegram": 0,
     "pruned": 0,
-    "reviewed_fills": 1,
-    "translated_ar": 12,
+    "reviewed_fills": 5,
+    "translated_ar": 0,
     "translated_titles": 0,
     "uid_migration": 0,
-    "updated": 242
+    "updated": 345
   }
 }
