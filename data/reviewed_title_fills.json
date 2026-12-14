@@ -1,6 +1,6 @@
 {
- "updated_on": "2026-12-13",
- "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json. and data/title_review_batch48.json. and data/title_review_batch49.json. and data/title_review_batch50.json. and data/title_review_batch51.json. and data/title_review_batch52.json. and data/title_review_batch53.json. and data/title_review_batch54.json. and data/title_review_batch55.json.",
+ "updated_on": "2026-12-14",
+ "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json. and data/title_review_batch48.json. and data/title_review_batch49.json. and data/title_review_batch50.json. and data/title_review_batch51.json. and data/title_review_batch52.json. and data/title_review_batch53.json. and data/title_review_batch54.json. and data/title_review_batch55.json. and data/title_review_batch56.json.",
  "fills": [
   {
    "uid": "2765ea841f84dd71",
@@ -4491,6 +4491,159 @@
    "title_ar": "عامل مستودع (دوام جزئي مرن، هلسينغبورغ)",
    "translated": true,
    "review": "data/title_review_batch55.json"
+  },
+  {
+   "uid": "5977b8f18adf79a7",
+   "expected_title": "Magasiniers / Agents de magasin (H/F)",
+   "expected_source_id": "MjE2WVJOWiA5",
+   "title_en": "Warehouse worker / store keeper (shipyard)",
+   "title_ar": "عامل مستودع / أمين مخزن (حوض سفن)",
+   "translated": true,
+   "review": "data/title_review_batch56.json"
+  },
+  {
+   "uid": "59b0d830733dcc3f",
+   "expected_title": "Lagerhelfer (m/w/d) in Bodenheim (Helfer/in - Lagerwirtschaft, Transport)",
+   "expected_source_id": "MTQwNDAtTlVCN0cxV1FaMFA5OTVVVy1TIDE",
+   "title_en": "Warehouse helper",
+   "title_ar": "مساعد مستودع",
+   "translated": true,
+   "review": "data/title_review_batch56.json"
+  },
+  {
+   "uid": "59b31eadec5e1603",
+   "expected_title": "Montagehelfer (m/w/d) in Hanau (Helfer/in - Lagerwirtschaft, Transport)",
+   "expected_source_id": "MTQwNDAtMDI3TUVCNkdQSlNJNVgzQS1TIDE",
+   "title_en": "Assembly helper",
+   "title_ar": "مساعد تركيب",
+   "translated": true,
+   "review": "data/title_review_batch56.json"
+  },
+  {
+   "uid": "59bbc8a11b9ea901",
+   "expected_title": "Pagalbinis (-ė) darbuotojas (-a)",
+   "expected_source_id": "MUFBRDY1RDEtMDczNy00MUNBLUFGMUEtRUU1NjcxMzc3Qzc0IDIyMQ",
+   "title_en": "Packer (biscuits)",
+   "title_ar": "عامل تغليف (بسكويت)",
+   "translated": true,
+   "review": "data/title_review_batch56.json"
+  },
+  {
+   "uid": "59c1633611e07fb9",
+   "expected_title": "ΕΡΓΑΤΗΣ ΑΠΟΘΗΚΗΣ/ΕΡΓΑΤΡΙΑ ΑΠΟΘΗΚΗΣ",
+   "expected_source_id": "MTY1MTYyMzgzMCAxMA",
+   "title_en": "Warehouse worker",
+   "title_ar": "عامل مستودع",
+   "translated": true,
+   "review": "data/title_review_batch56.json"
+  },
+  {
+   "uid": "59c4486dbd252e5b",
+   "expected_title": "Produktionshelfer (m/w/d) in der Region Potsdam-Mittelmark (Helfer/in - Metallbearbeitung)",
+   "expected_source_id": "MTAwMDEtMTAwNDAxNDk0NS1TIDE",
+   "title_en": "Production helper (metalworking)",
+   "title_ar": "مساعد إنتاج (تشغيل معادن)",
+   "translated": true,
+   "review": "data/title_review_batch56.json"
+  },
+  {
+   "uid": "59d201cff8489f26",
+   "expected_title": "Lagerhelfer (m/w/d) Teilzeit (14 Std./Wo) befristet für 1 Jahr (Helfer/in - Lagerwirtschaft, Transport)",
+   "expected_source_id": "MjA0NDEtMjM4NjY5NS1TIDE",
+   "title_en": "Warehouse helper (part-time, 14 h/week)",
+   "title_ar": "مساعد مستودع (دوام جزئي، 14 ساعة أسبوعياً)",
+   "translated": true,
+   "review": "data/title_review_batch56.json"
+  },
+  {
+   "uid": "5a22fd0a3e9d5355",
+   "expected_title": "Van magazijn tot bestemming: jij regelt het!",
+   "expected_source_id": "NjE5ZmI0NzEtYzg2MC1lZDIyLWUwNjMtNjg5M2IyMGE0ODY2IDQy",
+   "title_en": "Logistics warehouse worker",
+   "title_ar": "عامل لوجستيات في المستودع",
+   "translated": true,
+   "review": "data/title_review_batch56.json"
+  },
+  {
+   "uid": "5a43439019f6bee7",
+   "expected_title": "Mėsos pusgaminių ruošėjas UŽTIS DV-82-000000139",
+   "expected_source_id": "NzlFMDg3NTMtRjZBRC00ODhBLThDQjQtRUVENTJBMDBGMkQ5IDIyMQ",
+   "title_en": "Meat products preparation worker",
+   "title_ar": "عامل تحضير منتجات لحوم",
+   "translated": true,
+   "review": "data/title_review_batch56.json"
+  },
+  {
+   "uid": "5a60ff5affe3a7d9",
+   "expected_title": "Lagerhelfer/in - gutes Gehalt - Textil (m/w/d) (Helfer/in - Lagerwirtschaft, Transport)",
+   "expected_source_id": "MTIwMTYtMTAwMDU5MzY5NDEtUyAx",
+   "title_en": "Warehouse helper (textiles)",
+   "title_ar": "مساعد مستودع (منسوجات)",
+   "translated": true,
+   "review": "data/title_review_batch56.json"
+  },
+  {
+   "uid": "5a8b54734e33db48",
+   "expected_title": "Lagerhelfer (m/w/d) in Ginsheim-Gustavsburg (Helfer/in - Lagerwirtschaft, Transport)",
+   "expected_source_id": "MTQwNDAtOVk4R1NIVFRQVFYwQUg0Ry1TIDE",
+   "title_en": "Warehouse helper",
+   "title_ar": "مساعد مستودع",
+   "translated": true,
+   "review": "data/title_review_batch56.json"
+  },
+  {
+   "uid": "5a94645c38945689",
+   "expected_title": "ΕΡΓΑΤΗΣ ΑΠΟΘΗΚΗΣ",
+   "expected_source_id": "MTY1NjQzNjY3NCAxMA",
+   "title_en": "Warehouse worker",
+   "title_ar": "عامل مستودع",
+   "translated": true,
+   "review": "data/title_review_batch56.json"
+  },
+  {
+   "uid": "5acf920ab737c47a",
+   "expected_title": "Maschinenführer (m/w/d) (Helfer/in - Lebensmittelherstellung)",
+   "expected_source_id": "MTIxNDctMjAyNjExMTYyMjgwODEtUyAx",
+   "title_en": "Machine operator (food production)",
+   "title_ar": "مشغّل آلات (إنتاج غذائي)",
+   "translated": true,
+   "review": "data/title_review_batch56.json"
+  },
+  {
+   "uid": "5ae909ebf2bbfd20",
+   "expected_title": "Krovėjas - pagalbinis darbuotojas",
+   "expected_source_id": "MDk0MEMxOTQtOTJFOC00NDk1LThEODctRDkxOUQ0MTdGQTFGIDIyMQ",
+   "title_en": "Loader / warehouse helper",
+   "title_ar": "عامل تحميل / مساعد مستودع",
+   "translated": true,
+   "review": "data/title_review_batch56.json"
+  },
+  {
+   "uid": "5b3c3e376d5949cf",
+   "expected_title": "Lagerhelfer (m/w/d) (Helfer/in - Lagerwirtschaft, Transport)",
+   "expected_source_id": "MTI3MDQtQzhRUEZYNlBXN1VUUDlFOC1TIDE",
+   "title_en": "Warehouse helper",
+   "title_ar": "مساعد مستودع",
+   "translated": true,
+   "review": "data/title_review_batch56.json"
+  },
+  {
+   "uid": "5b43df4ea8c8d75c",
+   "expected_title": "Skladník, Skladníci, obsluha manipulačních vozíků",
+   "expected_source_id": "MzUyMjUzNzA3NDUgNg",
+   "title_en": "Warehouse worker (pallet truck operator)",
+   "title_ar": "عامل مستودع (مشغّل عربة مناولة)",
+   "translated": true,
+   "review": "data/title_review_batch56.json"
+  },
+  {
+   "uid": "5b7c5e19d440132d",
+   "expected_title": "Magasinier / Magasinière (H/F)",
+   "expected_source_id": "OTI4NjIyOCA5",
+   "title_en": "Warehouse worker",
+   "title_ar": "عامل مستودع",
+   "translated": true,
+   "review": "data/title_review_batch56.json"
   }
  ]
 }
