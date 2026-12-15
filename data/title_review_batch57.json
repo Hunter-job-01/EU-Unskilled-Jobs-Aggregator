@@ -1,0 +1,126 @@
+{
+ "checked_on": "2026-12-15",
+ "method": "manual source review via the live EURES public JSON API (https://europa.eu/eures/api/jv-searchengine/public/jv/id/{source_id}): each posting fetched live from a europa.eu origin page, stored title compared against the live title, and the live body read for role confirmation before translation. Not model output. 18 of 24 candidates returned HTTP 200 with exact title matches and were filled. 6 postings returned HTTP 404 (dead) on two attempts each (lang=en and lang=de) and were skipped without a fill: 5be3473dacb80edf (DE), 5c07649e76a98089 (DK), 5c9f9b6376d214c5 (DE), 5dcc94799fbd02d0 (DE), 5dd9d8c48b1a6afa (FR), 5e1288c3fa2f41dc (SE). No transient errors or rate limiting occurred in this batch.",
+ "reviews": [
+  {
+   "uid": "5be3473dacb80edf",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTY5MTUtMkNQQkxaRFM1UjBPQkY3Uy1TIDE?lang=en",
+   "note": "Live EURES detail API returned HTTP 404 on two attempts each in lang=en and lang=de (four attempts total) - posting is no longer live. Skipped, no fill."
+  },
+  {
+   "uid": "5be813031c4c6e18",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/NjQxMzg2NyAxMjE?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body (extra warehouse work at Region Stockholm medical-supply logistics). Translated: EN \"Warehouse worker (extra work)\" / AR \"عامل مستودع (عمل إضافي)\"."
+  },
+  {
+   "uid": "5beac135beffe6bd",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIwMTYtMTAwMDU5MzMwOTAtUyAx?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body (storing toys, 19.55 EUR/h, Berlin). Translated: EN \"Warehouse helper (toys warehouse)\" / AR \"مساعد مستودع (مستودع ألعاب)\"."
+  },
+  {
+   "uid": "5c07649e76a98089",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/NjA0OWY4MmMtYjljZC00YmRlLWE5MjMtM2Q1NDY0ODYzODZkIDc?lang=en",
+   "note": "Live EURES detail API returned HTTP 404 on two attempts each in lang=en and lang=de (four attempts total) - posting is no longer live. Skipped, no fill."
+  },
+  {
+   "uid": "5c0ce6326ebbecf7",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MzQ1NTI2NyAxMw?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body (fitness instructor in Galati, two posts, no experience required). Translated: EN \"Fitness instructor\" / AR \"مدرب لياقة بدنية\"."
+  },
+  {
+   "uid": "5c18bb83f3fb6008",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIwMTYtMTAwMDU5MzAxMzAtUyAx?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body (warehouse helpers for a dispatch client in Berlin Marzahn, full time). Translated: EN \"Warehouse helper (dispatch, full time)\" / AR \"مساعد مستودع (إرساليات، دوام كامل)\"."
+  },
+  {
+   "uid": "5c8d7b0d93249079",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/Mjk0MDg5OCAxOQ?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body (loading and unloading, pallet preparation, stock records). Translated: EN \"Warehouse worker\" / AR \"عامل مستودع\"."
+  },
+  {
+   "uid": "5c9f9b6376d214c5",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTg4MjUtWVhXVzBWOUgyUFlXR1BWWS1TIDE?lang=en",
+   "note": "Live EURES detail API returned HTTP 404 on two attempts each in lang=en and lang=de (four attempts total) - posting is no longer live. Skipped, no fill."
+  },
+  {
+   "uid": "5cbccb78675e77df",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MzQ0OTEwIDU?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body (cultivation, pruning, hoeing and irrigation work; the live record carries this Greek title under the en key). Translated: EN \"Farm worker positions\" / AR \"وظائف عمال زراعة\"."
+  },
+  {
+   "uid": "5cfb67d643b0ea20",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MzI4ZmVmMmYtNWM5Mi00MGZlLTgwYjctOWRlZGNmNTUxZWI0IDc?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body (parcel delivery drivers for GLS in Kolding). Translated: EN \"Driver (parcel transport)\" / AR \"سائق (نقل طرود)\"."
+  },
+  {
+   "uid": "5d407ee53f9d9d02",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/OTU0ODIwNiA5?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body (storekeeping for a company restaurant in Paris 19e). Translated: EN \"Storekeeper / warehouse worker (staff restaurant)\" / AR \"أمين مخزن / عامل مستودع (مطعم الموظفين)\"."
+  },
+  {
+   "uid": "5d6d8bd802280dc0",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/M2ZhYzFkNWQtNjVlMS00MjE1LTk1NWQtNTUxZjcxZWM5ZTQwIDM?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body (collecting, checking and preparing orders in temperature-controlled logistics). Translated: EN \"Order picker (full time)\" / AR \"مجهّز طلبات (دوام كامل)\"."
+  },
+  {
+   "uid": "5d88f321668446c6",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTY5MTUtOVdMR0FLUDc5R0dXMTI2RC1TIDE?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body (production helper in the chemical industry, Georgensgmuend, shift work). Translated: EN \"Production helper (chemical industry)\" / AR \"مساعد إنتاج (صناعة كيميائية)\"."
+  },
+  {
+   "uid": "5dcc94799fbd02d0",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTU3NDEtM1RUVTJBUVg1WTM4QldQVy1TIDE?lang=en",
+   "note": "Live EURES detail API returned HTTP 404 on two attempts each in lang=en and lang=de (four attempts total) - posting is no longer live. Skipped, no fill."
+  },
+  {
+   "uid": "5dd9d8c48b1a6afa",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/OTA3MTc3NiA5?lang=en",
+   "note": "Live EURES detail API returned HTTP 404 on two attempts each in lang=en and lang=de (four attempts total) - posting is no longer live. Skipped, no fill."
+  },
+  {
+   "uid": "5de2ade544d14355",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/NzQ3Mjg3NyAxMDI?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body (preparing pinchos and kitchen support in Cornellana, Asturias). Translated: EN \"Kitchen assistant\" / AR \"مساعد مطبخ\"."
+  },
+  {
+   "uid": "5de42a63aa18bbce",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTQwNDAtTks3MDQ5VDc2NUZYWEhCTi1TIDE?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body (order picking at a client in Langenlonsheim). Translated: EN \"Order picker\" / AR \"عامل تجهيز طلبات\"."
+  },
+  {
+   "uid": "5e1288c3fa2f41dc",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/NjQwMzg1MSAxMjE?lang=en",
+   "note": "Live EURES detail API returned HTTP 404 on two attempts each in lang=en and lang=de (four attempts total) - posting is no longer live. Skipped, no fill."
+  },
+  {
+   "uid": "5e26eafb08788fdb",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTQ5NDg5MjEgMTI?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body (warehouse documentation plus general warehouse work). Translated: EN \"Warehouse worker / administrator\" / AR \"عامل مستودع / إداري\"."
+  },
+  {
+   "uid": "5e390ccf80aac8c6",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTAwMDEtMTAwNDA1NzkwMC1TIDE?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body (warehouse helper in Halle/Salle via a personnel services company). Translated: EN \"Warehouse helper\" / AR \"مساعد مستودع\"."
+  },
+  {
+   "uid": "5e643e3319191117",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTQwNDAtWFpTT08zR1Q5NzlBTEM4MS1TIDE?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body (sorting at a client in Aschaffenburg). Translated: EN \"Sorter\" / AR \"عامل فرز\"."
+  },
+  {
+   "uid": "5e7d65e479a31257",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTQ5NDczOTQgMTI?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body (goods intake, internal transport, picking and loading; forklift licence an advantage). Translated: EN \"Warehouse worker\" / AR \"عامل مستودع\"."
+  },
+  {
+   "uid": "5e80a4878d73fb9d",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MjYxMTI0LTYyIDQwMQ?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body (assembling finished bakery products by hand, two-shift and night shifts). Translated: EN \"Packer / order assembler\" / AR \"عامل تجهيز وتغليف\"."
+  },
+  {
+   "uid": "5e890279347d8359",
+   "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIxNDctMjAyNjExMTMyMjgwMDYtUyAx?lang=en",
+   "note": "Live EURES title matches stored exactly. Role confirmed against the live body (helper in painting and coating at a client in Trier). Translated: EN \"Helper (painting and coating)\" / AR \"مساعد (طلاء ودهان)\"."
+  }
+ ]
+}
