@@ -55,7 +55,8 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "reused 17 sitemap urls fetched earlier this run"
+          "reused 17 sitemap urls fetched earlier this run",
+          "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
         ],
         "status": "ok"
       },
@@ -139,7 +140,8 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "reused 17 sitemap urls fetched earlier this run"
+          "reused 17 sitemap urls fetched earlier this run",
+          "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
         ],
         "status": "ok"
       },
@@ -215,7 +217,7 @@
       },
       "jobspy": {
         "errors": [],
-        "fetched": 25,
+        "fetched": 23,
         "notes": [],
         "status": "ok"
       },
@@ -223,7 +225,8 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "reused 17 sitemap urls fetched earlier this run"
+          "reused 17 sitemap urls fetched earlier this run",
+          "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
         ],
         "status": "ok"
       },
@@ -311,7 +314,8 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "reused 17 sitemap urls fetched earlier this run"
+          "reused 17 sitemap urls fetched earlier this run",
+          "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
         ],
         "status": "ok"
       },
@@ -387,9 +391,10 @@
       },
       "nl_jobs": {
         "errors": [],
-        "fetched": 6,
+        "fetched": 2,
         "notes": [
-          "reused 17 sitemap urls fetched earlier this run"
+          "reused 17 sitemap urls fetched earlier this run",
+          "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
         ],
         "status": "ok"
       },
@@ -468,7 +473,9 @@
       "nl_jobs": {
         "errors": [],
         "fetched": 0,
-        "notes": [],
+        "notes": [
+          "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+        ],
         "status": "ok"
       },
       "ottoworkforce": {
@@ -487,10 +494,8 @@
       },
       "telegram_channels": {
         "errors": [],
-        "fetched": 38,
-        "notes": [
-          "teealpl: backlog gap of ~34 messages older than the preview window (cursor 49735, oldest visible 49770) - missed, not caught up"
-        ],
+        "fetched": 3,
+        "notes": [],
         "status": "ok"
       }
     },
@@ -551,7 +556,8 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "reused 17 sitemap urls fetched earlier this run"
+          "reused 17 sitemap urls fetched earlier this run",
+          "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
         ],
         "status": "ok"
       },
@@ -639,7 +645,8 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "reused 17 sitemap urls fetched earlier this run"
+          "reused 17 sitemap urls fetched earlier this run",
+          "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
         ],
         "status": "ok"
       },
@@ -667,8 +674,8 @@
       }
     }
   },
-  "duration_sec": 886.9,
-  "last_run_utc": "2026-12-16T16:18:47+00:00",
+  "duration_sec": 764.5,
+  "last_run_utc": "2026-12-16T23:41:59+00:00",
   "latest_by_country": {
     "AT": {
       "checked_at_utc": "2026-12-13T18:03:52+00:00",
@@ -1037,7 +1044,7 @@
       }
     },
     "CZ": {
-      "checked_at_utc": "2026-12-16T16:18:47+00:00",
+      "checked_at_utc": "2026-12-16T23:41:59+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1093,7 +1100,8 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 17 sitemap urls fetched earlier this run"
+            "reused 17 sitemap urls fetched earlier this run",
+            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
           ],
           "status": "ok"
         },
@@ -1122,7 +1130,7 @@
       }
     },
     "DE": {
-      "checked_at_utc": "2026-12-16T16:18:47+00:00",
+      "checked_at_utc": "2026-12-16T23:41:59+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1180,7 +1188,8 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 17 sitemap urls fetched earlier this run"
+            "reused 17 sitemap urls fetched earlier this run",
+            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
           ],
           "status": "ok"
         },
@@ -1844,7 +1853,7 @@
       }
     },
     "HU": {
-      "checked_at_utc": "2026-12-16T16:18:47+00:00",
+      "checked_at_utc": "2026-12-16T23:41:59+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1894,7 +1903,7 @@
         },
         "jobspy": {
           "errors": [],
-          "fetched": 25,
+          "fetched": 23,
           "notes": [],
           "status": "ok"
         },
@@ -1902,7 +1911,8 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 17 sitemap urls fetched earlier this run"
+            "reused 17 sitemap urls fetched earlier this run",
+            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
           ],
           "status": "ok"
         },
@@ -2105,7 +2115,7 @@
       }
     },
     "LT": {
-      "checked_at_utc": "2026-12-16T16:18:47+00:00",
+      "checked_at_utc": "2026-12-16T23:41:59+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2167,7 +2177,8 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 17 sitemap urls fetched earlier this run"
+            "reused 17 sitemap urls fetched earlier this run",
+            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
           ],
           "status": "ok"
         },
@@ -2483,7 +2494,7 @@
       }
     },
     "NL": {
-      "checked_at_utc": "2026-12-16T16:18:47+00:00",
+      "checked_at_utc": "2026-12-16T23:41:59+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2533,9 +2544,10 @@
         },
         "nl_jobs": {
           "errors": [],
-          "fetched": 6,
+          "fetched": 2,
           "notes": [
-            "reused 17 sitemap urls fetched earlier this run"
+            "reused 17 sitemap urls fetched earlier this run",
+            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
           ],
           "status": "ok"
         },
@@ -2562,7 +2574,7 @@
       }
     },
     "PL": {
-      "checked_at_utc": "2026-12-16T16:18:47+00:00",
+      "checked_at_utc": "2026-12-16T23:41:59+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2617,7 +2629,9 @@
         "nl_jobs": {
           "errors": [],
           "fetched": 0,
-          "notes": [],
+          "notes": [
+            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+          ],
           "status": "ok"
         },
         "ottoworkforce": {
@@ -2636,10 +2650,8 @@
         },
         "telegram_channels": {
           "errors": [],
-          "fetched": 38,
-          "notes": [
-            "teealpl: backlog gap of ~34 messages older than the preview window (cursor 49735, oldest visible 49770) - missed, not caught up"
-          ],
+          "fetched": 3,
+          "notes": [],
           "status": "ok"
         }
       }
@@ -2732,7 +2744,7 @@
       }
     },
     "RO": {
-      "checked_at_utc": "2026-12-16T16:18:47+00:00",
+      "checked_at_utc": "2026-12-16T23:41:59+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2790,7 +2802,8 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 17 sitemap urls fetched earlier this run"
+            "reused 17 sitemap urls fetched earlier this run",
+            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
           ],
           "status": "ok"
         },
@@ -3013,7 +3026,7 @@
       }
     },
     "SK": {
-      "checked_at_utc": "2026-12-16T16:18:47+00:00",
+      "checked_at_utc": "2026-12-16T23:41:59+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -3075,7 +3088,8 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 17 sitemap urls fetched earlier this run"
+            "reused 17 sitemap urls fetched earlier this run",
+            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
           ],
           "status": "ok"
         },
@@ -3133,55 +3147,50 @@
     "tier": "1"
   },
   "review_queue": {
-    "candidates_held_total": 211,
+    "candidates_held_total": 203,
     "candidates_stored": 200,
     "sealed": true,
-    "sha256": "a25b888277298338f432bf641e8ca61f4456bfb98657700cf347a6c63097513b"
+    "sha256": "bdabd13d20864fe85a7ac6d797f9702c6136419fc2a12ae4e18f2c6a9fca8626"
   },
   "source_retention": {
     "kept_pre_prune": {
       "covebo": 2,
       "czech_mpsv": 7,
-      "eures": 199,
+      "eures": 202,
       "goodmorning": 4,
       "hobij": 4,
-      "jobspy_indeed": 187,
-      "nl_jobs": 6,
+      "jobspy_indeed": 192,
+      "nl_jobs": 1,
       "ottoworkforce": 3,
-      "pl_cbop": 49,
-      "telegram_polandworkportal": 11,
-      "telegram_teealpl": 11
+      "pl_cbop": 49
     },
     "retained_post_prune": {
       "czech_mpsv": 3,
-      "eures": 130,
-      "jobspy_indeed": 181,
-      "nl_jobs": 5,
-      "pl_cbop": 27,
-      "telegram_polandworkportal": 11,
-      "telegram_teealpl": 10
+      "eures": 132,
+      "jobspy_indeed": 184,
+      "pl_cbop": 27
     }
   },
   "totals": {
-    "active": 4233,
-    "below_min_score": 22,
-    "contacts_extracted": 135,
-    "excluded": 297,
-    "fetched": 822,
+    "active": 4269,
+    "below_min_score": 16,
+    "contacts_extracted": 122,
+    "excluded": 276,
+    "fetched": 781,
     "l1_dropped": 1,
-    "l2_language_excluded": 6,
-    "lifecycle_deactivated": 1,
+    "l2_language_excluded": 9,
+    "lifecycle_deactivated": 0,
     "lifecycle_deactivated_total": 139,
     "lifecycle_dead_confirmed": 0,
     "lifecycle_live_confirmed": 40,
     "lifecycle_reactivated": 0,
-    "new": 62,
+    "new": 39,
     "notified_telegram": 0,
-    "pruned": 2,
+    "pruned": 3,
     "reviewed_fills": 8,
     "translated_ar": 0,
     "translated_titles": 0,
     "uid_migration": 0,
-    "updated": 316
+    "updated": 323
   }
 }
