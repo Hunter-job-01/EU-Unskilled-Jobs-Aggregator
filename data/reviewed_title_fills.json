@@ -1,6 +1,6 @@
 {
-  "updated_on": "2026-12-17",
-  "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json. and data/title_review_batch48.json. and data/title_review_batch49.json. and data/title_review_batch50.json. and data/title_review_batch51.json. and data/title_review_batch52.json. and data/title_review_batch53.json. and data/title_review_batch54.json. and data/title_review_batch55.json. and data/title_review_batch56.json. and data/title_review_batch57.json. and data/title_review_batch58.json. and data/title_review_batch59.json.",
+  "updated_on": "2026-12-18",
+  "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json. and data/title_review_batch48.json. and data/title_review_batch49.json. and data/title_review_batch50.json. and data/title_review_batch51.json. and data/title_review_batch52.json. and data/title_review_batch53.json. and data/title_review_batch54.json. and data/title_review_batch55.json. and data/title_review_batch56.json. and data/title_review_batch57.json. and data/title_review_batch58.json. and data/title_review_batch59.json. and data/title_review_batch60.json.",
   "fills": [
     {
       "uid": "2765ea841f84dd71",
@@ -5103,6 +5103,141 @@
       "title_ar": "مساعد مستودع - صناعة السيارات - كلاينبليترسدورف",
       "translated": true,
       "review": "data/title_review_batch59.json"
+    },
+    {
+      "uid": "6304af7eff7336a0",
+      "expected_title": "Magasinier cariste H/F",
+      "expected_source_id": "OTQ4NzIyMiA5",
+      "title_en": "Warehouse storekeeper / forklift operator (m/f)",
+      "title_ar": "أمين مستودع / سائق رافعة شوكية (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch60.json"
+    },
+    {
+      "uid": "631b86f4bbb1bf26",
+      "expected_title": "Soudeur-braseur / Soudeuse-braseuse (H/F)",
+      "expected_source_id": "OTM5ODg1MSA5",
+      "title_en": "Welder / brazer (TIG and arc) (m/f)",
+      "title_ar": "لحّام (TIG وقوس كهربائي) (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch60.json"
+    },
+    {
+      "uid": "638fe65c29c3de80",
+      "expected_title": "Lagermitarbeiter - übertariflich - in Vollzeit (m/w/d) (Helfer/in - Lagerwirtschaft, Transport)",
+      "expected_source_id": "MTIwMTYtMTAwMDU5MzQ4MDYtUyAx",
+      "title_en": "Warehouse worker - above-agreement pay - full time (m/f/d) (warehousing and transport)",
+      "title_ar": "عامل مستودع - أجر أعلى من الاتفاقية - دوام كامل (مستودعات ونقل)",
+      "translated": true,
+      "review": "data/title_review_batch60.json"
+    },
+    {
+      "uid": "63cee944c2c04faf",
+      "expected_title": "Lagerarbetare med truckvana sökes till kund utanför Borås",
+      "expected_source_id": "NjQzNDYzNSAxMjE",
+      "title_en": "Warehouse worker with forklift experience for a client outside Boras",
+      "title_ar": "عامل مستودع لديه خبرة في الرافعة الشوكية لعميل خارج بوروس",
+      "translated": true,
+      "review": "data/title_review_batch60.json"
+    },
+    {
+      "uid": "63d1616bdfa5e66f",
+      "expected_title": "MANIPULANT MARFURI",
+      "expected_source_id": "MzQ2NjkwMyAxMw",
+      "title_en": "Goods handler (warehouse)",
+      "title_ar": "عامل مناولة بضائع",
+      "translated": true,
+      "review": "data/title_review_batch60.json"
+    },
+    {
+      "uid": "63f40cac02fcbac7",
+      "expected_title": "Kommissionierer (m/w/d) für Automobilhändler - Scannerarbeit (Kommissionierer/in)",
+      "expected_source_id": "MTIwMTYtMTAwMDU5MjUwNjQtUyAx",
+      "title_en": "Order picker (m/f/d) for a car dealer - scanner work",
+      "title_ar": "عامل تجميع طلبات (لوكيل سيارات) - عمل بالماسح الضوئي",
+      "translated": true,
+      "review": "data/title_review_batch60.json"
+    },
+    {
+      "uid": "63fe2bce28c8fb60",
+      "expected_title": "Produktionsmitarbeiter (m/w/d) (Helfer/in - Maschinenbau, Betriebstechnik)",
+      "expected_source_id": "MTMxNDktNU1US0tKSldETkdXNlRDMS1TIDE",
+      "title_en": "Production worker (m/f/d) (mechanical engineering, plant operation)",
+      "title_ar": "عامل إنتاج (هندسة ميكانيكية، تشغيل منشآت)",
+      "translated": true,
+      "review": "data/title_review_batch60.json"
+    },
+    {
+      "uid": "6402f5a50a245280",
+      "expected_title": "Technicien / Technicienne en maintenance automobile (H/F)",
+      "expected_source_id": "OTM5Nzc1MCA5",
+      "title_en": "Automotive maintenance technician (m/f)",
+      "title_ar": "فني صيانة سيارات (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch60.json"
+    },
+    {
+      "uid": "64071c1cb43b79d7",
+      "expected_title": "ΕΡΓΑΤΗΣ ΑΠΟΘΗΚΗΣ ΑΝΕΙΔΙΚΕΥΤΟΣ ΕΡΓΑΤΗΣ",
+      "expected_source_id": "MTY2Mzg2MTE5MiAxMA",
+      "title_en": "Warehouse worker - unskilled worker",
+      "title_ar": "عامل مستودع - عامل غير مؤهل",
+      "translated": true,
+      "review": "data/title_review_batch60.json"
+    },
+    {
+      "uid": "6422fae2de9fe18b",
+      "expected_title": "Staplerfahrer (M/W/D) (Gabelstaplerfahrer/in)",
+      "expected_source_id": "MTIxNDctMjAyNjEyMTEyMjkxOTgtUyAx",
+      "title_en": "Forklift driver (m/f/d)",
+      "title_ar": "سائق رافعة شوكية",
+      "translated": true,
+      "review": "data/title_review_batch60.json"
+    },
+    {
+      "uid": "642a472bad63f4a0",
+      "expected_title": "Lagerhelfer Qualitätssicherung (m/w/d) sofort (Kommissionierer/in)",
+      "expected_source_id": "MTQzODUtNDAyLTI2NzAyMTAtMjYtUyAx",
+      "title_en": "Warehouse helper - quality assurance (m/f/d) - immediate start",
+      "title_ar": "مساعد مستودع - ضمان الجودة - بدء فوري",
+      "translated": true,
+      "review": "data/title_review_batch60.json"
+    },
+    {
+      "uid": "6432a3fad8450abb",
+      "expected_title": "Fachkraft Lagerlogistik m/w/d (Fachkraft - Lagerlogistik)",
+      "expected_source_id": "MTQ2MTQtM2VjZmRlNzQxNjAwMmM1YS1TIDE",
+      "title_en": "Warehouse logistics specialist (m/f/d)",
+      "title_ar": "أخصائي لوجستيات المستودعات",
+      "translated": true,
+      "review": "data/title_review_batch60.json"
+    },
+    {
+      "uid": "643b605c2c60ebb8",
+      "expected_title": "SKLADNÍK / SKLADNICE (manuální práce), Skladníci, obsluha manipulačních vozíků",
+      "expected_source_id": "MzUyNTY3MjA3NTcgNg",
+      "title_en": "Warehouse worker (manual work) - loading, unloading and stock care",
+      "title_ar": "عامل مستودع (عمل يدوي) - تحميل وتفريغ ورعاية المخزون",
+      "translated": true,
+      "review": "data/title_review_batch60.json"
+    },
+    {
+      "uid": "64b041f66e6ee1b2",
+      "expected_title": "Kommissionierer (m/w/d/x) (Fachlagerist/in)",
+      "expected_source_id": "MTU1MTgtMklOVUczOURCQjU5NkdNSS1TIDE",
+      "title_en": "Order picker (m/f/d) (warehouse specialist)",
+      "title_ar": "عامل تجميع طلبات (أخصائي مستودع)",
+      "translated": true,
+      "review": "data/title_review_batch60.json"
+    },
+    {
+      "uid": "64b269d87b11ebeb",
+      "expected_title": "Cariste R485 F/H",
+      "expected_source_id": "MjE3TlhDVyA5",
+      "title_en": "Forklift operator (m/f) - building materials store",
+      "title_ar": "سائق رافعة شوكية (ذكر/أنثى) - متجر مواد بناء",
+      "translated": true,
+      "review": "data/title_review_batch60.json"
     }
   ]
 }
