@@ -494,7 +494,7 @@
       },
       "telegram_channels": {
         "errors": [],
-        "fetched": 0,
+        "fetched": 1,
         "notes": [],
         "status": "ok"
       }
@@ -674,8 +674,8 @@
       }
     }
   },
-  "duration_sec": 674.6,
-  "last_run_utc": "2026-12-19T11:03:54+00:00",
+  "duration_sec": 698.7,
+  "last_run_utc": "2026-12-19T20:32:10+00:00",
   "latest_by_country": {
     "AT": {
       "checked_at_utc": "2026-12-17T09:03:23+00:00",
@@ -1029,7 +1029,7 @@
       }
     },
     "CZ": {
-      "checked_at_utc": "2026-12-19T11:03:54+00:00",
+      "checked_at_utc": "2026-12-19T20:32:10+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1115,7 +1115,7 @@
       }
     },
     "DE": {
-      "checked_at_utc": "2026-12-19T11:03:54+00:00",
+      "checked_at_utc": "2026-12-19T20:32:10+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1826,7 +1826,7 @@
       }
     },
     "HU": {
-      "checked_at_utc": "2026-12-19T11:03:54+00:00",
+      "checked_at_utc": "2026-12-19T20:32:10+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2090,7 +2090,7 @@
       }
     },
     "LT": {
-      "checked_at_utc": "2026-12-19T11:03:54+00:00",
+      "checked_at_utc": "2026-12-19T20:32:10+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2454,7 +2454,7 @@
       }
     },
     "NL": {
-      "checked_at_utc": "2026-12-19T11:03:54+00:00",
+      "checked_at_utc": "2026-12-19T20:32:10+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2534,7 +2534,7 @@
       }
     },
     "PL": {
-      "checked_at_utc": "2026-12-19T11:03:54+00:00",
+      "checked_at_utc": "2026-12-19T20:32:10+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2610,7 +2610,7 @@
         },
         "telegram_channels": {
           "errors": [],
-          "fetched": 0,
+          "fetched": 1,
           "notes": [],
           "status": "ok"
         }
@@ -2705,7 +2705,7 @@
       }
     },
     "RO": {
-      "checked_at_utc": "2026-12-19T11:03:54+00:00",
+      "checked_at_utc": "2026-12-19T20:32:10+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2972,7 +2972,7 @@
       }
     },
     "SK": {
-      "checked_at_utc": "2026-12-19T11:03:54+00:00",
+      "checked_at_utc": "2026-12-19T20:32:10+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -3100,7 +3100,7 @@
       "eures": 202,
       "goodmorning": 4,
       "hobij": 5,
-      "jobspy_indeed": 207,
+      "jobspy_indeed": 208,
       "nl_jobs": 1,
       "ottoworkforce": 3,
       "pl_cbop": 49
@@ -3113,22 +3113,22 @@
     }
   },
   "totals": {
-    "active": 4182,
-    "below_min_score": 21,
-    "contacts_extracted": 109,
+    "active": 4190,
+    "below_min_score": 23,
+    "contacts_extracted": 106,
     "excluded": 287,
-    "fetched": 801,
+    "fetched": 802,
     "l1_dropped": 1,
     "l2_language_excluded": 2,
     "lifecycle_deactivated": 1,
-    "lifecycle_deactivated_total": 117,
-    "lifecycle_dead_confirmed": 1,
-    "lifecycle_live_confirmed": 39,
-    "lifecycle_reactivated": 2,
-    "new": 16,
+    "lifecycle_deactivated_total": 118,
+    "lifecycle_dead_confirmed": 0,
+    "lifecycle_live_confirmed": 40,
+    "lifecycle_reactivated": 0,
+    "new": 8,
     "notified_telegram": 0,
-    "pruned": 6,
-    "reviewed_fills": 4,
+    "pruned": 0,
+    "reviewed_fills": 25,
     "translated_ar": 0,
     "translated_titles": 0,
     "uid_migration": 0,
