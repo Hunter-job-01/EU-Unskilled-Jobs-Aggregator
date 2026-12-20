@@ -1,6 +1,6 @@
 {
-  "updated_on": "2026-12-19",
-  "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json. and data/title_review_batch48.json. and data/title_review_batch49.json. and data/title_review_batch50.json. and data/title_review_batch51.json. and data/title_review_batch52.json. and data/title_review_batch53.json. and data/title_review_batch54.json. and data/title_review_batch55.json. and data/title_review_batch56.json. and data/title_review_batch57.json. and data/title_review_batch58.json. and data/title_review_batch59.json. and data/title_review_batch60.json. and data/title_review_batch61.json.",
+  "updated_on": "2026-12-20",
+  "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json. and data/title_review_batch48.json. and data/title_review_batch49.json. and data/title_review_batch50.json. and data/title_review_batch51.json. and data/title_review_batch52.json. and data/title_review_batch53.json. and data/title_review_batch54.json. and data/title_review_batch55.json. and data/title_review_batch56.json. and data/title_review_batch57.json. and data/title_review_batch58.json. and data/title_review_batch59.json. and data/title_review_batch60.json. and data/title_review_batch61.json. and data/title_review_batch62.json.",
   "fills": [
     {
       "uid": "2765ea841f84dd71",
@@ -5427,6 +5427,168 @@
       "title_ar": "عامل مستودع - مناولة بضائع وتحضير للتوصيل",
       "translated": true,
       "review": "data/title_review_batch61.json"
+    },
+    {
+      "uid": "673b4b8fbbda4687",
+      "expected_title": "Gabelstaplerfahrer / Lagerhelfer m/w/d (Gabelstaplerfahrer/in)",
+      "expected_source_id": "MTIwMTYtMTAwMDU5NTI3NjgtUyAx",
+      "title_en": "Forklift driver / warehouse helper (m/f/d)",
+      "title_ar": "سائق رافعة شوكية / مساعد مستودع",
+      "translated": true,
+      "review": "data/title_review_batch62.json"
+    },
+    {
+      "uid": "6780a0c3366d4748",
+      "expected_title": "Skladník / skladnice, Skladníci, obsluha manipulačních vozíků",
+      "expected_source_id": "MzUyNzM5MDA3MTggNg",
+      "title_en": "Warehouse keeper / pallet-truck operator (m/f)",
+      "title_ar": "أمين مستودع / مشغّل عربة مناولة (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch62.json"
+    },
+    {
+      "uid": "6783527d4b454445",
+      "expected_title": "DISHWASHER",
+      "expected_source_id": "NDYxNTY5IDEwMQ",
+      "title_en": "Dishwasher",
+      "title_ar": "عامل غسيل أواني",
+      "translated": true,
+      "review": "data/title_review_batch62.json"
+    },
+    {
+      "uid": "6786dc3013ee8e85",
+      "expected_title": "Gabelstaplerfahrer (m/w/d) bis zu 16€/Std.  (Gabelstaplerfahrer/in)",
+      "expected_source_id": "MTQwNDAtV080VjU5RDNEQ0lCREZOVi1TIDE",
+      "title_en": "Forklift driver (m/f/d) - up to EUR 16/h",
+      "title_ar": "سائق رافعة شوكية - حتى 16 يورو/ساعة",
+      "translated": true,
+      "review": "data/title_review_batch62.json"
+    },
+    {
+      "uid": "67aedf30818d0958",
+      "expected_title": "Lagerhelfer m/w/d (Lager- und Transportarbeiter/in)",
+      "expected_source_id": "MTIwMTYtMTAwMDU5NzE0MDAtUyAx",
+      "title_en": "Warehouse helper (m/f/d) - crate assembly (warehouse and transport worker)",
+      "title_ar": "مساعد مستودع - تجميع صناديق خشبية (عامل مستودعات ونقل)",
+      "translated": true,
+      "review": "data/title_review_batch62.json"
+    },
+    {
+      "uid": "67b7b695214730ea",
+      "expected_title": "Gamybos darbuotojas (-a)/pakuotojas (-a)",
+      "expected_source_id": "OUFDMDAyNTMtRThFMS00REJGLUI4RDUtNUNDNTBEM0I1OURFIDIyMQ",
+      "title_en": "Production worker / packer",
+      "title_ar": "عامل إنتاج / عامل تغليف",
+      "translated": true,
+      "review": "data/title_review_batch62.json"
+    },
+    {
+      "uid": "67c3b5778f82e20a",
+      "expected_title": "Réceptionniste - WISAG Luxembourg (H/F/X)- CDI-%",
+      "expected_source_id": "OTE2MjY5NyA5",
+      "title_en": "Receptionist - WISAG Luxembourg (m/f/x) - permanent contract",
+      "title_ar": "موظف استقبال - WISAG لوكسمبورغ (ذكر/أنثى) - عقد دائم",
+      "translated": true,
+      "review": "data/title_review_batch62.json"
+    },
+    {
+      "uid": "68036b521468d0ef",
+      "expected_title": "EDUCADOR DE INFÂNCIA",
+      "expected_source_id": "NTg5NDY0Mjc1IDE0MQ",
+      "title_en": "Early childhood educator",
+      "title_ar": "مربّي أطفال (مرحلة ما قبل المدرسة)",
+      "translated": true,
+      "review": "data/title_review_batch62.json"
+    },
+    {
+      "uid": "681c896f2ede4c67",
+      "expected_title": "MAGASINIER / MAGASINIÈRE CARISTE  2B H/F",
+      "expected_source_id": "OTkwODU1OSA5",
+      "title_en": "Warehouse keeper / forklift operator (m/f)",
+      "title_ar": "أمين مستودع / سائق رافعة شوكية (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch62.json"
+    },
+    {
+      "uid": "6848f6543e0b363f",
+      "expected_title": "MAGASINIER INDUSTRIEL H/F",
+      "expected_source_id": "OTkwNzM0MSA5",
+      "title_en": "Industrial warehouse keeper (m/f)",
+      "title_ar": "أمين مستودع صناعي (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch62.json"
+    },
+    {
+      "uid": "68656aed9b7b9175",
+      "expected_title": "Operátori strojov na výrobu výrobkov z plastov",
+      "expected_source_id": "MTAwMDAwMDAzMTI3MTkzOCA0MQ",
+      "title_en": "Machine operator - plastics production",
+      "title_ar": "مشغّل آلات - إنتاج منتجات بلاستيكية",
+      "translated": true,
+      "review": "data/title_review_batch62.json"
+    },
+    {
+      "uid": "68733cbad470ca99",
+      "expected_title": "Orderpicker dagploeg - snelle opstart mogelijk!",
+      "expected_source_id": "YjkzNmNlYjYtOGVhMC00Y2FjLWEzODUtYzJjMzgwMzk2Y2I2IDM",
+      "title_en": "Order picker - day shift, quick start",
+      "title_ar": "عامل تجميع طلبات - وردية نهارية، بدء سريع",
+      "translated": true,
+      "review": "data/title_review_batch62.json"
+    },
+    {
+      "uid": "68bd037e936412eb",
+      "expected_title": "Lagermitarbeiter (m/w/d) (Helfer/in - Lagerwirtschaft, Transport)",
+      "expected_source_id": "MTIxNDctMjAyNjEyMTQyMjkyNzItUyAx",
+      "title_en": "Warehouse worker (m/f/d) (warehousing and transport)",
+      "title_ar": "عامل مستودع (مستودعات ونقل)",
+      "translated": true,
+      "review": "data/title_review_batch62.json"
+    },
+    {
+      "uid": "68f870f892f2ab54",
+      "expected_title": "TIRDZNIECĪBAS ZĀLES DARBINIEKS",
+      "expected_source_id": "MjYxMjA0LTE0IDQwMQ",
+      "title_en": "Retail sales floor assistant",
+      "title_ar": "عامل صالة بيع (متجر تجزئة)",
+      "translated": true,
+      "review": "data/title_review_batch62.json"
+    },
+    {
+      "uid": "691094bf68232d6d",
+      "expected_title": "Produktionsmedarbetare / Montör",
+      "expected_source_id": "NjQxNDE1MiAxMjE",
+      "title_en": "Production worker / assembler",
+      "title_ar": "عامل إنتاج / مُجمّع",
+      "translated": true,
+      "review": "data/title_review_batch62.json"
+    },
+    {
+      "uid": "6976e50c662adca9",
+      "expected_title": "Lagerhelfer / Staplerfahrer (m/w/d) Berlin-Marzahn (Gabelstaplerfahrer/in)",
+      "expected_source_id": "MTIwMTYtMTAwMDU5NTI1ODMtUyAx",
+      "title_en": "Warehouse helper / forklift driver (m/f/d) - Berlin-Marzahn",
+      "title_ar": "مساعد مستودع / سائق رافعة شوكية - برلين مارتسان",
+      "translated": true,
+      "review": "data/title_review_batch62.json"
+    },
+    {
+      "uid": "6987e36466c5f38c",
+      "expected_title": "Staplerfahrer (m/w/d) (Gabelstaplerfahrer/in)",
+      "expected_source_id": "MTY5MTUtMUZUWTc2Q05XRjZNVlI0Ni1TIDE",
+      "title_en": "Forklift driver (m/f/d)",
+      "title_ar": "سائق رافعة شوكية",
+      "translated": true,
+      "review": "data/title_review_batch62.json"
+    },
+    {
+      "uid": "69cd9f296fb9b064",
+      "expected_title": "Lagerhelfer (m/w/d) 15,33€/h brutto (Helfer/in - Lagerwirtschaft, Transport)",
+      "expected_source_id": "MTEwODEtRUhKVTZGMDJVN1RYUjNVNi1TIDE",
+      "title_en": "Warehouse helper (m/f/d) - EUR 15.33/h gross (warehousing and transport)",
+      "title_ar": "مساعد مستودع - 15.33 يورو/ساعة إجمالي (مستودعات ونقل)",
+      "translated": true,
+      "review": "data/title_review_batch62.json"
     }
   ]
 }
