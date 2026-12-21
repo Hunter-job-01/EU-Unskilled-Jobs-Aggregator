@@ -1,6 +1,6 @@
 {
-  "updated_on": "2026-12-20",
-  "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json. and data/title_review_batch48.json. and data/title_review_batch49.json. and data/title_review_batch50.json. and data/title_review_batch51.json. and data/title_review_batch52.json. and data/title_review_batch53.json. and data/title_review_batch54.json. and data/title_review_batch55.json. and data/title_review_batch56.json. and data/title_review_batch57.json. and data/title_review_batch58.json. and data/title_review_batch59.json. and data/title_review_batch60.json. and data/title_review_batch61.json. and data/title_review_batch62.json.",
+  "updated_on": "2026-12-21",
+  "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json. and data/title_review_batch48.json. and data/title_review_batch49.json. and data/title_review_batch50.json. and data/title_review_batch51.json. and data/title_review_batch52.json. and data/title_review_batch53.json. and data/title_review_batch54.json. and data/title_review_batch55.json. and data/title_review_batch56.json. and data/title_review_batch57.json. and data/title_review_batch58.json. and data/title_review_batch59.json. and data/title_review_batch60.json. and data/title_review_batch61.json. and data/title_review_batch62.json. and data/title_review_batch63.json.",
   "fills": [
     {
       "uid": "2765ea841f84dd71",
@@ -5589,6 +5589,168 @@
       "title_ar": "مساعد مستودع - 15.33 يورو/ساعة إجمالي (مستودعات ونقل)",
       "translated": true,
       "review": "data/title_review_batch62.json"
+    },
+    {
+      "uid": "69e1fe578833e978",
+      "expected_title": "Dělník v pekárenské výrobě – MYČKA PŘEPRAVNÍCH OBALŮ – Dohoda o provedení práce, Ostatní pracovníci pro ruční čištění",
+      "expected_source_id": "MzUyMzM4MzA3OTQgNg",
+      "title_en": "Bakery production worker - transport container washing (agreement work)",
+      "title_ar": "عامل إنتاج مخبوزات - غسيل حاويات النقل (عمل بالاتفاق)",
+      "translated": true,
+      "review": "data/title_review_batch63.json"
+    },
+    {
+      "uid": "6a0ac9a6aa4ca805",
+      "expected_title": "Lagerhelfer (m/w/d) Vollzeit (Lager- und Transportarbeiter/in)",
+      "expected_source_id": "MTQzODUtNDIyLTI2Njg2MTItMjYtUyAx",
+      "title_en": "Warehouse helper (m/f/d) - full time (warehouse and transport worker)",
+      "title_ar": "مساعد مستودع - دوام كامل (عامل مستودعات ونقل)",
+      "translated": true,
+      "review": "data/title_review_batch63.json"
+    },
+    {
+      "uid": "6a1c824b268a5dd2",
+      "expected_title": "Lagerhelfer Be- und Entladung (m/w/d) Vollzeit (Helfer/in - Lagerwirtschaft, Transport)",
+      "expected_source_id": "MTQzODUtNDAyLTI2NjYyOTAtMjYtUyAx",
+      "title_en": "Warehouse helper - loading and unloading (m/f/d) - full time",
+      "title_ar": "مساعد مستودع - تحميل وتفريغ - دوام كامل",
+      "translated": true,
+      "review": "data/title_review_batch63.json"
+    },
+    {
+      "uid": "6a9087614e4859b4",
+      "expected_title": "Montagemitarbeiter (m/w/d) (Montierer/in)",
+      "expected_source_id": "MTIxNjItODNGODNCOFQ5S1FaNTZSRy1TIDE",
+      "title_en": "Assembly worker (m/f/d)",
+      "title_ar": "عامل تجميع",
+      "translated": true,
+      "review": "data/title_review_batch63.json"
+    },
+    {
+      "uid": "6aa85015ccb15110",
+      "expected_title": "DEPENDIENTE/A DE CARNICERÍA-CHARCUTERIA",
+      "expected_source_id": "NzQ3NjIwMCAxMDI",
+      "title_en": "Deli and butcher counter assistant (m/f)",
+      "title_ar": "بائع في قسم اللحوم واللحوم الباردة (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch63.json"
+    },
+    {
+      "uid": "6aabd70e3182a30f",
+      "expected_title": "ŘIDIČ/KA-SKLADNÍK/CE, Řidiči osobních a malých dodávkových automobilů (kromě taxikářů a řidičů zdravotnické dopravní služby)",
+      "expected_source_id": "MzUyNjgyOTA3MjMgNg",
+      "title_en": "Driver / warehouse worker (m/f)",
+      "title_ar": "سائق / عامل مستودع (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch63.json"
+    },
+    {
+      "uid": "6ab72f6c8bee60f9",
+      "expected_title": "Skladník/Skladnice - jeřábník/jeřábnice, Obsluha jeřábů",
+      "expected_source_id": "MzUyNTMxNzA3NTEgNg",
+      "title_en": "Warehouse worker / crane operator (m/f)",
+      "title_ar": "عامل مستودع / مشغّل رافعة (ونش)",
+      "translated": true,
+      "review": "data/title_review_batch63.json"
+    },
+    {
+      "uid": "6add36146b1441ce",
+      "expected_title": "Laotöötaja",
+      "expected_source_id": "MTY3MTIyMSA4",
+      "title_en": "Warehouse worker",
+      "title_ar": "عامل مستودع",
+      "translated": true,
+      "review": "data/title_review_batch63.json"
+    },
+    {
+      "uid": "6b271275ead4c0c8",
+      "expected_title": "Skladník - přípravář/ zkrácený úvazek, Skladníci, obsluha manipulačních vozíků",
+      "expected_source_id": "MzUyNDk1NjA3MDIgNg",
+      "title_en": "Warehouse worker / order preparer - part time",
+      "title_ar": "عامل مستودع / مجهّز طلبات - دوام جزئي",
+      "translated": true,
+      "review": "data/title_review_batch63.json"
+    },
+    {
+      "uid": "6b37597e4a5fedc2",
+      "expected_title": "Produktionsmedarbejder til massivtræsafdeling søges.",
+      "expected_source_id": "ZTcxYTQwNjEtNGJkZC00MzY4LTgxYmItMWU1MTFmNTYyOWJiIDc",
+      "title_en": "Production worker - solid wood department",
+      "title_ar": "عامل إنتاج - قسم الخشب الصلب",
+      "translated": true,
+      "review": "data/title_review_batch63.json"
+    },
+    {
+      "uid": "6b7c2b629dcb5c01",
+      "expected_title": "Magazijnmedewerker Medtronic Diabetes afdeling Heerlen (227510)",
+      "expected_source_id": "NjE5ZmI0NzEtYzY1Mi1lZDIyLWUwNjMtNjg5M2IyMGE0ODY2IDQy",
+      "title_en": "Warehouse worker - Medtronic Diabetes department, Heerlen",
+      "title_ar": "عامل مستودع - قسم Medtronic للسكري، هيرلين",
+      "translated": true,
+      "review": "data/title_review_batch63.json"
+    },
+    {
+      "uid": "6b89a69448f15454",
+      "expected_title": "Helfer - Lagerwirtschaft und Transport (m/w/d) in Aschaffenburg (Helfer/in - Lagerwirtschaft, Transport)",
+      "expected_source_id": "MTQwNDAtWFQ0NTMxMUFDM1QwSEpVQi1TIDE",
+      "title_en": "Warehouse helper - warehousing and transport (m/f/d) in Aschaffenburg",
+      "title_ar": "مساعد مستودع - مستودعات ونقل في أشافنبورغ",
+      "translated": true,
+      "review": "data/title_review_batch63.json"
+    },
+    {
+      "uid": "6bf5cc5caef34ec5",
+      "expected_title": "Disponent / Lagerhelfer – Kunststofffertigung (m/w/d) (Disponent/in - Lager)",
+      "expected_source_id": "MTIwMTYtMTAwMDU5NjYyNzktUyAx",
+      "title_en": "Dispatcher / warehouse helper - plastics production (m/f/d)",
+      "title_ar": "منظّم شحنات / مساعد مستودع - إنتاج البلاستيك",
+      "translated": true,
+      "review": "data/title_review_batch63.json"
+    },
+    {
+      "uid": "6c17550ccb8343fd",
+      "expected_title": "Lagerhelfer (m/w/d)  (Helfer/in - Lagerwirtschaft, Transport)",
+      "expected_source_id": "MTYxODUtTzdJRUxJSThVQzFHRlJRMy1TIDE",
+      "title_en": "Warehouse helper (m/f/d) (warehousing and transport)",
+      "title_ar": "مساعد مستودع (مستودعات ونقل)",
+      "translated": true,
+      "review": "data/title_review_batch63.json"
+    },
+    {
+      "uid": "6c18b05fe6c6ef8e",
+      "expected_title": "Magasinier préparateur de commandes (H/F)",
+      "expected_source_id": "OTkwODgzNyA5",
+      "title_en": "Warehouse keeper / order picker (m/f)",
+      "title_ar": "أمين مستودع / مجهّز طلبات (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch63.json"
+    },
+    {
+      "uid": "6c1af64a98035e37",
+      "expected_title": "Lagermitarbeiter (m/w/d) (Helfer/in - Lagerwirtschaft, Transport)",
+      "expected_source_id": "MTIxNDctMjAyNjEyMTQyMjkyMzctUyAx",
+      "title_en": "Warehouse worker (m/f/d) (warehousing and transport)",
+      "title_ar": "عامل مستودع (مستودعات ونقل)",
+      "translated": true,
+      "review": "data/title_review_batch63.json"
+    },
+    {
+      "uid": "6c1c1425de9db231",
+      "expected_title": "Lagerhelfer (m/w/d) (Fachkraft - Lagerlogistik)",
+      "expected_source_id": "MTEwODEtMTJUOEdFSjhMSEVBWkhMOS1TIDE",
+      "title_en": "Warehouse helper (m/f/d) (warehouse logistics specialist)",
+      "title_ar": "مساعد مستودع (أخصائي لوجستيات مستودعات)",
+      "translated": true,
+      "review": "data/title_review_batch63.json"
+    },
+    {
+      "uid": "6c4259467cf81a7e",
+      "expected_title": "Magasinier Préparateur de commandes (H/F)",
+      "expected_source_id": "MjE3VE5aWiA5",
+      "title_en": "Warehouse keeper / order picker (m/f)",
+      "title_ar": "أمين مستودع / مجهّز طلبات (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch63.json"
     }
   ]
 }
