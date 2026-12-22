@@ -1,6 +1,6 @@
 {
-  "updated_on": "2026-12-21",
-  "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json. and data/title_review_batch48.json. and data/title_review_batch49.json. and data/title_review_batch50.json. and data/title_review_batch51.json. and data/title_review_batch52.json. and data/title_review_batch53.json. and data/title_review_batch54.json. and data/title_review_batch55.json. and data/title_review_batch56.json. and data/title_review_batch57.json. and data/title_review_batch58.json. and data/title_review_batch59.json. and data/title_review_batch60.json. and data/title_review_batch61.json. and data/title_review_batch62.json. and data/title_review_batch63.json.",
+  "updated_on": "2026-12-22",
+  "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json. and data/title_review_batch48.json. and data/title_review_batch49.json. and data/title_review_batch50.json. and data/title_review_batch51.json. and data/title_review_batch52.json. and data/title_review_batch53.json. and data/title_review_batch54.json. and data/title_review_batch55.json. and data/title_review_batch56.json. and data/title_review_batch57.json. and data/title_review_batch58.json. and data/title_review_batch59.json. and data/title_review_batch60.json. and data/title_review_batch61.json. and data/title_review_batch62.json. and data/title_review_batch63.json. and data/title_review_batch64.json.",
   "fills": [
     {
       "uid": "2765ea841f84dd71",
@@ -5751,6 +5751,159 @@
       "title_ar": "أمين مستودع / مجهّز طلبات (ذكر/أنثى)",
       "translated": true,
       "review": "data/title_review_batch63.json"
+    },
+    {
+      "uid": "6cc043998a09e3d4",
+      "expected_title": "Lagerhelfer (m/w/d) Tegel - Einzelhandel - 13,90EUR (Lager- und Transportarbeiter/in)",
+      "expected_source_id": "MTIwMTYtMTAwMDU5NDA4NjgtUyAx",
+      "title_en": "Warehouse helper (m/f/d) - Tegel, retail - EUR 13.90 (warehouse and transport worker)",
+      "title_ar": "مساعد مستودع - تيغل، قطاع التجزئة - 13.90 يورو (عامل مستودعات ونقل)",
+      "translated": true,
+      "review": "data/title_review_batch64.json"
+    },
+    {
+      "uid": "6cc1e272421538d9",
+      "expected_title": "Magazijnier",
+      "expected_source_id": "NjQwODRjYzEtMDM3YS00OTE0LWIyOTItZGRiMjM4NTMxNGEyIDM",
+      "title_en": "Warehouse worker",
+      "title_ar": "عامل مستودع",
+      "translated": true,
+      "review": "data/title_review_batch64.json"
+    },
+    {
+      "uid": "6d05e6345ddd4832",
+      "expected_title": "Helfer - Lager (m/w/d) (Helfer/in - Lagerwirtschaft, Transport)",
+      "expected_source_id": "MTk2MzItM09aN1ZERTFYVUJRVU83OC1TIDE",
+      "title_en": "Warehouse helper (m/f/d) (warehousing and transport)",
+      "title_ar": "مساعد مستودع (مستودعات ونقل)",
+      "translated": true,
+      "review": "data/title_review_batch64.json"
+    },
+    {
+      "uid": "6d090a9ad76a6a5f",
+      "expected_title": "Magasinier CACES 1B 2B (H/F)",
+      "expected_source_id": "OTkwODc0MyA5",
+      "title_en": "Warehouse keeper with CACES 1B/2B forklift licence (m/f)",
+      "title_ar": "أمين مستودع حاصل على رخصة رافعة CACES 1B/2B (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch64.json"
+    },
+    {
+      "uid": "6da00b1a25bb9b85",
+      "expected_title": "Sandėlininkas",
+      "expected_source_id": "N0QxMUJCQUUtM0E3RC00NkYyLTlCMUQtMDhDMDc4RkI2MEVEIDIyMQ",
+      "title_en": "Warehouse worker",
+      "title_ar": "عامل مستودع",
+      "translated": true,
+      "review": "data/title_review_batch64.json"
+    },
+    {
+      "uid": "6db5a6a16a7a837b",
+      "expected_title": "Lagermitarbeiter - Eberswalde (m/w/d) (Helfer/in - Lagerwirtschaft, Transport)",
+      "expected_source_id": "MTIwMTYtMTAwMDU5MzQ4MDctUyAx",
+      "title_en": "Warehouse worker - Eberswalde (m/f/d) (warehousing and transport)",
+      "title_ar": "عامل مستودع - إبرسفالده (مستودعات ونقل)",
+      "translated": true,
+      "review": "data/title_review_batch64.json"
+    },
+    {
+      "uid": "6dda2b573f93ab54",
+      "expected_title": "Préparateur de commandes - cariste (H/F)",
+      "expected_source_id": "OTkwOTE5MiA5",
+      "title_en": "Order picker / forklift operator (m/f)",
+      "title_ar": "مجهّز طلبات / سائق رافعة (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch64.json"
+    },
+    {
+      "uid": "6dfe1084e7c54490",
+      "expected_title": "Lagerhelfer 16 € / Std. in Bornheim (m/w/d) (Fachkraft - Lagerlogistik)",
+      "expected_source_id": "MTAwMDEtMTAwNDEyNDkzMC1TIDE",
+      "title_en": "Warehouse helper - EUR 16/h in Bornheim (m/f/d)",
+      "title_ar": "مساعد مستودع - 16 يورو/ساعة في بورنهايم",
+      "translated": true,
+      "review": "data/title_review_batch64.json"
+    },
+    {
+      "uid": "6e2a8eff0bfab3b3",
+      "expected_title": "Magazijnier goederenontvangst daguren",
+      "expected_source_id": "ZGM4Zjc3NjYtMTQ5My00YTU5LWIwMzYtYWE0ZTQ5YWY3OGUxIDM",
+      "title_en": "Goods-in warehouse worker - day hours",
+      "title_ar": "عامل مستودع - استلام بضائع، وردية نهارية",
+      "translated": true,
+      "review": "data/title_review_batch64.json"
+    },
+    {
+      "uid": "6e31b997d19513c6",
+      "expected_title": "Produktionshelfer (m/w/d) in Rodgau (Helfer/in - Maschinenbau, Betriebstechnik)",
+      "expected_source_id": "MTQwNDAtQ09CMDNWOE9WWE5TNDdHOC1TIDE",
+      "title_en": "Production helper (m/f/d) in Rodgau (mechanical engineering, plant operation)",
+      "title_ar": "مساعد إنتاج في رودغاو (هندسة ميكانيكية، تشغيل منشآت)",
+      "translated": true,
+      "review": "data/title_review_batch64.json"
+    },
+    {
+      "uid": "6e3fd8e063ffeaf7",
+      "expected_title": "Lagerhelfer (m/w/d) gesucht! (Helfer/in - Lagerwirtschaft, Transport)",
+      "expected_source_id": "MTQwNDAtREUwQk8ySjRFTkpGMlY2TS1TIDE",
+      "title_en": "Warehouse helper (m/f/d) wanted (warehousing and transport)",
+      "title_ar": "مطلوب مساعد مستودع (مستودعات ونقل)",
+      "translated": true,
+      "review": "data/title_review_batch64.json"
+    },
+    {
+      "uid": "6e4368d55224d319",
+      "expected_title": "Lagerhelfer (m/w/d) (Helfer/in - Lagerwirtschaft, Transport)",
+      "expected_source_id": "MjEwNDQtZjViZjRmMTg4ZGQ3NDAxM2MwZS1TIDE",
+      "title_en": "Warehouse helper (m/f/d) (warehousing and transport)",
+      "title_ar": "مساعد مستودع (مستودعات ونقل)",
+      "translated": true,
+      "review": "data/title_review_batch64.json"
+    },
+    {
+      "uid": "6e4911e114b07011",
+      "expected_title": "Chargé-e de ressources documentaires (H/F)",
+      "expected_source_id": "OTIzODA3MyA5",
+      "title_en": "Documentation resources officer (m/f) - university library",
+      "title_ar": "مسؤول موارد وثائقية (ذكر/أنثى) - مكتبة جامعية",
+      "translated": true,
+      "review": "data/title_review_batch64.json"
+    },
+    {
+      "uid": "6e5407d3ae1a5b96",
+      "expected_title": "Laotöötaja",
+      "expected_source_id": "MTY3MTg1MCA4",
+      "title_en": "Warehouse worker",
+      "title_ar": "عامل مستودع",
+      "translated": true,
+      "review": "data/title_review_batch64.json"
+    },
+    {
+      "uid": "6e60979ce635535c",
+      "expected_title": "MAGASINIER (H/F)",
+      "expected_source_id": "MjE3TlNEUSA5",
+      "title_en": "Warehouse keeper / order picker (m/f)",
+      "title_ar": "أمين مستودع / مجهّز طلبات (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch64.json"
+    },
+    {
+      "uid": "6e683763b0eda7eb",
+      "expected_title": "Lagerhelfer (m/w/d)  direkte Festanstellung (Lager- und Transportarbeiter/in)",
+      "expected_source_id": "MTIwMTYtMTAwMDU5Njg1NzMtUyAx",
+      "title_en": "Warehouse helper (m/f/d) - direct permanent contract (warehouse and transport worker)",
+      "title_ar": "مساعد مستودع - عقد دائم مباشر (عامل مستودعات ونقل)",
+      "translated": true,
+      "review": "data/title_review_batch64.json"
+    },
+    {
+      "uid": "6e896880d730399e",
+      "expected_title": "Kommissionierer mit Staplerschein (m/w/d)  (Kommissionierer/in)",
+      "expected_source_id": "MTI3MDQtQzcwT0MySzdBVkRTUlRUSS1TIDE",
+      "title_en": "Order picker with forklift licence (m/f/d)",
+      "title_ar": "عامل تجميع طلبات حاصل على رخصة رافعة شوكية",
+      "translated": true,
+      "review": "data/title_review_batch64.json"
     }
   ]
 }
