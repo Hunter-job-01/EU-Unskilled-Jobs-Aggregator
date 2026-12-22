@@ -55,7 +55,8 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "reused 0 sitemap urls fetched earlier this run"
+          "reused 17 sitemap urls fetched earlier this run",
+          "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
         ],
         "status": "ok"
       },
@@ -139,7 +140,8 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "reused 0 sitemap urls fetched earlier this run"
+          "reused 17 sitemap urls fetched earlier this run",
+          "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
         ],
         "status": "ok"
       },
@@ -223,7 +225,8 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "reused 0 sitemap urls fetched earlier this run"
+          "reused 17 sitemap urls fetched earlier this run",
+          "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
         ],
         "status": "ok"
       },
@@ -311,7 +314,8 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "reused 0 sitemap urls fetched earlier this run"
+          "reused 17 sitemap urls fetched earlier this run",
+          "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
         ],
         "status": "ok"
       },
@@ -348,12 +352,10 @@
         "status": "ok"
       },
       "covebo": {
-        "errors": [
-          "sitemap: GET https://www.covebo.nl/job-sitemap.xml failed after 3 attempts: HTTPSConnectionPool(host='www.covebo.nl', port=443): Max retries exceeded with url: /job-sitemap.xml (Caused by NewConnectionError(\"HTTPSConnection(host='www.covebo.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-        ],
-        "fetched": 0,
+        "errors": [],
+        "fetched": 10,
         "notes": [],
-        "status": "failed"
+        "status": "ok"
       },
       "czech_mpsv": {
         "errors": [],
@@ -389,9 +391,10 @@
       },
       "nl_jobs": {
         "errors": [],
-        "fetched": 0,
+        "fetched": 2,
         "notes": [
-          "reused 0 sitemap urls fetched earlier this run"
+          "reused 17 sitemap urls fetched earlier this run",
+          "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
         ],
         "status": "ok"
       },
@@ -468,12 +471,12 @@
         "status": "ok"
       },
       "nl_jobs": {
-        "errors": [
-          "sitemap: GET https://www.nl-jobs.com/sitemap.xml failed after 3 attempts: HTTPSConnectionPool(host='www.nl-jobs.com', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nl-jobs.com', port=443) at 0x7f94f0f67dd0>, 'Connection to www.nl-jobs.com timed out. (connect timeout=30.0)'))"
-        ],
+        "errors": [],
         "fetched": 0,
-        "notes": [],
-        "status": "failed"
+        "notes": [
+          "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+        ],
+        "status": "ok"
       },
       "ottoworkforce": {
         "errors": [],
@@ -491,10 +494,8 @@
       },
       "telegram_channels": {
         "errors": [],
-        "fetched": 22,
-        "notes": [
-          "teealpl: backlog gap of ~6 messages older than the preview window (cursor 50131, oldest visible 50138) - missed, not caught up"
-        ],
+        "fetched": 13,
+        "notes": [],
         "status": "ok"
       }
     },
@@ -555,7 +556,8 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "reused 0 sitemap urls fetched earlier this run"
+          "reused 17 sitemap urls fetched earlier this run",
+          "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
         ],
         "status": "ok"
       },
@@ -643,7 +645,8 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "reused 0 sitemap urls fetched earlier this run"
+          "reused 17 sitemap urls fetched earlier this run",
+          "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
         ],
         "status": "ok"
       },
@@ -671,8 +674,8 @@
       }
     }
   },
-  "duration_sec": 817.3,
-  "last_run_utc": "2026-12-22T13:02:06+00:00",
+  "duration_sec": 660.6,
+  "last_run_utc": "2026-12-22T22:18:08+00:00",
   "latest_by_country": {
     "AT": {
       "checked_at_utc": "2026-12-21T09:54:10+00:00",
@@ -1047,7 +1050,7 @@
       }
     },
     "CZ": {
-      "checked_at_utc": "2026-12-22T13:02:06+00:00",
+      "checked_at_utc": "2026-12-22T22:18:08+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1103,7 +1106,8 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 0 sitemap urls fetched earlier this run"
+            "reused 17 sitemap urls fetched earlier this run",
+            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
           ],
           "status": "ok"
         },
@@ -1132,7 +1136,7 @@
       }
     },
     "DE": {
-      "checked_at_utc": "2026-12-22T13:02:06+00:00",
+      "checked_at_utc": "2026-12-22T22:18:08+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1190,7 +1194,8 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 0 sitemap urls fetched earlier this run"
+            "reused 17 sitemap urls fetched earlier this run",
+            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
           ],
           "status": "ok"
         },
@@ -1893,7 +1898,7 @@
       }
     },
     "HU": {
-      "checked_at_utc": "2026-12-22T13:02:06+00:00",
+      "checked_at_utc": "2026-12-22T22:18:08+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1951,7 +1956,8 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 0 sitemap urls fetched earlier this run"
+            "reused 17 sitemap urls fetched earlier this run",
+            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
           ],
           "status": "ok"
         },
@@ -2156,7 +2162,7 @@
       }
     },
     "LT": {
-      "checked_at_utc": "2026-12-22T13:02:06+00:00",
+      "checked_at_utc": "2026-12-22T22:18:08+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2218,7 +2224,8 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 0 sitemap urls fetched earlier this run"
+            "reused 17 sitemap urls fetched earlier this run",
+            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
           ],
           "status": "ok"
         },
@@ -2534,7 +2541,7 @@
       }
     },
     "NL": {
-      "checked_at_utc": "2026-12-22T13:02:06+00:00",
+      "checked_at_utc": "2026-12-22T22:18:08+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2545,12 +2552,10 @@
           "status": "ok"
         },
         "covebo": {
-          "errors": [
-            "sitemap: GET https://www.covebo.nl/job-sitemap.xml failed after 3 attempts: HTTPSConnectionPool(host='www.covebo.nl', port=443): Max retries exceeded with url: /job-sitemap.xml (Caused by NewConnectionError(\"HTTPSConnection(host='www.covebo.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-          ],
-          "fetched": 0,
+          "errors": [],
+          "fetched": 10,
           "notes": [],
-          "status": "failed"
+          "status": "ok"
         },
         "czech_mpsv": {
           "errors": [],
@@ -2586,9 +2591,10 @@
         },
         "nl_jobs": {
           "errors": [],
-          "fetched": 0,
+          "fetched": 2,
           "notes": [
-            "reused 0 sitemap urls fetched earlier this run"
+            "reused 17 sitemap urls fetched earlier this run",
+            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
           ],
           "status": "ok"
         },
@@ -2615,7 +2621,7 @@
       }
     },
     "PL": {
-      "checked_at_utc": "2026-12-22T13:02:06+00:00",
+      "checked_at_utc": "2026-12-22T22:18:08+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2668,12 +2674,12 @@
           "status": "ok"
         },
         "nl_jobs": {
-          "errors": [
-            "sitemap: GET https://www.nl-jobs.com/sitemap.xml failed after 3 attempts: HTTPSConnectionPool(host='www.nl-jobs.com', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nl-jobs.com', port=443) at 0x7f94f0f67dd0>, 'Connection to www.nl-jobs.com timed out. (connect timeout=30.0)'))"
-          ],
+          "errors": [],
           "fetched": 0,
-          "notes": [],
-          "status": "failed"
+          "notes": [
+            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+          ],
+          "status": "ok"
         },
         "ottoworkforce": {
           "errors": [],
@@ -2691,10 +2697,8 @@
         },
         "telegram_channels": {
           "errors": [],
-          "fetched": 22,
-          "notes": [
-            "teealpl: backlog gap of ~6 messages older than the preview window (cursor 50131, oldest visible 50138) - missed, not caught up"
-          ],
+          "fetched": 13,
+          "notes": [],
           "status": "ok"
         }
       }
@@ -2788,7 +2792,7 @@
       }
     },
     "RO": {
-      "checked_at_utc": "2026-12-22T13:02:06+00:00",
+      "checked_at_utc": "2026-12-22T22:18:08+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2846,7 +2850,8 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 0 sitemap urls fetched earlier this run"
+            "reused 17 sitemap urls fetched earlier this run",
+            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
           ],
           "status": "ok"
         },
@@ -3071,7 +3076,7 @@
       }
     },
     "SK": {
-      "checked_at_utc": "2026-12-22T13:02:06+00:00",
+      "checked_at_utc": "2026-12-22T22:18:08+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -3133,7 +3138,8 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 0 sitemap urls fetched earlier this run"
+            "reused 17 sitemap urls fetched earlier this run",
+            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
           ],
           "status": "ok"
         },
@@ -3193,45 +3199,49 @@
   "review_queue": null,
   "source_retention": {
     "kept_pre_prune": {
+      "covebo": 2,
       "czech_mpsv": 1,
-      "eures": 193,
+      "eures": 197,
       "goodmorning": 4,
-      "hobij": 5,
-      "jobspy_indeed": 208,
+      "hobij": 3,
+      "jobspy_indeed": 221,
+      "nl_jobs": 1,
       "ottoworkforce": 1,
       "pl_cbop": 49,
-      "telegram_polandworkportal": 2,
-      "telegram_teealpl": 4
+      "telegram_polandworkportal": 1,
+      "telegram_teealpl": 3,
+      "telegram_ukraincydopracy": 2
     },
     "retained_post_prune": {
       "czech_mpsv": 1,
-      "eures": 139,
-      "jobspy_indeed": 203,
+      "eures": 136,
+      "jobspy_indeed": 214,
       "pl_cbop": 24,
-      "telegram_polandworkportal": 2,
-      "telegram_teealpl": 3
+      "telegram_polandworkportal": 1,
+      "telegram_teealpl": 3,
+      "telegram_ukraincydopracy": 2
     }
   },
   "totals": {
-    "active": 4165,
-    "below_min_score": 30,
-    "contacts_extracted": 124,
-    "excluded": 295,
-    "fetched": 811,
+    "active": 4193,
+    "below_min_score": 26,
+    "contacts_extracted": 125,
+    "excluded": 283,
+    "fetched": 814,
     "l1_dropped": 2,
     "l2_language_excluded": 3,
-    "lifecycle_deactivated": 2,
-    "lifecycle_deactivated_total": 121,
+    "lifecycle_deactivated": 4,
+    "lifecycle_deactivated_total": 125,
     "lifecycle_dead_confirmed": 1,
-    "lifecycle_live_confirmed": 38,
-    "lifecycle_reactivated": 2,
-    "new": 56,
+    "lifecycle_live_confirmed": 31,
+    "lifecycle_reactivated": 0,
+    "new": 31,
     "notified_telegram": 0,
-    "pruned": 1,
-    "reviewed_fills": 4,
+    "pruned": 3,
+    "reviewed_fills": 24,
     "translated_ar": 0,
     "translated_titles": 0,
     "uid_migration": 0,
-    "updated": 323
+    "updated": 357
   }
 }
