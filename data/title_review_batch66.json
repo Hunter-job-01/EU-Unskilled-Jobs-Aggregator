@@ -1,0 +1,126 @@
+{
+  "checked_on": "2026-12-24",
+  "method": "manual source review via the live EURES public JSON API (https://europa.eu/eures/api/jv-searchengine/public/jv/id/{source_id}): each posting fetched live from a europa.eu origin page, stored title compared against the live title, and the live body read for role confirmation before translation. Not model output. 20 of 24 candidates returned HTTP 200 with exact title matches and were filled; 4 postings returned HTTP 404 (dead) on four attempts each (two in lang=en and two in lang=de) and were skipped without a fill: 721faecd1f99071b (FR), 72526c7184684166 (HR), 73012d9bf5b16ed5 (FR), 742184e509bd10c4 (PT). No transient errors or rate limiting occurred in this batch.",
+  "reviews": [
+    {
+      "uid": "71cfaa647f7acbc1",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTAwMDEtMTAwNDA2NTk0OC1TIDE?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (picking, packing and storing health products in a fully automated warehouse in Sevenum near Venlo at EUR 2,108 net per month). Translated: EN \"Warehouse worker (m/f/d), full time in Venlo at ShopApotheke (helper in warehousing and transport)\" / AR \"عامل مستودع (ذكر/أنثى)، دوام كامل في فينلو لدى شوب أبوتيكه (مساعد في المستودعات والنقل)\""
+    },
+    {
+      "uid": "7203d46509e15f86",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/SlY6ZGUyYWZlYTdjNmI5NDNkYTk5ZDk1ZWMwYjY3NjQ2ZDQgMTg?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (supporting people in their own homes as a carer for Comfort Keepers in Dublin, with free QQI care qualifications and paid shadowing visits). Translated: EN \"Home support worker - Dublin\" / AR \"عامل دعم منزلي - دبلن\""
+    },
+    {
+      "uid": "721faecd1f99071b",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/OTM5Njk3MyA5?lang=en",
+      "note": "Live EURES detail API returned HTTP 404 on four attempts each (two in lang=en, two in lang=de) - posting is no longer live. Skipped, no fill."
+    },
+    {
+      "uid": "72487e2e45ca8f14",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/NjFjN2YwMjAtMDJkYi1kNTk4LWUwNjMtNjg5M2IyMGE5NjJhIDQy?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (warehouse work driving a reach truck and keeping the logistics process running, with weekly pay and 25 holidays on a full-time basis). Translated: EN \"Warehouse worker (reach truck driver)\" / AR \"عامل مستودع (سائق رافعة ريتش تراك)\""
+    },
+    {
+      "uid": "72526c7184684166",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MjkzOTgzOCAxOQ?lang=en",
+      "note": "Live EURES detail API returned HTTP 404 on four attempts each (two in lang=en, two in lang=de) - posting is no longer live. Skipped, no fill."
+    },
+    {
+      "uid": "725b724ff267c702",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/OTU0NzYzNiA5?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (preparing customer orders and loading, unloading and moving building materials with a category 3 forklift in a depot team of about eight). Translated: EN \"Storekeeper / forklift operator, CACES 3 (m/f)\" / AR \"أمين مستودع / سائق رافعة شوكية CACES 3 (ذكر/أنثى)\""
+    },
+    {
+      "uid": "726becfcd07fb7f6",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/YTRiZmY0ZjUtYjMyMC00ZmNkLWFmOGMtNmI2YWZhODc2OTFjIDgx?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (warehouse and furniture logistics work including unpacking and assembling office furniture for Suomen Kalustekeskus in Herttoniemi, Helsinki). Translated: EN \"Furniture fitter / warehouse worker\" / AR \"فني تركيب أثاث / عامل مستودع\""
+    },
+    {
+      "uid": "726e9570f50dee10",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTQwNDAtMjdSNUpSUUVIWkpRSDhSMC1TIDE?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (warehouse helper, scanner and order picker work for a client in Gernsheim, Biebesheim am Rhein and Stockstadt am Rhein, explicitly open to career changers). Translated: EN \"Warehouse helper (m/f/d), career changer (helper in warehousing and transport)\" / AR \"مساعد مستودع (ذكر/أنثى)، للقادمين من مهن أخرى (مساعد في المستودعات والنقل)\""
+    },
+    {
+      "uid": "727efcab0cee9ce3",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTU1MTgtMEdYWk5BVzZNQ1ZaWEVGQS1TIDE?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (warehouse and dispatch work including forklift driving in Arnstadt near Erfurt, permanent contract with up to 30 days holiday and a free Deutschlandticket). Translated: EN \"Warehouse and dispatch worker (m/f/d/x) (forklift driver)\" / AR \"عامل مستودع وشحن (ذكر/أنثى) (سائق رافعة شوكية)\""
+    },
+    {
+      "uid": "72cc14677c12cbba",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/SlY6NGY1YzQ3OGE5YjVmNDhmOGI3ODg5ZWE1YjdiMTYwMmMgMTg?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (personal, non-medical home care for clients in Kerry according to their care plan, including washing, dressing and nutritional support). Translated: EN \"Healthcare assistant - Kerry\" / AR \"مساعد رعاية صحية - كيري\""
+    },
+    {
+      "uid": "72d8df693afc9070",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIwMTYtMTAwMDU5NDM2MzAtUyAx?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (order picking and packing in a Berlin toy retailer's warehouse: goods-in, sorting, scanning goods in and out, at EUR 17.12 per hour full time). Translated: EN \"Packer (m/f/d) toy shop, EUR 17.12, full time (order picker)\" / AR \"عامل تغليف (ذكر/أنثى) في متجر ألعاب - 17.12 يورو - دوام كامل (مجهّز طلبات)\""
+    },
+    {
+      "uid": "73012d9bf5b16ed5",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/OTc2NzIxMCA5?lang=en",
+      "note": "Live EURES detail API returned HTTP 404 on four attempts each (two in lang=en, two in lang=de) - posting is no longer live. Skipped, no fill."
+    },
+    {
+      "uid": "7311f1f3e42359bf",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTQ5NDk3MzAgMTI?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (forklift operation, stocking shelves, receiving deliveries, picking products and packing pallets, with a UDT forklift licence required). Translated: EN \"Warehouse worker (m/f)\" / AR \"عامل مستودع (ذكر/أنثى)\""
+    },
+    {
+      "uid": "732920368855bb3e",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTQwNDAtQ0FEU0Q0VVRNR1ZKTlFWMy1TIDE?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (warehouse helper, forklift or order picking work for a client in Grundau at EUR 15.69 per hour and up, with industry supplements and holiday pay). Translated: EN \"Warehouse worker (m/f/d) from EUR 15.69/hour (helper in warehousing and transport)\" / AR \"عامل مستودع (ذكر/أنثى) من 15.69 يورو/ساعة (مساعد في المستودعات والنقل)\""
+    },
+    {
+      "uid": "733273b62a5e79cd",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTAxMDYzNiAxNw?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (mechanical assembly and junior warehouse work on a traineeship at Pesaro, full time Monday to Friday at EUR 600 per month). Translated: EN \"Automated assembly line operator (m/f)\" / AR \"مشغّل خطوط تجميع آلية (ذكر/أنثى)\""
+    },
+    {
+      "uid": "734c1143e2f27295",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/NjQxNDY3OSAxMjE?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (warehouse and forklift work for a client in Helsingborg, offered as extra work alongside study or another main occupation). Translated: EN \"We are looking for committed warehouse workers and forklift drivers for a growing business\" / AR \"نبحث عن عمال مستودع وسائقي رافعات شوكية متحمسين لشركة نامية\""
+    },
+    {
+      "uid": "7363b1a61d3a3d0f",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTY3MTgyNCA4?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (packing and assembling dairy products from a production line, folding boxes and following hygiene rules, with transport to and from work provided). Translated: EN \"Packer / order assembler\" / AR \"عامل تغليف / مجهّز طلبات\""
+    },
+    {
+      "uid": "73815e5e127b5578",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIwMTYtMTAwMDU5NDA4NjktUyAx?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (drinks warehouse work in Berlin on a three-shift system: packing drinks, refilling shelves, loading and unloading, at EUR 19.55 per hour). Translated: EN \"Warehouse helper (m/f/d), drinks, wanted immediately (helper in warehousing and transport)\" / AR \"مطلوب فوراً مساعد مستودع (ذكر/أنثى) للمشروبات (مساعد في المستودعات والنقل)\""
+    },
+    {
+      "uid": "7388e604287b9904",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/Mjk0MTk1OCAxOQ?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (storing and receiving goods, delivering goods to addresses and displaying stock, with every other Saturday off and no Sunday or holiday work). Translated: EN \"Warehouse worker / delivery driver (m/f)\" / AR \"عامل مستودع / سائق توصيل (ذكر/أنثى)\""
+    },
+    {
+      "uid": "73b1b7ccbabcba7a",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTAwMDEtMTAwNDEzNDAxNC1TIDE?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (helper work in the electrical installation department of a fourth-generation family firm in Nienburg that plans and installs electrical systems). Translated: EN \"Electrical department worker (m/f/d) (helper in electrical work)\" / AR \"عامل في قسم الكهرباء (ذكر/أنثى) (مساعد في الأعمال الكهربائية)\""
+    },
+    {
+      "uid": "73bf632c701e642e",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/OTM5ODg4MyA5?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (warehouse and sales work through Start People, with a referral bonus, access to training and social committee benefits). Translated: EN \"Storekeeper / sales assistant (m/f)\" / AR \"أمين مستودع / بائع (ذكر/أنثى)\""
+    },
+    {
+      "uid": "73ef20f140598019",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MjE3R1dSSCA5?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (advising customers on car parts and accessories, referencing parts, taking orders and helping with stock, shelving and order preparation at a Draguignan dealership). Translated: EN \"Storekeeper / parts documentalist (m/f)\" / AR \"أمين مستودع / موثّق قطع غيار (ذكر/أنثى)\""
+    },
+    {
+      "uid": "742184e509bd10c4",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/NTg5NDYzODQ4IDE0MQ?lang=en",
+      "note": "Live EURES detail API returned HTTP 404 on four attempts each (two in lang=en, two in lang=de) - posting is no longer live. Skipped, no fill."
+    },
+    {
+      "uid": "743be6ba8c26a104",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTQwNDAtRVdUQzBYUkUwUkwyUUlVUS1TIDE?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (forklift driving, warehouse helper or order picking work for a client in Weilbach, Elsenfeld and Amorbach, with industry supplements and holiday pay). Translated: EN \"Forklift driver (m/f/d) in Weilbach\" / AR \"سائق رافعة شوكية (ذكر/أنثى) في فايلباخ\""
+    }
+  ]
+}
