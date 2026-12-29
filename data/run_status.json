@@ -494,10 +494,8 @@
       },
       "telegram_channels": {
         "errors": [],
-        "fetched": 38,
-        "notes": [
-          "teealpl: backlog gap of ~4 messages older than the preview window (cursor 50221, oldest visible 50226) - missed, not caught up"
-        ],
+        "fetched": 13,
+        "notes": [],
         "status": "ok"
       }
     },
@@ -676,8 +674,8 @@
       }
     }
   },
-  "duration_sec": 614.1,
-  "last_run_utc": "2026-12-29T13:50:02+00:00",
+  "duration_sec": 600.4,
+  "last_run_utc": "2026-12-29T22:55:34+00:00",
   "latest_by_country": {
     "AT": {
       "checked_at_utc": "2026-12-29T10:14:00+00:00",
@@ -1051,7 +1049,7 @@
       }
     },
     "CZ": {
-      "checked_at_utc": "2026-12-29T13:50:02+00:00",
+      "checked_at_utc": "2026-12-29T22:55:34+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1137,7 +1135,7 @@
       }
     },
     "DE": {
-      "checked_at_utc": "2026-12-29T13:50:02+00:00",
+      "checked_at_utc": "2026-12-29T22:55:34+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1899,7 +1897,7 @@
       }
     },
     "HU": {
-      "checked_at_utc": "2026-12-29T13:50:02+00:00",
+      "checked_at_utc": "2026-12-29T22:55:34+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2161,7 +2159,7 @@
       }
     },
     "LT": {
-      "checked_at_utc": "2026-12-29T13:50:02+00:00",
+      "checked_at_utc": "2026-12-29T22:55:34+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2557,7 +2555,7 @@
       }
     },
     "NL": {
-      "checked_at_utc": "2026-12-29T13:50:02+00:00",
+      "checked_at_utc": "2026-12-29T22:55:34+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2637,7 +2635,7 @@
       }
     },
     "PL": {
-      "checked_at_utc": "2026-12-29T13:50:02+00:00",
+      "checked_at_utc": "2026-12-29T22:55:34+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2713,10 +2711,8 @@
         },
         "telegram_channels": {
           "errors": [],
-          "fetched": 38,
-          "notes": [
-            "teealpl: backlog gap of ~4 messages older than the preview window (cursor 50221, oldest visible 50226) - missed, not caught up"
-          ],
+          "fetched": 13,
+          "notes": [],
           "status": "ok"
         }
       }
@@ -2809,7 +2805,7 @@
       }
     },
     "RO": {
-      "checked_at_utc": "2026-12-29T13:50:02+00:00",
+      "checked_at_utc": "2026-12-29T22:55:34+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -3077,7 +3073,7 @@
       }
     },
     "SK": {
-      "checked_at_utc": "2026-12-29T13:50:02+00:00",
+      "checked_at_utc": "2026-12-29T22:55:34+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -3202,44 +3198,44 @@
     "kept_pre_prune": {
       "covebo": 2,
       "czech_mpsv": 3,
-      "eures": 197,
+      "eures": 200,
       "goodmorning": 3,
       "hobij": 5,
-      "jobspy_indeed": 206,
+      "jobspy_indeed": 197,
       "nl_jobs": 1,
       "ottoworkforce": 2,
       "pl_cbop": 49,
-      "telegram_polandworkportal": 11,
-      "telegram_teealpl": 4
+      "telegram_polandworkportal": 3,
+      "telegram_teealpl": 5
     },
     "retained_post_prune": {
-      "eures": 125,
-      "jobspy_indeed": 201,
+      "eures": 123,
+      "jobspy_indeed": 192,
       "pl_cbop": 21,
-      "telegram_polandworkportal": 11,
-      "telegram_teealpl": 3
+      "telegram_polandworkportal": 2,
+      "telegram_teealpl": 5
     }
   },
   "totals": {
-    "active": 3904,
-    "below_min_score": 22,
-    "contacts_extracted": 148,
-    "excluded": 314,
-    "fetched": 838,
+    "active": 3915,
+    "below_min_score": 27,
+    "contacts_extracted": 145,
+    "excluded": 295,
+    "fetched": 813,
     "l1_dropped": 4,
-    "l2_language_excluded": 4,
-    "lifecycle_deactivated": 1,
-    "lifecycle_deactivated_total": 114,
+    "l2_language_excluded": 2,
+    "lifecycle_deactivated": 2,
+    "lifecycle_deactivated_total": 116,
     "lifecycle_dead_confirmed": 0,
-    "lifecycle_live_confirmed": 40,
-    "lifecycle_reactivated": 2,
-    "new": 55,
+    "lifecycle_live_confirmed": 32,
+    "lifecycle_reactivated": 0,
+    "new": 14,
     "notified_telegram": 0,
-    "pruned": 6,
-    "reviewed_fills": 25,
+    "pruned": 3,
+    "reviewed_fills": 5,
     "translated_ar": 0,
     "translated_titles": 0,
     "uid_migration": 0,
-    "updated": 318
+    "updated": 339
   }
 }
