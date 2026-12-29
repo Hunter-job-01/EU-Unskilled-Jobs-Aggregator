@@ -1,6 +1,6 @@
 {
-  "updated_on": "2026-12-28",
-  "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json. and data/title_review_batch48.json. and data/title_review_batch49.json. and data/title_review_batch50.json. and data/title_review_batch51.json. and data/title_review_batch52.json. and data/title_review_batch53.json. and data/title_review_batch54.json. and data/title_review_batch55.json. and data/title_review_batch56.json. and data/title_review_batch57.json. and data/title_review_batch58.json. and data/title_review_batch59.json. and data/title_review_batch60.json. and data/title_review_batch61.json. and data/title_review_batch62.json. and data/title_review_batch63.json. and data/title_review_batch64.json. and data/title_review_batch65.json. and data/title_review_batch66.json. and data/title_review_batch67.json. and data/title_review_batch68.json. and data/title_review_batch69.json. and data/title_review_batch70.json.",
+  "updated_on": "2026-12-29",
+  "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json. and data/title_review_batch48.json. and data/title_review_batch49.json. and data/title_review_batch50.json. and data/title_review_batch51.json. and data/title_review_batch52.json. and data/title_review_batch53.json. and data/title_review_batch54.json. and data/title_review_batch55.json. and data/title_review_batch56.json. and data/title_review_batch57.json. and data/title_review_batch58.json. and data/title_review_batch59.json. and data/title_review_batch60.json. and data/title_review_batch61.json. and data/title_review_batch62.json. and data/title_review_batch63.json. and data/title_review_batch64.json. and data/title_review_batch65.json. and data/title_review_batch66.json. and data/title_review_batch67.json. and data/title_review_batch68.json. and data/title_review_batch69.json. and data/title_review_batch70.json. and data/title_review_batch71.json.",
   "fills": [
     {
       "uid": "2765ea841f84dd71",
@@ -6993,6 +6993,186 @@
       "title_ar": "شخص مسؤول عن تشغيل الآلات والرافعة الشوكية",
       "translated": true,
       "review": "data/title_review_batch70.json"
+    },
+    {
+      "uid": "7ec8d5a7bd2ca04b",
+      "expected_title": "Lagermitarbeiter - Lagerhelfer (m/w/d) sofort (Helfer/in - Lagerwirtschaft, Transport)",
+      "expected_source_id": "MTQzODUtNDM4LTI2NzI3MTYtMjYtUyAx",
+      "title_en": "Warehouse worker / warehouse helper (m/f/d), immediate start (helper in warehousing and transport)",
+      "title_ar": "عامل مستودع / مساعد مستودع (ذكر/أنثى) - بدء فوري (مساعد في المستودعات والنقل)",
+      "translated": true,
+      "review": "data/title_review_batch71.json"
+    },
+    {
+      "uid": "7ee7bb3e5529871f",
+      "expected_title": "Magasinier pièces de rechange et accessoires (H/F)",
+      "expected_source_id": "MjE3TFZCTSA5",
+      "title_en": "Spare parts and accessories storekeeper (m/f)",
+      "title_ar": "أمين مستودع قطع غيار وملحقات (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch71.json"
+    },
+    {
+      "uid": "7efcd3513ea29031",
+      "expected_title": "Magazijnier / Heftruck - 2 ploegen",
+      "expected_source_id": "MzVjY2NlMTUtZTk4Zi00MmI0LTgyODMtNjY3OTI1MmQ1YTY5IDM",
+      "title_en": "Warehouse worker / forklift, two shifts",
+      "title_ar": "عامل مستودع / رافعة شوكية - ورديتان",
+      "translated": true,
+      "review": "data/title_review_batch71.json"
+    },
+    {
+      "uid": "7f4be656a015fde5",
+      "expected_title": "Pracownik magazynowy - pakowanie przesyłek w sklepie internetowym (K/M)",
+      "expected_source_id": "MTQ5NTg3OTQgMTI",
+      "title_en": "Warehouse worker, packing parcels for an online shop (m/f)",
+      "title_ar": "عامل مستودع - تغليف الطرود لمتجر إلكتروني (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch71.json"
+    },
+    {
+      "uid": "7fc908abab5ffadf",
+      "expected_title": "Technieker Personenwagens - XPENG - NIO - FireFly",
+      "expected_source_id": "MTYzMmVhYTUtOWYyYS00MjgyLWJkMDMtYzdlNWQ4ZWRiZmI3IDM",
+      "title_en": "Passenger car technician, XPENG, NIO, FireFly",
+      "title_ar": "فني سيارات ركاب - XPENG وNIO وFireFly",
+      "translated": true,
+      "review": "data/title_review_batch71.json"
+    },
+    {
+      "uid": "7ffb42fc8577e2d7",
+      "expected_title": "Chauffeur livreur (H/F)",
+      "expected_source_id": "MjE3SlhGRCA5",
+      "title_en": "Delivery driver (m/f)",
+      "title_ar": "سائق توصيل (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch71.json"
+    },
+    {
+      "uid": "80057e9478ec0485",
+      "expected_title": "MAGASINIER (H/F)",
+      "expected_source_id": "OTkwNzM4MyA5",
+      "title_en": "Storekeeper (m/f)",
+      "title_ar": "أمين مستودع (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch71.json"
+    },
+    {
+      "uid": "8009f7a992f4ac05",
+      "expected_title": "Lagermitarbeiter (m/w/d)  (Helfer/in - Lagerwirtschaft, Transport)",
+      "expected_source_id": "MTI3MDQtMzEwSTlUQzNKODJLV1paNC1TIDE",
+      "title_en": "Warehouse worker (m/f/d) (helper in warehousing and transport)",
+      "title_ar": "عامل مستودع (ذكر/أنثى) (مساعد في المستودعات والنقل)",
+      "translated": true,
+      "review": "data/title_review_batch71.json"
+    },
+    {
+      "uid": "80381e73ee03cdcd",
+      "expected_title": "Magasinier / Magasinière cariste (H/F)",
+      "expected_source_id": "MDA5MDY5MCA5",
+      "title_en": "Storekeeper / forklift operator (m/f)",
+      "title_ar": "أمين مستودع / سائق رافعة شوكية (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch71.json"
+    },
+    {
+      "uid": "803f9a314fb799f2",
+      "expected_title": "Healthcare Assistant - Longford",
+      "expected_source_id": "SlY6OTIzZjFhMTc2NTI3NGQ4MGJkYzc4NzdkMDE4NThlNTIgMTg",
+      "title_en": "Healthcare assistant - Longford",
+      "title_ar": "مساعد رعاية صحية - لونغفورد",
+      "translated": true,
+      "review": "data/title_review_batch71.json"
+    },
+    {
+      "uid": "8068718603c25c45",
+      "expected_title": "Healthcare Assistant - Westmeath",
+      "expected_source_id": "SlY6OTExZGU0YjMzYTk2NDE3NTk5OTcyYmI0NTc3NjZkOTggMTg",
+      "title_en": "Healthcare assistant - Westmeath",
+      "title_ar": "مساعد رعاية صحية - ويستميث",
+      "translated": true,
+      "review": "data/title_review_batch71.json"
+    },
+    {
+      "uid": "8077cffc081b781f",
+      "expected_title": "Logistiek Medewerker Nacht – Pakketverwerking | Lummen",
+      "expected_source_id": "ZWVjYTQ1ZGItYTk0Zi00Mzc0LTk3MzMtZTVjNmNjYTkzNjYwIDM",
+      "title_en": "Logistics worker, night shift, parcel processing, Lummen",
+      "title_ar": "عامل لوجستي - وردية ليلية - معالجة الطرود - لومن",
+      "translated": true,
+      "review": "data/title_review_batch71.json"
+    },
+    {
+      "uid": "8078519adef43133",
+      "expected_title": "KIEROWCA-MAGAZYNIER (K/M)",
+      "expected_source_id": "MTQ5NTM5MDMgMTI",
+      "title_en": "Driver / warehouse worker (m/f)",
+      "title_ar": "سائق / عامل مستودع (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch71.json"
+    },
+    {
+      "uid": "80801d3825b24e59",
+      "expected_title": "Opérateur Cariste CACES 3 H/F",
+      "expected_source_id": "MjE3Q01OTCA5",
+      "title_en": "Forklift operator, CACES 3 (m/f)",
+      "title_ar": "مشغّل رافعة شوكية CACES 3 (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch71.json"
+    },
+    {
+      "uid": "808feee9e08a98a3",
+      "expected_title": "Mobili (-us) valytoja (-as)",
+      "expected_source_id": "QzdGOTgwMzYtNUFCMC00MjBGLUJEQTAtRDE4RDcyMkE4MTVFIDIyMQ",
+      "title_en": "Mobile cleaner (m/f)",
+      "title_ar": "عامل نظافة متنقل (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch71.json"
+    },
+    {
+      "uid": "80bc5734384373bf",
+      "expected_title": "Magazijnier met hef- en reachtruckattest",
+      "expected_source_id": "ZDc5MmIyOTYtNzk4OS00MmM1LTlkNmItMmFkMDlmNjc5ZTljIDM",
+      "title_en": "Warehouse worker with forklift and reach truck certificates",
+      "title_ar": "عامل مستودع يحمل شهادتي رافعة شوكية وريتش تراك",
+      "translated": true,
+      "review": "data/title_review_batch71.json"
+    },
+    {
+      "uid": "80d19269a5682aff",
+      "expected_title": "Versandmitarbeiter (M/W/D) (Lager- und Transportarbeiter/in)",
+      "expected_source_id": "MTIxNDctMjAyNjEyMTEyMjkxOTMtUyAx",
+      "title_en": "Dispatch worker (m/f/d) (warehouse and transport worker)",
+      "title_ar": "عامل شحن (ذكر/أنثى) (عامل مستودع ونقل)",
+      "translated": true,
+      "review": "data/title_review_batch71.json"
+    },
+    {
+      "uid": "80d7bf757a719bda",
+      "expected_title": "Lagerhelfer m/w/d 16,08 EUR/Std. mit Führerschein (Lager- und Transportarbeiter/in)",
+      "expected_source_id": "MjAzOTctNTAxNjgzNzgwMC1TIDE",
+      "title_en": "Warehouse helper (m/f/d), EUR 16.08 an hour, driving licence required (warehouse and transport worker)",
+      "title_ar": "مساعد مستودع (ذكر/أنثى) - 16.08 يورو في الساعة - رخصة قيادة مطلوبة (عامل مستودع ونقل)",
+      "translated": true,
+      "review": "data/title_review_batch71.json"
+    },
+    {
+      "uid": "80ea7a3c5d12ae00",
+      "expected_title": "Démonteur(se) - Dépollueur(se) de véhicule hors d'usage (H/F)",
+      "expected_source_id": "MjE3RkdDQiA5",
+      "title_en": "Vehicle dismantler / depollution operative, end-of-life vehicles (m/f)",
+      "title_ar": "عامل تفكيك / إزالة تلوث المركبات المنتهية الصلاحية (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch71.json"
+    },
+    {
+      "uid": "80f3f693fec8068c",
+      "expected_title": "Ta trucken till nya höjder – sommarjobb som skjutstativförare i Norrköping!",
+      "expected_source_id": "NjQ2MjIzNiAxMjE",
+      "title_en": "Take your trucking to new heights - summer job as a reach stacker driver in Norrkoping",
+      "title_ar": "ارتقِ بمهاراتك في القيادة - عمل صيفي كسائق رافعة شوكية انزلاقية في نوركوبينغ",
+      "translated": true,
+      "review": "data/title_review_batch71.json"
     }
   ]
 }
