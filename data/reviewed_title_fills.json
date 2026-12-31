@@ -1,6 +1,6 @@
 {
-  "updated_on": "2026-12-30",
-  "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json. and data/title_review_batch48.json. and data/title_review_batch49.json. and data/title_review_batch50.json. and data/title_review_batch51.json. and data/title_review_batch52.json. and data/title_review_batch53.json. and data/title_review_batch54.json. and data/title_review_batch55.json. and data/title_review_batch56.json. and data/title_review_batch57.json. and data/title_review_batch58.json. and data/title_review_batch59.json. and data/title_review_batch60.json. and data/title_review_batch61.json. and data/title_review_batch62.json. and data/title_review_batch63.json. and data/title_review_batch64.json. and data/title_review_batch65.json. and data/title_review_batch66.json. and data/title_review_batch67.json. and data/title_review_batch68.json. and data/title_review_batch69.json. and data/title_review_batch70.json. and data/title_review_batch71.json. and data/title_review_batch72.json.",
+  "updated_on": "2026-12-31",
+  "purpose": "Manually source-reviewed title fills applied to the store by the pipeline (src/reviewed_fills.py). Reviewed manual fills only - never unreviewed model output. Provenance per batch: data/title_review_batch18.json , data/title_review_batch19.json and data/title_review_batch20.json and data/title_review_batch21.json and data/title_review_batch26.json. and data/title_review_batch27.json. and data/title_review_batch28.json. and data/title_review_batch29.json. and data/title_review_batch30.json. and data/title_review_batch31.json. and data/title_review_batch32.json. and data/title_review_batch33.json. and data/title_review_batch34.json. and data/title_review_batch39.json. and data/title_review_batch40.json. and data/title_review_batch41.json. and data/title_review_batch42.json. and data/title_review_batch43.json. and data/title_review_batch44.json. and data/title_review_batch45.json. and data/title_review_batch46.json. and data/title_review_batch47.json. and data/title_review_batch48.json. and data/title_review_batch49.json. and data/title_review_batch50.json. and data/title_review_batch51.json. and data/title_review_batch52.json. and data/title_review_batch53.json. and data/title_review_batch54.json. and data/title_review_batch55.json. and data/title_review_batch56.json. and data/title_review_batch57.json. and data/title_review_batch58.json. and data/title_review_batch59.json. and data/title_review_batch60.json. and data/title_review_batch61.json. and data/title_review_batch62.json. and data/title_review_batch63.json. and data/title_review_batch64.json. and data/title_review_batch65.json. and data/title_review_batch66.json. and data/title_review_batch67.json. and data/title_review_batch68.json. and data/title_review_batch69.json. and data/title_review_batch70.json. and data/title_review_batch71.json. and data/title_review_batch72.json. and data/title_review_batch73.json.",
   "fills": [
     {
       "uid": "2765ea841f84dd71",
@@ -7344,6 +7344,186 @@
       "title_ar": "عمل إضافي في مستودع - أوبسالا",
       "translated": true,
       "review": "data/title_review_batch72.json"
+    },
+    {
+      "uid": "8443cd1de4d6fe4f",
+      "expected_title": "Magazynier z obsługą wózka widłowego K/M",
+      "expected_source_id": "MTQ5NjA5MTIgMTI",
+      "title_en": "Warehouse worker with forklift operation (m/f)",
+      "title_ar": "عامل مستودع مع تشغيل رافعة شوكية (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch73.json"
+    },
+    {
+      "uid": "84571f158a57f055",
+      "expected_title": "Magazijnmedewerker met groeimogelijkheden €17u - in Hoensbroek (NL)",
+      "expected_source_id": "NDFjMWRkM2MtMTRmYi00MjVjLWEzZDYtNGZkMzQ0MDdiOTBiIDM",
+      "title_en": "Warehouse worker with growth prospects, EUR 17 an hour, in Hoensbroek (NL)",
+      "title_ar": "عامل مستودع مع فرص تطور - 17 يورو في الساعة - في هونسبروك (هولندا)",
+      "translated": true,
+      "review": "data/title_review_batch73.json"
+    },
+    {
+      "uid": "8457b0d9ca6d1042",
+      "expected_title": "Laotöötaja-pakkija",
+      "expected_source_id": "MTY3MjI5OCA4",
+      "title_en": "Warehouse worker / packer",
+      "title_ar": "عامل مستودع / عامل تغليف",
+      "translated": true,
+      "review": "data/title_review_batch73.json"
+    },
+    {
+      "uid": "846542256cb5e892",
+      "expected_title": "Depåmedarbetare med truckkort sökes till kommande uppdrag!",
+      "expected_source_id": "NjQ1NDA5MiAxMjE",
+      "title_en": "Depot worker with a forklift licence wanted for upcoming assignments",
+      "title_ar": "مطلوب عامل مستودع يحمل رخصة رافعة شوكية لمهام قادمة",
+      "translated": true,
+      "review": "data/title_review_batch73.json"
+    },
+    {
+      "uid": "8484261ab43f32d1",
+      "expected_title": "#SaisonHiver - Magasinier Rayon Frais (H/F)",
+      "expected_source_id": "MjE3WEdDVCA5",
+      "title_en": "#WinterSeason - Fresh produce section storekeeper (m/f)",
+      "title_ar": "موسم الشتاء - أمين مستودع قسم المنتجات الطازجة (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch73.json"
+    },
+    {
+      "uid": "849bb7d5c02319c1",
+      "expected_title": "Magasinier cariste (H/F)",
+      "expected_source_id": "OTkwNjA5OSA5",
+      "title_en": "Forklift storekeeper (m/f)",
+      "title_ar": "أمين مستودع سائق رافعة شوكية (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch73.json"
+    },
+    {
+      "uid": "8510ce9598f18e4f",
+      "expected_title": "CLEANER",
+      "expected_source_id": "NDYzNDI5IDEwMQ",
+      "title_en": "Cleaner",
+      "title_ar": "عامل نظافة",
+      "translated": true,
+      "review": "data/title_review_batch73.json"
+    },
+    {
+      "uid": "8531c3c2e5eafc26",
+      "expected_title": "Vi söker ambulerande konsulter inom lager och logistik",
+      "expected_source_id": "NjQzMzUwNSAxMjE",
+      "title_en": "We are looking for travelling consultants in warehousing and logistics",
+      "title_ar": "نبحث عن مستشارين متنقلين في المستودعات واللوجستيات",
+      "translated": true,
+      "review": "data/title_review_batch73.json"
+    },
+    {
+      "uid": "854d57c374e2cc62",
+      "expected_title": "Flexi Medewerker Magazijn - Avelgem",
+      "expected_source_id": "ZjIxNjZlYjYtZjViZS00YTUwLThhYmQtODYwMzdjZGZlYzgzIDM",
+      "title_en": "Flexi warehouse worker, Avelgem",
+      "title_ar": "عامل مستودع بنظام مرن - أفيلخم",
+      "translated": true,
+      "review": "data/title_review_batch73.json"
+    },
+    {
+      "uid": "859064d1cb3f37ea",
+      "expected_title": "Magazijnier met technische kennis | Brugge",
+      "expected_source_id": "YWI4YzgzOWEtNzY5OS00YTI2LWE3M2MtMDhjZDk4MTUzODFhIDM",
+      "title_en": "Warehouse worker with technical knowledge, Bruges",
+      "title_ar": "عامل مستودع بخبرة فنية - بروج",
+      "translated": true,
+      "review": "data/title_review_batch73.json"
+    },
+    {
+      "uid": "85b133360fe58dbd",
+      "expected_title": "Lagerhelfer(m/w/d) Toys-Vollzeit - Unbefristet - Wilmersdorf (Lager- und Transportarbeiter/in)",
+      "expected_source_id": "MTIwMTYtMTAwMDU5OTQ5MjgtUyAx",
+      "title_en": "Warehouse helper (m/f/d), toys, full time, permanent, Wilmersdorf (warehouse and transport worker)",
+      "title_ar": "مساعد مستودع (ذكر/أنثى) - ألعاب - دوام كامل - عقد دائم - فيلمرسدورف (عامل مستودع ونقل)",
+      "translated": true,
+      "review": "data/title_review_batch73.json"
+    },
+    {
+      "uid": "85ec0f6e9af2e0e7",
+      "expected_title": "Sortiermitarbeiter (m/w/d) in Teilzeit (Helfer/in - Lagerwirtschaft, Transport)",
+      "expected_source_id": "MTM0MjQtMEk5SFRGNFhQQllHU1ZEQS1TIDE",
+      "title_en": "Sorting worker (m/f/d), part time (helper in warehousing and transport)",
+      "title_ar": "عامل فرز (ذكر/أنثى) - دوام جزئي (مساعد في المستودعات والنقل)",
+      "translated": true,
+      "review": "data/title_review_batch73.json"
+    },
+    {
+      "uid": "860238cca4d7b0f0",
+      "expected_title": "Umzugshelfer für Berliner Unternehemen(m/w/d) (Kommissionierer/in)",
+      "expected_source_id": "MTIwMTYtMTAwMDU5NTI3NjAtUyAx",
+      "title_en": "Removal helper for Berlin companies (m/f/d) (order picker)",
+      "title_ar": "مساعد نقل أثاث لشركات برلين (ذكر/أنثى) (مجهّز طلبات)",
+      "translated": true,
+      "review": "data/title_review_batch73.json"
+    },
+    {
+      "uid": "86101c624d14e6ef",
+      "expected_title": "Butikssäljare - heltid",
+      "expected_source_id": "NjQyNzY1NCAxMjE",
+      "title_en": "Shop sales assistant, full time",
+      "title_ar": "بائع في متجر - دوام كامل",
+      "translated": true,
+      "review": "data/title_review_batch73.json"
+    },
+    {
+      "uid": "8642f95ddc1954e7",
+      "expected_title": "Sandėlio darbuotojas",
+      "expected_source_id": "Nzk1MUFFOTktODEzQS00RTA0LUEyOUYtQURBRTNFMEU1OEIyIDIyMQ",
+      "title_en": "Warehouse worker",
+      "title_ar": "عامل مستودع",
+      "translated": true,
+      "review": "data/title_review_batch73.json"
+    },
+    {
+      "uid": "866fc9adfc351796",
+      "expected_title": "Flurförderzeugführer (m/w/d) (Gabelstaplerfahrer/in)",
+      "expected_source_id": "MTIxNDctMjAyNjEyMTYyMjkzNTItUyAx",
+      "title_en": "Industrial truck operator (m/f/d) (forklift driver)",
+      "title_ar": "مشغّل رافعة مناولة (ذكر/أنثى) (سائق رافعة شوكية)",
+      "translated": true,
+      "review": "data/title_review_batch73.json"
+    },
+    {
+      "uid": "86bbbeb9a01fdbd3",
+      "expected_title": "SKLADIŠTAR/SKLADIŠTARKA",
+      "expected_source_id": "Mjk0NDE0MyAxOQ",
+      "title_en": "Warehouse worker (m/f)",
+      "title_ar": "عامل مستودع (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch73.json"
+    },
+    {
+      "uid": "870cbbec73f5be65",
+      "expected_title": "Skladník, obsluha manipulačních vozíků, Skladníci, obsluha manipulačních vozíků",
+      "expected_source_id": "MzUyNTk5ODA3MzMgNg",
+      "title_en": "Warehouse worker / handling equipment operator",
+      "title_ar": "عامل مستودع / مشغّل معدات مناولة",
+      "translated": true,
+      "review": "data/title_review_batch73.json"
+    },
+    {
+      "uid": "872a99f238947584",
+      "expected_title": "Skladník/nákupčí, Úředníci ve skladech",
+      "expected_source_id": "MzUyODg1MjA3NTIgNg",
+      "title_en": "Warehouse worker / buyer, warehouse clerks",
+      "title_ar": "عامل مستودع / مسؤول مشتريات - كتبة مستودعات",
+      "translated": true,
+      "review": "data/title_review_batch73.json"
+    },
+    {
+      "uid": "87500cf67cb2031c",
+      "expected_title": "Magasinier / Magasinière cariste (H/F)",
+      "expected_source_id": "MDA5MDcwMiA5",
+      "title_en": "Storekeeper / forklift operator (m/f)",
+      "title_ar": "أمين مستودع / سائق رافعة شوكية (ذكر/أنثى)",
+      "translated": true,
+      "review": "data/title_review_batch73.json"
     }
   ]
 }
