@@ -1,0 +1,126 @@
+{
+  "checked_on": "2026-12-31",
+  "method": "manual source review via the live EURES public JSON API (https://europa.eu/eures/api/jv-searchengine/public/jv/id/{source_id}): each posting fetched live from a europa.eu origin page, stored title compared against the live title, and the live body read for role confirmation before translation. Not model output. 20 of 24 candidates returned HTTP 200 with exact title matches and were filled; 4 returned HTTP 404 (dead) on four attempts each (two in lang=en and two in lang=de) and were skipped without a fill: 8491573585b2288f (FR), 8499e6e1b248aa18 (FR), 84bd5e357d01204b (FR), 853a795a43132a57 (NL). No transient errors or rate limiting occurred in this batch.",
+  "reviews": [
+    {
+      "uid": "8443cd1de4d6fe4f",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTQ5NjA5MTIgMTI?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (forklift operation, receiving goods into the warehouse and sorting them, with no education requirement; the offer is reserved for unemployed people registered at the Skarzysko-Kamienna labour office in listed groups). Translated: EN \"Warehouse worker with forklift operation (m/f)\" / AR \"عامل مستودع مع تشغيل رافعة شوكية (ذكر/أنثى)\""
+    },
+    {
+      "uid": "84571f158a57f055",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/NDFjMWRkM2MtMTRmYi00MjVjLWEzZDYtNGZkMzQ0MDdiOTBiIDM?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (order picking at a growing family logistics firm in Hoensbroek with a modern site, for someone who wants more responsibility over time). Translated: EN \"Warehouse worker with growth prospects, EUR 17 an hour, in Hoensbroek (NL)\" / AR \"عامل مستودع مع فرص تطور - 17 يورو في الساعة - في هونسبروك (هولندا)\""
+    },
+    {
+      "uid": "8457b0d9ca6d1042",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTY3MjI5OCA4?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (loading, packing and documenting outgoing goods, unloading and storing incoming goods, registering packaging, stocktakes, kitting materials for production and handling complaints). Translated: EN \"Warehouse worker / packer\" / AR \"عامل مستودع / عامل تغليف\""
+    },
+    {
+      "uid": "846542256cb5e892",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/NjQ1NDA5MiAxMjE?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (daily handling of materials at a customer's depot around Gothenburg, working outdoors in all weather, for someone who likes practical work and taking responsibility). Translated: EN \"Depot worker with a forklift licence wanted for upcoming assignments\" / AR \"مطلوب عامل مستودع يحمل رخصة رافعة شوكية لمهام قادمة\""
+    },
+    {
+      "uid": "8484261ab43f32d1",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MjE3WEdDVCA5?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (receiving goods in the morning, storing stock for the grocery, drinks and fruit and vegetable aisles with heavy lifting, filling shelves and cleaning, at Les Arcs 1800 with accommodation against a contribution). Translated: EN \"#WinterSeason - Fresh produce section storekeeper (m/f)\" / AR \"موسم الشتاء - أمين مستودع قسم المنتجات الطازجة (ذكر/أنثى)\""
+    },
+    {
+      "uid": "8491573585b2288f",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/OTc2NzQ5NCA5?lang=en",
+      "note": "Live EURES detail API returned HTTP 404 on four attempts each (two in lang=en, two in lang=de) - posting is no longer live. Skipped, no fill."
+    },
+    {
+      "uid": "8499e6e1b248aa18",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/OTQ4NzIwMCA5?lang=en",
+      "note": "Live EURES detail API returned HTTP 404 on four attempts each (two in lang=en, two in lang=de) - posting is no longer live. Skipped, no fill."
+    },
+    {
+      "uid": "849bb7d5c02319c1",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/OTkwNjA5OSA5?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (forklift work in a logistics team handling goods and keeping the warehouse running, on a temporary assignment in Saint-Ave near Vannes). Translated: EN \"Forklift storekeeper (m/f)\" / AR \"أمين مستودع سائق رافعة شوكية (ذكر/أنثى)\""
+    },
+    {
+      "uid": "84bd5e357d01204b",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/OTU0NjgyOSA5?lang=en",
+      "note": "Live EURES detail API returned HTTP 404 on four attempts each (two in lang=en, two in lang=de) - posting is no longer live. Skipped, no fill."
+    },
+    {
+      "uid": "8510ce9598f18e4f",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/NDYzNDI5IDEwMQ?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (cleaning work; the live body says only that a cleaner is being recruited). Translated: EN \"Cleaner\" / AR \"عامل نظافة\""
+    },
+    {
+      "uid": "8531c3c2e5eafc26",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/NjQzMzUwNSAxMjE?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (full-time warehouse and logistics assignments at various customers, with working hours that vary between days and other times, so flexibility is required). Translated: EN \"We are looking for travelling consultants in warehousing and logistics\" / AR \"نبحث عن مستشارين متنقلين في المستودعات واللوجستيات\""
+    },
+    {
+      "uid": "853a795a43132a57",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/NjE4Yjk2OWItMmM5ZS0wZWIyLWUwNjMtNjg5M2IyMGE0MzVkIDQy?lang=en",
+      "note": "Live EURES detail API returned HTTP 404 on four attempts each (two in lang=en, two in lang=de) - posting is no longer live. Skipped, no fill."
+    },
+    {
+      "uid": "854d57c374e2cc62",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/ZjIxNjZlYjYtZjViZS00YTUwLThhYmQtODYwMzdjZGZlYzgzIDM?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (part-time flexi warehouse work three mornings a week at a wholesaler: collecting and preparing orders, receiving goods and putting them in place). Translated: EN \"Flexi warehouse worker, Avelgem\" / AR \"عامل مستودع بنظام مرن - أفيلخم\""
+    },
+    {
+      "uid": "859064d1cb3f37ea",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/YWI4YzgzOWEtNzY5OS00YTI2LWE3M2MtMDhjZDk4MTUzODFhIDM?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (checking and processing goods and spare parts, quality and quantity checks on deliveries and sourcing parts for internal and external sales at a truck, bus and engine manufacturer's Bruges site). Translated: EN \"Warehouse worker with technical knowledge, Bruges\" / AR \"عامل مستودع بخبرة فنية - بروج\""
+    },
+    {
+      "uid": "85b133360fe58dbd",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIwMTYtMTAwMDU5OTQ5MjgtUyAx?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (warehouse helper or order picker work for a toy manufacturer's Berlin operation at EUR 13.90 an hour, full time and permanent). Translated: EN \"Warehouse helper (m/f/d), toys, full time, permanent, Wilmersdorf (warehouse and transport worker)\" / AR \"مساعد مستودع (ذكر/أنثى) - ألعاب - دوام كامل - عقد دائم - فيلمرسدورف (عامل مستودع ونقل)\""
+    },
+    {
+      "uid": "85ec0f6e9af2e0e7",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTM0MjQtMEk5SFRGNFhQQllHU1ZEQS1TIDE?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (sorting work in Wachtendonk on part-time morning or afternoon shifts, placed through Aurea). Translated: EN \"Sorting worker (m/f/d), part time (helper in warehousing and transport)\" / AR \"عامل فرز (ذكر/أنثى) - دوام جزئي (مساعد في المستودعات والنقل)\""
+    },
+    {
+      "uid": "860238cca4d7b0f0",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIwMTYtMTAwMDU5NTI3NjAtUyAx?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (carrying furniture to the lorry, storing it securely in the removal vehicle and reassembling it, 40 hours a week at EUR 17.44 an hour). Translated: EN \"Removal helper for Berlin companies (m/f/d) (order picker)\" / AR \"مساعد نقل أثاث لشركات برلين (ذكر/أنثى) (مجهّز طلبات)\""
+    },
+    {
+      "uid": "86101c624d14e6ef",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/NjQyNzY1NCAxMjE?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (full-time shop sales work at Tumbo Husvagnar, a family firm selling motorhomes and caravans near Eskilstuna). Translated: EN \"Shop sales assistant, full time\" / AR \"بائع في متجر - دوام كامل\""
+    },
+    {
+      "uid": "8642f95ddc1954e7",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/Nzk1MUFFOTktODEzQS00RTA0LUEyOUYtQURBRTNFMEU1OEIyIDIyMQ?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (receiving, storing, picking, packing and issuing feed products to buyers and keeping the warehouse clean and tidy). Translated: EN \"Warehouse worker\" / AR \"عامل مستودع\""
+    },
+    {
+      "uid": "866fc9adfc351796",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIxNDctMjAyNjEyMTYyMjkzNTItUyAx?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (forklift operating work for a client in Backnang through JobImpulse, with fair pay including holiday and Christmas money). Translated: EN \"Industrial truck operator (m/f/d) (forklift driver)\" / AR \"مشغّل رافعة مناولة (ذكر/أنثى) (سائق رافعة شوكية)\""
+    },
+    {
+      "uid": "86bbbeb9a01fdbd3",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/Mjk0NDE0MyAxOQ?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (receiving, checking and storing goods, issuing goods against work orders, keeping stock records, monitoring stock levels and joining stocktakes, with knowledge of electrical installation materials required). Translated: EN \"Warehouse worker (m/f)\" / AR \"عامل مستودع (ذكر/أنثى)\""
+    },
+    {
+      "uid": "870cbbec73f5be65",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MzUyNTk5ODA3MzMgNg?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (night shift: preparing goods to customer orders, working with a scanner and operating warehouse equipment, with pay by the seventh working day). Translated: EN \"Warehouse worker / handling equipment operator\" / AR \"عامل مستودع / مشغّل معدات مناولة\""
+    },
+    {
+      "uid": "872a99f238947584",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MzUyODg1MjA3NTIgNg?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (independent warehouse work with food purchasing and stock management, offering free meals, quarterly bonuses and a life insurance contribution after a year). Translated: EN \"Warehouse worker / buyer, warehouse clerks\" / AR \"عامل مستودع / مسؤول مشتريات - كتبة مستودعات\""
+    },
+    {
+      "uid": "87500cf67cb2031c",
+      "source_url": "https://europa.eu/eures/portal/jv-se/jv-details/MDA5MDcwMiA5?lang=en",
+      "note": "Live EURES title matches stored exactly. Role confirmed against the live body (a versatile post combining order preparation, handling and stock management at a timber and building materials distributor in Saint-Gervais). Translated: EN \"Storekeeper / forklift operator (m/f)\" / AR \"أمين مستودع / سائق رافعة شوكية (ذكر/أنثى)\""
+    }
+  ]
+}
