@@ -219,7 +219,7 @@
       },
       "jobspy": {
         "errors": [],
-        "fetched": 36,
+        "fetched": 41,
         "notes": [],
         "status": "ok"
       },
@@ -489,14 +489,21 @@
         "status": "skipped"
       },
       "pl_cbop": {
-        "errors": [],
-        "fetched": 50,
+        "errors": [
+          "term 'magazynier' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7fadc2f14390>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
+          "term 'pakowacz' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7fadc40f4390>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
+          "term 'pracownik produkcji' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7fadc2f17990>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
+          "term 'sprzątaczka' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7fadc2e94cd0>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
+          "term 'pomoc kuchenna' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7fadc40f6cd0>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
+          "term 'pracownik sezonowy' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7fadc2f09c50>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))"
+        ],
+        "fetched": 0,
         "notes": [],
-        "status": "ok"
+        "status": "failed"
       },
       "telegram_channels": {
         "errors": [],
-        "fetched": 4,
+        "fetched": 0,
         "notes": [],
         "status": "ok"
       }
@@ -676,8 +683,8 @@
       }
     }
   },
-  "duration_sec": 614.9,
-  "last_run_utc": "2026-12-31T13:25:00+00:00",
+  "duration_sec": 1264.2,
+  "last_run_utc": "2026-12-31T23:05:00+00:00",
   "latest_by_country": {
     "AT": {
       "checked_at_utc": "2026-12-29T10:14:00+00:00",
@@ -1032,7 +1039,7 @@
       }
     },
     "CZ": {
-      "checked_at_utc": "2026-12-31T13:25:00+00:00",
+      "checked_at_utc": "2026-12-31T23:05:00+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1120,7 +1127,7 @@
       }
     },
     "DE": {
-      "checked_at_utc": "2026-12-31T13:25:00+00:00",
+      "checked_at_utc": "2026-12-31T23:05:00+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1830,7 +1837,7 @@
       }
     },
     "HU": {
-      "checked_at_utc": "2026-12-31T13:25:00+00:00",
+      "checked_at_utc": "2026-12-31T23:05:00+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1880,7 +1887,7 @@
         },
         "jobspy": {
           "errors": [],
-          "fetched": 36,
+          "fetched": 41,
           "notes": [],
           "status": "ok"
         },
@@ -2092,7 +2099,7 @@
       }
     },
     "LT": {
-      "checked_at_utc": "2026-12-31T13:25:00+00:00",
+      "checked_at_utc": "2026-12-31T23:05:00+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2455,7 +2462,7 @@
       }
     },
     "NL": {
-      "checked_at_utc": "2026-12-31T13:25:00+00:00",
+      "checked_at_utc": "2026-12-31T23:05:00+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2535,7 +2542,7 @@
       }
     },
     "PL": {
-      "checked_at_utc": "2026-12-31T13:25:00+00:00",
+      "checked_at_utc": "2026-12-31T23:05:00+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2604,14 +2611,21 @@
           "status": "skipped"
         },
         "pl_cbop": {
-          "errors": [],
-          "fetched": 50,
+          "errors": [
+            "term 'magazynier' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7fadc2f14390>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
+            "term 'pakowacz' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7fadc40f4390>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
+            "term 'pracownik produkcji' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7fadc2f17990>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
+            "term 'sprzątaczka' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7fadc2e94cd0>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
+            "term 'pomoc kuchenna' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7fadc40f6cd0>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
+            "term 'pracownik sezonowy' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7fadc2f09c50>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))"
+          ],
+          "fetched": 0,
           "notes": [],
-          "status": "ok"
+          "status": "failed"
         },
         "telegram_channels": {
           "errors": [],
-          "fetched": 4,
+          "fetched": 0,
           "notes": [],
           "status": "ok"
         }
@@ -2705,7 +2719,7 @@
       }
     },
     "RO": {
-      "checked_at_utc": "2026-12-31T13:25:00+00:00",
+      "checked_at_utc": "2026-12-31T23:05:00+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2973,7 +2987,7 @@
       }
     },
     "SK": {
-      "checked_at_utc": "2026-12-31T13:25:00+00:00",
+      "checked_at_utc": "2026-12-31T23:05:00+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -3097,41 +3111,39 @@
   "source_retention": {
     "kept_pre_prune": {
       "covebo": 2,
-      "eures": 188,
+      "eures": 190,
       "goodmorning": 3,
-      "hobij": 4,
-      "jobspy_indeed": 200,
+      "hobij": 6,
+      "jobspy_indeed": 212,
       "nl_jobs": 2,
-      "ottoworkforce": 2,
-      "pl_cbop": 48
+      "ottoworkforce": 2
     },
     "retained_post_prune": {
       "eures": 126,
-      "jobspy_indeed": 196,
-      "nl_jobs": 1,
-      "pl_cbop": 23
+      "jobspy_indeed": 209,
+      "nl_jobs": 1
     }
   },
   "totals": {
-    "active": 3860,
+    "active": 3877,
     "below_min_score": 21,
-    "contacts_extracted": 137,
-    "excluded": 246,
-    "fetched": 748,
+    "contacts_extracted": 144,
+    "excluded": 236,
+    "fetched": 699,
     "l1_dropped": 3,
-    "l2_language_excluded": 2,
-    "lifecycle_deactivated": 0,
-    "lifecycle_deactivated_total": 102,
+    "l2_language_excluded": 1,
+    "lifecycle_deactivated": 4,
+    "lifecycle_deactivated_total": 106,
     "lifecycle_dead_confirmed": 0,
-    "lifecycle_live_confirmed": 40,
-    "lifecycle_reactivated": 5,
-    "new": 82,
+    "lifecycle_live_confirmed": 39,
+    "lifecycle_reactivated": 0,
+    "new": 17,
     "notified_telegram": 0,
-    "pruned": 17,
-    "reviewed_fills": 26,
+    "pruned": 0,
+    "reviewed_fills": 5,
     "translated_ar": 0,
     "translated_titles": 0,
     "uid_migration": 0,
-    "updated": 293
+    "updated": 330
   }
 }
