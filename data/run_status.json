@@ -1,6 +1,6 @@
 {
   "countries": {
-    "BE": {
+    "CZ": {
       "anyworkanywhere": {
         "errors": [],
         "fetched": 0,
@@ -13,17 +13,15 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "Covebo board placements are NL (source-level, Dutch agency); skipped for BE"
+          "Covebo board placements are NL (source-level, Dutch agency); skipped for CZ"
         ],
         "status": "skipped"
       },
       "czech_mpsv": {
         "errors": [],
-        "fetched": 0,
-        "notes": [
-          "the MPSV dataset covers Czechia only"
-        ],
-        "status": "skipped"
+        "fetched": 50,
+        "notes": [],
+        "status": "ok"
       },
       "eures": {
         "errors": [],
@@ -35,7 +33,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for BE"
+          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for CZ"
         ],
         "status": "skipped"
       },
@@ -43,7 +41,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for BE"
+          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for CZ"
         ],
         "status": "skipped"
       },
@@ -65,7 +63,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "OTTO board placements are NL (source-level, Dutch agency); skipped for BE"
+          "OTTO board placements are NL (source-level, Dutch agency); skipped for CZ"
         ],
         "status": "skipped"
       },
@@ -73,7 +71,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "CBOP is the Polish national board (PL only); skipped for BE"
+          "CBOP is the Polish national board (PL only); skipped for CZ"
         ],
         "status": "skipped"
       },
@@ -84,87 +82,7 @@
         "status": "ok"
       }
     },
-    "ES": {
-      "anyworkanywhere": {
-        "errors": [],
-        "fetched": 1,
-        "notes": [],
-        "status": "ok"
-      },
-      "covebo": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "Covebo board placements are NL (source-level, Dutch agency); skipped for ES"
-        ],
-        "status": "skipped"
-      },
-      "czech_mpsv": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "the MPSV dataset covers Czechia only"
-        ],
-        "status": "skipped"
-      },
-      "eures": {
-        "errors": [],
-        "fetched": 50,
-        "notes": [],
-        "status": "ok"
-      },
-      "goodmorning": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for ES"
-        ],
-        "status": "skipped"
-      },
-      "hobij": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for ES"
-        ],
-        "status": "skipped"
-      },
-      "jobspy": {
-        "errors": [],
-        "fetched": 50,
-        "notes": [],
-        "status": "ok"
-      },
-      "nl_jobs": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [],
-        "status": "ok"
-      },
-      "ottoworkforce": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "OTTO board placements are NL (source-level, Dutch agency); skipped for ES"
-        ],
-        "status": "skipped"
-      },
-      "pl_cbop": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [
-          "CBOP is the Polish national board (PL only); skipped for ES"
-        ],
-        "status": "skipped"
-      },
-      "telegram_channels": {
-        "errors": [],
-        "fetched": 0,
-        "notes": [],
-        "status": "ok"
-      }
-    },
-    "FR": {
+    "DE": {
       "anyworkanywhere": {
         "errors": [],
         "fetched": 0,
@@ -177,7 +95,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "Covebo board placements are NL (source-level, Dutch agency); skipped for FR"
+          "Covebo board placements are NL (source-level, Dutch agency); skipped for DE"
         ],
         "status": "skipped"
       },
@@ -199,7 +117,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for FR"
+          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for DE"
         ],
         "status": "skipped"
       },
@@ -207,7 +125,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for FR"
+          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for DE"
         ],
         "status": "skipped"
       },
@@ -229,7 +147,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "OTTO board placements are NL (source-level, Dutch agency); skipped for FR"
+          "OTTO board placements are NL (source-level, Dutch agency); skipped for DE"
         ],
         "status": "skipped"
       },
@@ -237,7 +155,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "CBOP is the Polish national board (PL only); skipped for FR"
+          "CBOP is the Polish national board (PL only); skipped for DE"
         ],
         "status": "skipped"
       },
@@ -248,7 +166,7 @@
         "status": "ok"
       }
     },
-    "IE": {
+    "HU": {
       "anyworkanywhere": {
         "errors": [],
         "fetched": 0,
@@ -261,7 +179,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "Covebo board placements are NL (source-level, Dutch agency); skipped for IE"
+          "Covebo board placements are NL (source-level, Dutch agency); skipped for HU"
         ],
         "status": "skipped"
       },
@@ -283,7 +201,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for IE"
+          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for HU"
         ],
         "status": "skipped"
       },
@@ -291,13 +209,13 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for IE"
+          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for HU"
         ],
         "status": "skipped"
       },
       "jobspy": {
         "errors": [],
-        "fetched": 50,
+        "fetched": 41,
         "notes": [],
         "status": "ok"
       },
@@ -313,7 +231,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "OTTO board placements are NL (source-level, Dutch agency); skipped for IE"
+          "OTTO board placements are NL (source-level, Dutch agency); skipped for HU"
         ],
         "status": "skipped"
       },
@@ -321,7 +239,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "CBOP is the Polish national board (PL only); skipped for IE"
+          "CBOP is the Polish national board (PL only); skipped for HU"
         ],
         "status": "skipped"
       },
@@ -332,7 +250,7 @@
         "status": "ok"
       }
     },
-    "IT": {
+    "LT": {
       "anyworkanywhere": {
         "errors": [],
         "fetched": 0,
@@ -345,7 +263,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "Covebo board placements are NL (source-level, Dutch agency); skipped for IT"
+          "Covebo board placements are NL (source-level, Dutch agency); skipped for LT"
         ],
         "status": "skipped"
       },
@@ -359,15 +277,17 @@
       },
       "eures": {
         "errors": [],
-        "fetched": 48,
-        "notes": [],
+        "fetched": 50,
+        "notes": [
+          "eures boost: 16 keywords x up to 3 pages (no JobSpy/Indeed domain for LT)"
+        ],
         "status": "ok"
       },
       "goodmorning": {
         "errors": [],
         "fetched": 0,
         "notes": [
-          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for IT"
+          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for LT"
         ],
         "status": "skipped"
       },
@@ -375,15 +295,17 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for IT"
+          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for LT"
         ],
         "status": "skipped"
       },
       "jobspy": {
         "errors": [],
-        "fetched": 50,
-        "notes": [],
-        "status": "ok"
+        "fetched": 0,
+        "notes": [
+          "indeed: LT not supported by JobSpy/Indeed (EURES covers it)"
+        ],
+        "status": "skipped"
       },
       "nl_jobs": {
         "errors": [],
@@ -397,7 +319,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "OTTO board placements are NL (source-level, Dutch agency); skipped for IT"
+          "OTTO board placements are NL (source-level, Dutch agency); skipped for LT"
         ],
         "status": "skipped"
       },
@@ -405,7 +327,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "CBOP is the Polish national board (PL only); skipped for IT"
+          "CBOP is the Polish national board (PL only); skipped for LT"
         ],
         "status": "skipped"
       },
@@ -416,10 +338,10 @@
         "status": "ok"
       }
     },
-    "PT": {
+    "NL": {
       "anyworkanywhere": {
         "errors": [],
-        "fetched": 2,
+        "fetched": 0,
         "notes": [
           "reused 1530 sitemap urls fetched earlier this run"
         ],
@@ -427,9 +349,83 @@
       },
       "covebo": {
         "errors": [],
+        "fetched": 10,
+        "notes": [],
+        "status": "ok"
+      },
+      "czech_mpsv": {
+        "errors": [],
         "fetched": 0,
         "notes": [
-          "Covebo board placements are NL (source-level, Dutch agency); skipped for PT"
+          "the MPSV dataset covers Czechia only"
+        ],
+        "status": "skipped"
+      },
+      "eures": {
+        "errors": [],
+        "fetched": 50,
+        "notes": [],
+        "status": "ok"
+      },
+      "goodmorning": {
+        "errors": [],
+        "fetched": 10,
+        "notes": [],
+        "status": "ok"
+      },
+      "hobij": {
+        "errors": [],
+        "fetched": 10,
+        "notes": [],
+        "status": "ok"
+      },
+      "jobspy": {
+        "errors": [],
+        "fetched": 50,
+        "notes": [],
+        "status": "ok"
+      },
+      "nl_jobs": {
+        "errors": [],
+        "fetched": 7,
+        "notes": [
+          "reused 17 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "ottoworkforce": {
+        "errors": [],
+        "fetched": 9,
+        "notes": [],
+        "status": "ok"
+      },
+      "pl_cbop": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "CBOP is the Polish national board (PL only); skipped for NL"
+        ],
+        "status": "skipped"
+      },
+      "telegram_channels": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [],
+        "status": "ok"
+      }
+    },
+    "PL": {
+      "anyworkanywhere": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [],
+        "status": "ok"
+      },
+      "covebo": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Covebo board placements are NL (source-level, Dutch agency); skipped for PL"
         ],
         "status": "skipped"
       },
@@ -443,7 +439,7 @@
       },
       "eures": {
         "errors": [],
-        "fetched": 49,
+        "fetched": 50,
         "notes": [],
         "status": "ok"
       },
@@ -451,7 +447,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for PT"
+          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for PL"
         ],
         "status": "skipped"
       },
@@ -459,13 +455,100 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for PT"
+          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for PL"
         ],
         "status": "skipped"
       },
       "jobspy": {
         "errors": [],
         "fetched": 50,
+        "notes": [],
+        "status": "ok"
+      },
+      "nl_jobs": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [],
+        "status": "ok"
+      },
+      "ottoworkforce": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "OTTO board placements are NL (source-level, Dutch agency); skipped for PL"
+        ],
+        "status": "skipped"
+      },
+      "pl_cbop": {
+        "errors": [
+          "term 'magazynier' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7f6373df5f10>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
+          "term 'pakowacz' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7f6373df4810>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
+          "term 'pracownik produkcji' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7f6373df6990>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
+          "term 'sprzątaczka' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7f6373dec050>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
+          "term 'pomoc kuchenna' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7f6372c933d0>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
+          "term 'pracownik sezonowy' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7f6372c91990>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))"
+        ],
+        "fetched": 0,
+        "notes": [],
+        "status": "failed"
+      },
+      "telegram_channels": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [],
+        "status": "ok"
+      }
+    },
+    "RO": {
+      "anyworkanywhere": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 1530 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "covebo": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Covebo board placements are NL (source-level, Dutch agency); skipped for RO"
+        ],
+        "status": "skipped"
+      },
+      "czech_mpsv": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the MPSV dataset covers Czechia only"
+        ],
+        "status": "skipped"
+      },
+      "eures": {
+        "errors": [],
+        "fetched": 50,
+        "notes": [],
+        "status": "ok"
+      },
+      "goodmorning": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for RO"
+        ],
+        "status": "skipped"
+      },
+      "hobij": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for RO"
+        ],
+        "status": "skipped"
+      },
+      "jobspy": {
+        "errors": [],
+        "fetched": 16,
         "notes": [],
         "status": "ok"
       },
@@ -481,7 +564,7 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "OTTO board placements are NL (source-level, Dutch agency); skipped for PT"
+          "OTTO board placements are NL (source-level, Dutch agency); skipped for RO"
         ],
         "status": "skipped"
       },
@@ -489,7 +572,95 @@
         "errors": [],
         "fetched": 0,
         "notes": [
-          "CBOP is the Polish national board (PL only); skipped for PT"
+          "CBOP is the Polish national board (PL only); skipped for RO"
+        ],
+        "status": "skipped"
+      },
+      "telegram_channels": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [],
+        "status": "ok"
+      }
+    },
+    "SK": {
+      "anyworkanywhere": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 1530 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "covebo": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Covebo board placements are NL (source-level, Dutch agency); skipped for SK"
+        ],
+        "status": "skipped"
+      },
+      "czech_mpsv": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "the MPSV dataset covers Czechia only"
+        ],
+        "status": "skipped"
+      },
+      "eures": {
+        "errors": [],
+        "fetched": 50,
+        "notes": [
+          "eures boost: 16 keywords x up to 3 pages (no JobSpy/Indeed domain for SK)"
+        ],
+        "status": "ok"
+      },
+      "goodmorning": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "Goodmorning board placements are NL (source-level, Dutch agency); skipped for SK"
+        ],
+        "status": "skipped"
+      },
+      "hobij": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "HOBIJ board placements are NL (source-level, Dutch agency); skipped for SK"
+        ],
+        "status": "skipped"
+      },
+      "jobspy": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "indeed: SK not supported by JobSpy/Indeed (EURES covers it)"
+        ],
+        "status": "skipped"
+      },
+      "nl_jobs": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "reused 17 sitemap urls fetched earlier this run"
+        ],
+        "status": "ok"
+      },
+      "ottoworkforce": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "OTTO board placements are NL (source-level, Dutch agency); skipped for SK"
+        ],
+        "status": "skipped"
+      },
+      "pl_cbop": {
+        "errors": [],
+        "fetched": 0,
+        "notes": [
+          "CBOP is the Polish national board (PL only); skipped for SK"
         ],
         "status": "skipped"
       },
@@ -501,8 +672,8 @@
       }
     }
   },
-  "duration_sec": 494.3,
-  "last_run_utc": "2027-01-01T13:22:05+00:00",
+  "duration_sec": 1281.8,
+  "last_run_utc": "2027-01-01T14:07:37+00:00",
   "latest_by_country": {
     "AT": {
       "checked_at_utc": "2026-12-29T10:14:00+00:00",
@@ -855,7 +1026,7 @@
       }
     },
     "CZ": {
-      "checked_at_utc": "2026-12-31T23:05:00+00:00",
+      "checked_at_utc": "2027-01-01T14:07:37+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -874,12 +1045,10 @@
           "status": "skipped"
         },
         "czech_mpsv": {
-          "errors": [
-            "download failed: GET https://data.mpsv.cz/od/soubory/volna-mista/volna-mista.json failed after 3 attempts: 404 Client Error: Not Found for url: https://data.mpsv.cz/od/soubory/volna-mista/volna-mista.json"
-          ],
-          "fetched": 0,
+          "errors": [],
+          "fetched": 50,
           "notes": [],
-          "status": "failed"
+          "status": "ok"
         },
         "eures": {
           "errors": [],
@@ -913,8 +1082,7 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 17 sitemap urls fetched earlier this run",
-            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+            "reused 17 sitemap urls fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -943,7 +1111,7 @@
       }
     },
     "DE": {
-      "checked_at_utc": "2026-12-31T23:05:00+00:00",
+      "checked_at_utc": "2027-01-01T14:07:37+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1001,8 +1169,7 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 17 sitemap urls fetched earlier this run",
-            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+            "reused 17 sitemap urls fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -1650,7 +1817,7 @@
       }
     },
     "HU": {
-      "checked_at_utc": "2026-12-31T23:05:00+00:00",
+      "checked_at_utc": "2027-01-01T14:07:37+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1708,8 +1875,7 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 17 sitemap urls fetched earlier this run",
-            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+            "reused 17 sitemap urls fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -1912,7 +2078,7 @@
       }
     },
     "LT": {
-      "checked_at_utc": "2026-12-31T23:05:00+00:00",
+      "checked_at_utc": "2027-01-01T14:07:37+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -1974,8 +2140,7 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 17 sitemap urls fetched earlier this run",
-            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+            "reused 17 sitemap urls fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -2275,7 +2440,7 @@
       }
     },
     "NL": {
-      "checked_at_utc": "2026-12-31T23:05:00+00:00",
+      "checked_at_utc": "2027-01-01T14:07:37+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2325,10 +2490,9 @@
         },
         "nl_jobs": {
           "errors": [],
-          "fetched": 3,
+          "fetched": 7,
           "notes": [
-            "reused 17 sitemap urls fetched earlier this run",
-            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+            "reused 17 sitemap urls fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -2355,7 +2519,7 @@
       }
     },
     "PL": {
-      "checked_at_utc": "2026-12-31T23:05:00+00:00",
+      "checked_at_utc": "2027-01-01T14:07:37+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2410,9 +2574,7 @@
         "nl_jobs": {
           "errors": [],
           "fetched": 0,
-          "notes": [
-            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
-          ],
+          "notes": [],
           "status": "ok"
         },
         "ottoworkforce": {
@@ -2425,12 +2587,12 @@
         },
         "pl_cbop": {
           "errors": [
-            "term 'magazynier' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7fadc2f14390>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
-            "term 'pakowacz' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7fadc40f4390>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
-            "term 'pracownik produkcji' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7fadc2f17990>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
-            "term 'sprzątaczka' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7fadc2e94cd0>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
-            "term 'pomoc kuchenna' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7fadc40f6cd0>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
-            "term 'pracownik sezonowy' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7fadc2f09c50>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))"
+            "term 'magazynier' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7f6373df5f10>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
+            "term 'pakowacz' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7f6373df4810>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
+            "term 'pracownik produkcji' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7f6373df6990>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
+            "term 'sprzątaczka' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7f6373dec050>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
+            "term 'pomoc kuchenna' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7f6372c933d0>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))",
+            "term 'pracownik sezonowy' page 0: POST https://oferty.praca.gov.pl/portal-api/v3/oferta/wyszukiwanie failed after 3 attempts: HTTPSConnectionPool(host='oferty.praca.gov.pl', port=443): Max retries exceeded with url: /portal-api/v3/oferta/wyszukiwanie?page=0&size=10&sort=stanowisko%2Casc (Caused by ConnectTimeoutError(<HTTPSConnection(host='oferty.praca.gov.pl', port=443) at 0x7f6372c91990>, 'Connection to oferty.praca.gov.pl timed out. (connect timeout=30.0)'))"
           ],
           "fetched": 0,
           "notes": [],
@@ -2532,7 +2694,7 @@
       }
     },
     "RO": {
-      "checked_at_utc": "2026-12-31T23:05:00+00:00",
+      "checked_at_utc": "2027-01-01T14:07:37+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2590,8 +2752,7 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 17 sitemap urls fetched earlier this run",
-            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+            "reused 17 sitemap urls fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -2799,7 +2960,7 @@
       }
     },
     "SK": {
-      "checked_at_utc": "2026-12-31T23:05:00+00:00",
+      "checked_at_utc": "2027-01-01T14:07:37+00:00",
       "sources": {
         "anyworkanywhere": {
           "errors": [],
@@ -2861,8 +3022,7 @@
           "errors": [],
           "fetched": 0,
           "notes": [
-            "reused 17 sitemap urls fetched earlier this run",
-            "skipped 11 known-fresh detail fetch(es) (detail_fetched_at anchor)"
+            "reused 17 sitemap urls fetched earlier this run"
           ],
           "status": "ok"
         },
@@ -2893,12 +3053,14 @@
   },
   "parameters": {
     "countries": [
-      "ES",
-      "IT",
-      "FR",
-      "BE",
-      "PT",
-      "IE"
+      "PL",
+      "CZ",
+      "DE",
+      "LT",
+      "HU",
+      "RO",
+      "SK",
+      "NL"
     ],
     "max_jobs": 50,
     "min_score": 20,
@@ -2915,39 +3077,47 @@
       "pl_cbop",
       "telegram_channels"
     ],
-    "tier": "2"
+    "tier": "1"
   },
   "review_queue": null,
   "source_retention": {
     "kept_pre_prune": {
-      "eures": 87,
-      "jobspy_indeed": 184
+      "covebo": 2,
+      "czech_mpsv": 4,
+      "eures": 190,
+      "goodmorning": 5,
+      "hobij": 4,
+      "jobspy_indeed": 209,
+      "nl_jobs": 7,
+      "ottoworkforce": 2
     },
     "retained_post_prune": {
-      "eures": 58,
-      "jobspy_indeed": 164
+      "czech_mpsv": 1,
+      "eures": 124,
+      "jobspy_indeed": 205,
+      "nl_jobs": 6
     }
   },
   "totals": {
-    "active": 3754,
-    "below_min_score": 35,
-    "contacts_extracted": 45,
-    "excluded": 269,
-    "fetched": 600,
-    "l1_dropped": 57,
-    "l2_language_excluded": 4,
-    "lifecycle_deactivated": 5,
-    "lifecycle_deactivated_total": 96,
+    "active": 3804,
+    "below_min_score": 24,
+    "contacts_extracted": 124,
+    "excluded": 287,
+    "fetched": 753,
+    "l1_dropped": 1,
+    "l2_language_excluded": 1,
+    "lifecycle_deactivated": 2,
+    "lifecycle_deactivated_total": 98,
     "lifecycle_dead_confirmed": 0,
     "lifecycle_live_confirmed": 39,
-    "lifecycle_reactivated": 1,
-    "new": 55,
+    "lifecycle_reactivated": 0,
+    "new": 80,
     "notified_telegram": 0,
-    "pruned": 5,
-    "reviewed_fills": 18,
-    "translated_ar": 11,
+    "pruned": 30,
+    "reviewed_fills": 6,
+    "translated_ar": 0,
     "translated_titles": 0,
     "uid_migration": 0,
-    "updated": 186
+    "updated": 292
   }
 }
